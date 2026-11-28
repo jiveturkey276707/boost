@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T15:56:24+00:00",
+ "updated": "2026-11-28T19:01:51+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -294,6 +294,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "4473PrsN7Xw",
+     "title": "Imagine if this dude made his own content",
+     "published": "2026-11-28T18:31:14+00:00",
+     "short": true
+    },
+    {
      "id": "jKlnM6424s0",
      "title": "The guys that spent 100s of millions of $ to kill a billionaire tax will never give away dividends",
      "published": "2026-11-27T23:11:08+00:00",
@@ -376,12 +382,6 @@
      "title": "They’re stealing my book again.",
      "published": "2026-11-20T16:50:59+00:00",
      "short": true
-    },
-    {
-     "id": "jZSe6yBOEu0",
-     "title": "Reminder: even the “progressives” have no idea what it means to be part of a human family",
-     "published": "2026-11-20T00:15:50+00:00",
-     "short": false
     }
    ]
   },
@@ -966,6 +966,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "BTvsK-_2p98",
+     "title": "Show People How to Use What You Sell",
+     "published": "2026-11-28T17:00:26+00:00",
+     "short": true
+    },
+    {
      "id": "Ww8emh6LcnM",
      "title": "Listen to thsi video with your eyes closed",
      "published": "2026-11-28T14:04:38+00:00",
@@ -1048,12 +1054,6 @@
      "title": "What Gary would post on Facebook",
      "published": "2026-11-23T17:45:18+00:00",
      "short": true
-    },
-    {
-     "id": "el1pQNmyHSk",
-     "title": "Do followers still matter?",
-     "published": "2026-11-23T16:30:17+00:00",
-     "short": true
     }
    ]
   },
@@ -1061,6 +1061,12 @@
    "id": "UC4PooiX37Pld1T8J5SYT-SQ",
    "title": "Good Mythical Morning",
    "videos": [
+    {
+     "id": "UuaPjrwqC6g",
+     "title": "A gentle caress 😊",
+     "published": "2026-11-28T17:00:09+00:00",
+     "short": true
+    },
     {
      "id": "IaG0G3mqqKQ",
      "title": "We had to be sure",
@@ -1144,12 +1150,6 @@
      "title": "What was that??",
      "published": "2026-11-19T18:00:04+00:00",
      "short": true
-    },
-    {
-     "id": "x6c1Y1gQcRQ",
-     "title": "Unboxing Other People's Lost Mail",
-     "published": "2026-11-19T11:00:15+00:00",
-     "short": false
     }
    ]
   },
