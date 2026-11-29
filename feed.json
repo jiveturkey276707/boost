@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:03:43+00:00",
+ "updated": "2026-11-29T21:57:23+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -294,6 +294,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "bQRu69vHf58",
+     "title": "How I Met the Bog Witch",
+     "published": "2026-11-29T20:37:16+00:00",
+     "short": false
+    },
+    {
      "id": "LoB5xpUdrrk",
      "title": "ICYMI, the Bog Witch’s website is live and has weird sh*t on it",
      "published": "2026-11-29T03:21:29+00:00",
@@ -376,12 +382,6 @@
      "title": "Short: Using SNAP to move food markets…",
      "published": "2026-11-21T14:58:25+00:00",
      "short": true
-    },
-    {
-     "id": "wCSLimoI-kA",
-     "title": "Using SNAP to change the food system?",
-     "published": "2026-11-21T14:53:03+00:00",
-     "short": false
     }
    ]
   },
@@ -486,6 +486,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "ZURR2F0IO5Y",
+     "title": "Porsche 911 Turbo S vs Lamborghini Revuelto! 🔥",
+     "published": "2026-11-29T19:04:31+00:00",
+     "short": true
+    },
+    {
      "id": "PEteEE59GPM",
      "title": "Speakers in the headrest?! 😮",
      "published": "2026-11-28T19:04:37+00:00",
@@ -567,12 +573,6 @@
      "id": "sKlZZ-jQiDg",
      "title": "Carwow Car of the Year Awards 2027",
      "published": "2026-11-19T08:06:27+00:00",
-     "short": true
-    },
-    {
-     "id": "pxgapPW9A6M",
-     "title": "Denza pulling a 747… On two wheels?! 🤯",
-     "published": "2026-11-18T15:01:37+00:00",
      "short": true
     }
    ]
@@ -678,6 +678,12 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "UkRAs-gQ-j0",
+     "title": "The Baby Defender Has Been Spotted",
+     "published": "2026-11-29T19:00:07+00:00",
+     "short": true
+    },
+    {
      "id": "MFAHgQ7PJvk",
      "title": "The MC20 Is Actually A Great Car",
      "published": "2026-11-28T19:00:10+00:00",
@@ -760,12 +766,6 @@
      "title": "$29,990 Tesla Cybercab! New Cheap Manual Truck? Baby Defender Concept! THIS CAR POD! EP138",
      "published": "2026-11-20T14:55:27+00:00",
      "short": false
-    },
-    {
-     "id": "uyvkUl7Nweo",
-     "title": "Another Luxury Sedan Has Been Cancelled",
-     "published": "2026-11-19T19:00:13+00:00",
-     "short": true
     }
    ]
   },
@@ -966,6 +966,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "zKR7kxDN-OE",
+     "title": "Give value before you sell",
+     "published": "2026-11-29T20:45:37+00:00",
+     "short": true
+    },
+    {
      "id": "Mz0yzM9X4Ac",
      "title": "What posting more gets you",
      "published": "2026-11-29T17:00:27+00:00",
@@ -1047,12 +1053,6 @@
      "id": "PhdfJ626YUU",
      "title": "Who are you buying it for",
      "published": "2026-11-25T20:00:19+00:00",
-     "short": true
-    },
-    {
-     "id": "CGynKiDGheo",
-     "title": "The world if you fail...",
-     "published": "2026-11-25T16:27:08+00:00",
      "short": true
     }
    ]
