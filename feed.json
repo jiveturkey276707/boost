@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:22:54+00:00",
+ "updated": "2026-11-29T04:06:10+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -294,6 +294,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "LoB5xpUdrrk",
+     "title": "ICYMI, the Bog Witch’s website is live and has weird sh*t on it",
+     "published": "2026-11-29T03:21:29+00:00",
+     "short": true
+    },
+    {
      "id": "4473PrsN7Xw",
      "title": "Imagine if this dude made his own content",
      "published": "2026-11-28T18:31:14+00:00",
@@ -376,12 +382,6 @@
      "title": "Using SNAP to change the food system?",
      "published": "2026-11-21T14:53:03+00:00",
      "short": false
-    },
-    {
-     "id": "Ye0kAhmBnIs",
-     "title": "They’re stealing my book again.",
-     "published": "2026-11-20T16:50:59+00:00",
-     "short": true
     }
    ]
   },
@@ -1753,7 +1753,7 @@
     },
     {
      "id": "QWH6EbBmkNo",
-     "title": "Chef Tries African Street Food for the First Time",
+     "title": "African Street Food is Ridiculous",
      "published": "2026-11-25T17:00:24+00:00",
      "short": false
     },
@@ -1765,7 +1765,7 @@
     },
     {
      "id": "rQK9VF6M4XU",
-     "title": "Chef Tests 3 Turkey Cooking Gadgets",
+     "title": "Testing Turkey Gadgets that Promise Perfection",
      "published": "2026-11-23T17:00:19+00:00",
      "short": false
     },
@@ -1783,7 +1783,7 @@
     },
     {
      "id": "oHqrp3GKiIk",
-     "title": "5 Identical Dishes, But 1 is Sabotaged",
+     "title": "Survive the SABOTAGED DISH to Win",
      "published": "2026-11-22T17:00:34+00:00",
      "short": false
     },
@@ -1813,7 +1813,7 @@
     },
     {
      "id": "JP7eGw-7xuY",
-     "title": "Reviewing Hilarious ALDI DUPES vs Original Brands",
+     "title": "Are these Hilarious ALDI DUPES Actually Better?",
      "published": "2026-11-18T17:00:34+00:00",
      "short": false
     },
