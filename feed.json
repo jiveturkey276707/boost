@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:11:26+00:00",
+ "updated": "2026-11-29T15:55:38+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -582,6 +582,12 @@
    "title": "Cecilia Blomdahl",
    "videos": [
     {
+     "id": "2PHQfQqJMIE",
+     "title": "Finding My Way in This New Reality",
+     "published": "2026-11-29T15:00:31+00:00",
+     "short": false
+    },
+    {
      "id": "hjEqVqYanXQ",
      "title": "Grim 2015–2026 | A Lifetime of Love ❤️",
      "published": "2026-11-17T17:20:56+00:00",
@@ -663,12 +669,6 @@
      "id": "kQVqnuEt94k",
      "title": "The Northern Lights Are Back on Svalbard!",
      "published": "2026-10-16T18:03:55+00:00",
-     "short": true
-    },
-    {
-     "id": "ccmwUz20R40",
-     "title": "Giving the WORST room in our cabin a makeover 🔨🏠",
-     "published": "2026-10-15T13:00:37+00:00",
      "short": true
     }
    ]
@@ -1639,7 +1639,7 @@
    "videos": [
     {
      "id": "4vue1X1nDZE",
-     "title": "The Hard Work Behind a Simple Life on a Remote Island",
+     "title": "There's No Easy Way to Live on This Remote Island",
      "published": "2026-11-29T12:30:01+00:00",
      "short": false
     },
