@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:55:02+00:00",
+ "updated": "2026-11-29T01:22:54+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -966,6 +966,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "TQDrasl26QQ",
+     "title": "Stop Making Every Decision Yourself",
+     "published": "2026-11-28T22:45:10+00:00",
+     "short": true
+    },
+    {
      "id": "BTvsK-_2p98",
      "title": "Show People How to Use What You Sell",
      "published": "2026-11-28T17:00:26+00:00",
@@ -1047,12 +1053,6 @@
      "id": "HxyXug5Tyvg",
      "title": "Why GaryVee is betting on live shopping",
      "published": "2026-11-23T23:00:36+00:00",
-     "short": true
-    },
-    {
-     "id": "B1YWN8Q4OuA",
-     "title": "What Gary would post on Facebook",
-     "published": "2026-11-23T17:45:18+00:00",
      "short": true
     }
    ]
