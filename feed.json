@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:16:56+00:00",
+ "updated": "2026-11-30T22:10:06+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -486,6 +486,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "BJ5zybFXL9Y",
+     "title": "New 911 GTS = 0 turbo lag! 😮",
+     "published": "2026-11-30T19:04:14+00:00",
+     "short": true
+    },
+    {
      "id": "j7mu0fFI488",
      "title": "Dacia Bigster: it’s HUGE and CHEAP! But there’s a problem…",
      "published": "2026-11-30T12:08:45+00:00",
@@ -568,12 +574,6 @@
      "title": "Koenigsegg Regera vs Koenigsegg Jesko Absolut!",
      "published": "2026-11-20T19:04:19+00:00",
      "short": true
-    },
-    {
-     "id": "iM5VAYmxoUA",
-     "title": "Did this Luxury Chinese SUV just KILL the UK car industry?",
-     "published": "2026-11-19T12:34:23+00:00",
-     "short": false
     }
    ]
   },
@@ -678,6 +678,12 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "9xM5a70yb-o",
+     "title": "Most Over-Romanticized Dead Car Brand?",
+     "published": "2026-11-30T20:30:36+00:00",
+     "short": true
+    },
+    {
      "id": "UkRAs-gQ-j0",
      "title": "The Baby Defender Has Been Spotted",
      "published": "2026-11-29T19:00:07+00:00",
@@ -760,12 +766,6 @@
      "title": "Audi Nuvolari Pricing Has Been Announced!",
      "published": "2026-11-20T19:00:00+00:00",
      "short": true
-    },
-    {
-     "id": "UFymq8dJlJI",
-     "title": "$29,990 Tesla Cybercab! New Cheap Manual Truck? Baby Defender Concept! THIS CAR POD! EP138",
-     "published": "2026-11-20T14:55:27+00:00",
-     "short": false
     }
    ]
   },
@@ -966,6 +966,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "gzFQcEU8zPM",
+     "title": "You don’t have to be an influencer",
+     "published": "2026-11-30T21:00:20+00:00",
+     "short": true
+    },
+    {
      "id": "CCN_rzJYbA8",
      "title": "Turn a live sale into your next social clip",
      "published": "2026-11-30T17:22:38+00:00",
@@ -1047,12 +1053,6 @@
      "id": "4E29vKiHfhY",
      "title": "Use your writing to get leads",
      "published": "2026-11-26T15:53:57+00:00",
-     "short": true
-    },
-    {
-     "id": "dhJHoJzt2MQ",
-     "title": "How GaryVee turns talks into articles",
-     "published": "2026-11-25T23:15:22+00:00",
      "short": true
     }
    ]
