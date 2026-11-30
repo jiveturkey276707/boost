@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:15:55+00:00",
+ "updated": "2026-11-30T19:16:56+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -966,6 +966,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "CCN_rzJYbA8",
+     "title": "Turn a live sale into your next social clip",
+     "published": "2026-11-30T17:22:38+00:00",
+     "short": true
+    },
+    {
      "id": "zKR7kxDN-OE",
      "title": "Give value before you sell",
      "published": "2026-11-29T20:45:37+00:00",
@@ -1048,12 +1054,6 @@
      "title": "How GaryVee turns talks into articles",
      "published": "2026-11-25T23:15:22+00:00",
      "short": true
-    },
-    {
-     "id": "PhdfJ626YUU",
-     "title": "Who are you buying it for",
-     "published": "2026-11-25T20:00:19+00:00",
-     "short": true
     }
    ]
   },
@@ -1061,6 +1061,12 @@
    "id": "UC4PooiX37Pld1T8J5SYT-SQ",
    "title": "Good Mythical Morning",
    "videos": [
+    {
+     "id": "KbuxPIkOx18",
+     "title": "We smell sabotage!!!",
+     "published": "2026-11-30T18:00:39+00:00",
+     "short": true
+    },
     {
      "id": "Akci1AgSHPk",
      "title": "Frozen vs. Fast vs. Fancy Food Taste Test (ft. Colin Farrell)",
@@ -1143,12 +1149,6 @@
      "id": "Jn3Lk14NJs8",
      "title": "Tis the season of giving 🎁 Get tickets to A Very Mythical Holiday Special Tonight!!",
      "published": "2026-11-20T23:49:29+00:00",
-     "short": true
-    },
-    {
-     "id": "-dpjBf0CFyg",
-     "title": "Hey, man! 🧍‍♂️👋",
-     "published": "2026-11-20T18:00:10+00:00",
      "short": true
     }
    ]
@@ -1734,6 +1734,18 @@
    "title": "Sorted Food",
    "videos": [
     {
+     "id": "qIxfO1WlfXc",
+     "title": "Chefs Turn a £265 Advent Calendar Into Dinner",
+     "published": "2026-11-30T17:00:03+00:00",
+     "short": false
+    },
+    {
+     "id": "-8rd-tzHkw4",
+     "title": "Fancy a Festive Wine Tasting?",
+     "published": "2026-11-30T16:27:25+00:00",
+     "short": true
+    },
+    {
      "id": "uoa1UHcoLpw",
      "title": "Make a dish combining 3 IMPOSSIBLE tin cans | Tin Can Roulette",
      "published": "2026-11-29T17:00:14+00:00",
@@ -1810,18 +1822,6 @@
      "title": "1 of these dishes has been sabotaged… Would you dare take the one on a different coloured plate?!",
      "published": "2026-11-20T15:00:03+00:00",
      "short": true
-    },
-    {
-     "id": "5TXazmOduNo",
-     "title": "Is your morning coffee on borrowed time?",
-     "published": "2026-11-19T18:00:17+00:00",
-     "short": true
-    },
-    {
-     "id": "JP7eGw-7xuY",
-     "title": "Are these Hilarious ALDI DUPES Actually Better?",
-     "published": "2026-11-18T17:00:34+00:00",
-     "short": false
     }
    ]
   },
