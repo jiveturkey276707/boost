@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T17:01:13+00:00",
+ "updated": "2026-12-01T20:11:57+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -294,6 +294,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "ziLnGZNwR6k",
+     "title": "Delegate delegate delegate",
+     "published": "2026-12-01T17:45:47+00:00",
+     "short": true
+    },
+    {
      "id": "ERB7ZvwjF-U",
      "title": "Tis the season for mutual aid!",
      "published": "2026-12-01T15:02:52+00:00",
@@ -376,12 +382,6 @@
      "title": "You’re being scammed by yolk color",
      "published": "2026-11-24T23:41:02+00:00",
      "short": true
-    },
-    {
-     "id": "H29m6W12VR4",
-     "title": "Turkey Pickup Day!",
-     "published": "2026-11-24T18:28:57+00:00",
-     "short": false
     }
    ]
   },
@@ -486,6 +486,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "baPYjTuw6Q4",
+     "title": "Ineos went to a different postcode 😂",
+     "published": "2026-12-01T19:04:21+00:00",
+     "short": true
+    },
+    {
      "id": "xW-_pCE73Po",
      "title": "Lamborghini Huracán Perf v Porsche 911 Turbo S DRAG RACE",
      "published": "2026-12-01T11:30:36+00:00",
@@ -568,12 +574,6 @@
      "title": "Audi RS7 Performance vs Tesla Model 3 Performance!",
      "published": "2026-11-21T19:04:06+00:00",
      "short": true
-    },
-    {
-     "id": "V6duhT0-y30",
-     "title": "Corvette ZR1 v Lambo Revuelto v Porsche 911 Turbo S: DRAG RACE",
-     "published": "2026-11-21T09:04:37+00:00",
-     "short": false
     }
    ]
   },
@@ -678,6 +678,12 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "WrsdpbZW1D8",
+     "title": "The New 2027 BMW i7 Is The Future Of Luxury Sedans",
+     "published": "2026-12-01T19:00:32+00:00",
+     "short": true
+    },
+    {
      "id": "5KUKWp-shBc",
      "title": "The New 2027 BMW i7 Is the Future of Luxury Sedans",
      "published": "2026-12-01T16:55:19+00:00",
@@ -759,12 +765,6 @@
      "id": "7d2mAhe8x0s",
      "title": "What Would Happen if Chinese Cars Were Sold Here?",
      "published": "2026-11-22T19:00:09+00:00",
-     "short": true
-    },
-    {
-     "id": "kBPQ6faoOBQ",
-     "title": "Scion Is BACK in the US... With a Kei Truck?",
-     "published": "2026-11-21T19:00:02+00:00",
      "short": true
     }
    ]
@@ -966,6 +966,18 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "nk9jbDSBQEA",
+     "title": "Stop defaulting to hour long meetings",
+     "published": "2026-12-01T19:30:24+00:00",
+     "short": true
+    },
+    {
+     "id": "gyiBpJJj_uI",
+     "title": "Small audience? Reply to everyone",
+     "published": "2026-12-01T18:35:43+00:00",
+     "short": true
+    },
+    {
      "id": "YJDVRUg7L4I",
      "title": "Reinvest in your business",
      "published": "2026-12-01T13:15:23+00:00",
@@ -1042,18 +1054,6 @@
      "title": "The Inevitable End of Social Media Is Here...",
      "published": "2026-11-27T13:30:22+00:00",
      "short": false
-    },
-    {
-     "id": "_ny5-OHT6Qw",
-     "title": "These 3 words changed her life",
-     "published": "2026-11-27T00:00:11+00:00",
-     "short": true
-    },
-    {
-     "id": "cxqZ1sYLjzQ",
-     "title": "He changed her life with 3 words",
-     "published": "2026-11-26T19:15:22+00:00",
-     "short": true
     }
    ]
   },
@@ -1446,6 +1446,12 @@
    "title": "Lofi Girl",
    "videos": [
     {
+     "id": "suoo5_h3KWU",
+     "title": "christmas lofi 🎄 8 hours of cozy holiday music",
+     "published": "2026-12-01T17:00:07+00:00",
+     "short": false
+    },
+    {
      "id": "QIA-Oty8atE",
      "title": "oh no, it took me straight to my bed... oh noooo...",
      "published": "2026-11-28T19:30:09+00:00",
@@ -1528,12 +1534,6 @@
      "title": "The Christmas gift that started it all (animated clip)",
      "published": "2026-11-03T15:05:13+00:00",
      "short": false
-    },
-    {
-     "id": "Z9aO1O7U7Fs",
-     "title": "The gift that changed her life, can now be yours! 🎧",
-     "published": "2026-11-03T15:00:00+00:00",
-     "short": true
     }
    ]
   },
@@ -1830,6 +1830,18 @@
    "title": "StarTalk",
    "videos": [
     {
+     "id": "m69knyJKQbE",
+     "title": "Why have we never landed a spacecraft on Mercury?",
+     "published": "2026-12-01T19:33:31+00:00",
+     "short": true
+    },
+    {
+     "id": "R6q-gNcseAE",
+     "title": "Explaining the 2026 Nobel Prize in Physics with Francis Halzen",
+     "published": "2026-12-01T18:03:25+00:00",
+     "short": false
+    },
+    {
      "id": "fxn-S1sNnQE",
      "title": "Your Gut vs. the Milky Way Galaxy",
      "published": "2026-11-25T18:10:32+00:00",
@@ -1905,18 +1917,6 @@
      "id": "IOPNaFKEbRc",
      "title": "Why You Don’t Actually Want to Lose Weight...",
      "published": "2026-11-12T23:17:32+00:00",
-     "short": false
-    },
-    {
-     "id": "hUU_OzfHN9k",
-     "title": "Did AI discover a universal shape to all human language?",
-     "published": "2026-11-11T21:41:25+00:00",
-     "short": true
-    },
-    {
-     "id": "PkcKWAuyg6s",
-     "title": "The New NASA Mission to Find Life in the Universe, with Evgenya Shkolnik",
-     "published": "2026-11-10T19:48:39+00:00",
      "short": false
     }
    ]
