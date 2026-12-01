@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:35:56+00:00",
+ "updated": "2026-12-01T11:24:28+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -1062,6 +1062,12 @@
    "title": "Good Mythical Morning",
    "videos": [
     {
+     "id": "RKVD0oCni_s",
+     "title": "Who Knows More About Women?",
+     "published": "2026-12-01T11:00:19+00:00",
+     "short": false
+    },
+    {
      "id": "KbuxPIkOx18",
      "title": "We smell sabotage!!!",
      "published": "2026-11-30T18:00:39+00:00",
@@ -1143,12 +1149,6 @@
      "id": "r5ldkByD-vk",
      "title": "Rhett says a prayer",
      "published": "2026-11-21T17:00:34+00:00",
-     "short": true
-    },
-    {
-     "id": "Jn3Lk14NJs8",
-     "title": "Tis the season of giving 🎁 Get tickets to A Very Mythical Holiday Special Tonight!!",
-     "published": "2026-11-20T23:49:29+00:00",
      "short": true
     }
    ]
