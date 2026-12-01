@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:11:57+00:00",
+ "updated": "2026-12-01T22:51:55+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -966,6 +966,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "hrkznxofHrI",
+     "title": "When did we all decide that we were god?",
+     "published": "2026-12-01T20:45:15+00:00",
+     "short": true
+    },
+    {
      "id": "nk9jbDSBQEA",
      "title": "Stop defaulting to hour long meetings",
      "published": "2026-12-01T19:30:24+00:00",
@@ -1048,12 +1054,6 @@
      "title": "If you feel like you're losing, watch this",
      "published": "2026-11-27T14:03:39+00:00",
      "short": true
-    },
-    {
-     "id": "-lMZ1CHH6-4",
-     "title": "The Inevitable End of Social Media Is Here...",
-     "published": "2026-11-27T13:30:22+00:00",
-     "short": false
     }
    ]
   },
