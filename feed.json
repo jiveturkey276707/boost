@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T22:10:06+00:00",
+ "updated": "2026-12-01T01:57:41+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -294,6 +294,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "7Rcpg4PAkKs",
+     "title": "Goat problems…",
+     "published": "2026-11-30T23:33:57+00:00",
+     "short": true
+    },
+    {
      "id": "DIZKn6SMre0",
      "title": "I Am Asking Michelle Cottrell to Adopt Me",
      "published": "2026-11-30T03:40:17+00:00",
@@ -375,12 +381,6 @@
      "id": "ShdFvb5MfAc",
      "title": "Her ex must’ve been a chicken…",
      "published": "2026-11-23T12:01:10+00:00",
-     "short": true
-    },
-    {
-     "id": "c77xusSDVKY",
-     "title": "Too fat to fly 😂",
-     "published": "2026-11-22T16:04:51+00:00",
      "short": true
     }
    ]
@@ -1254,6 +1254,12 @@
    "title": "Joe Scott",
    "videos": [
     {
+     "id": "VCCSsqwQ5sw",
+     "title": "The “Little Weirdos” We Found In The Mariana Trench",
+     "published": "2026-12-01T01:27:29+00:00",
+     "short": false
+    },
+    {
      "id": "rg1vYC3h7Sk",
      "title": "Roger Patterson Faked It. I’m Sorry.",
      "published": "2026-11-23T15:35:06+00:00",
@@ -1335,12 +1341,6 @@
      "id": "I6me9riotp0",
      "title": "We Stopped Going To The Moon For A Very Good Reason | Lightning Round",
      "published": "2026-08-31T16:20:42+00:00",
-     "short": false
-    },
-    {
-     "id": "ac1JdboPirs",
-     "title": "THIS Is Why We Don’t Call It “Asperger’s” Anymore",
-     "published": "2026-08-17T15:25:06+00:00",
      "short": false
     }
    ]
