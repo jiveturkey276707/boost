@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:51:55+00:00",
+ "updated": "2026-12-02T02:21:53+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -966,6 +966,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "dD6xbANTaS8",
+     "title": "How do you get your team to care?",
+     "published": "2026-12-02T00:30:16+00:00",
+     "short": true
+    },
+    {
      "id": "hrkznxofHrI",
      "title": "When did we all decide that we were god?",
      "published": "2026-12-01T20:45:15+00:00",
@@ -1047,12 +1053,6 @@
      "id": "xee2IdXcKtA",
      "title": "Is it easy to make $1M?",
      "published": "2026-11-27T17:00:34+00:00",
-     "short": true
-    },
-    {
-     "id": "SqtuAT7SlII",
-     "title": "If you feel like you're losing, watch this",
-     "published": "2026-11-27T14:03:39+00:00",
      "short": true
     }
    ]
