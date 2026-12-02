@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:22:16+00:00",
+ "updated": "2026-12-02T17:10:40+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -966,6 +966,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "P6rdeUmjAh8",
+     "title": "Why a million looks easy online",
+     "published": "2026-12-02T16:13:13+00:00",
+     "short": true
+    },
+    {
      "id": "dD6xbANTaS8",
      "title": "How do you get your team to care?",
      "published": "2026-12-02T00:30:16+00:00",
@@ -1047,12 +1053,6 @@
      "id": "qKqtrMZP8wA",
      "title": "I wish I'd heard this sooner",
      "published": "2026-11-27T21:30:32+00:00",
-     "short": true
-    },
-    {
-     "id": "xee2IdXcKtA",
-     "title": "Is it easy to make $1M?",
-     "published": "2026-11-27T17:00:34+00:00",
      "short": true
     }
    ]
@@ -1734,6 +1734,12 @@
    "title": "Sorted Food",
    "videos": [
     {
+     "id": "Gh6NjgmUYqc",
+     "title": "Reviewing 12 Kitchen Gifts: Genius or Gimmick?",
+     "published": "2026-12-02T17:00:21+00:00",
+     "short": false
+    },
+    {
      "id": "qIxfO1WlfXc",
      "title": "Chefs Turn a £265 Advent Calendar Into Dinner",
      "published": "2026-11-30T17:00:03+00:00",
@@ -1816,12 +1822,6 @@
      "title": "Japanese Food & Gadgets Marathon | Sorted Food",
      "published": "2026-11-21T10:00:17+00:00",
      "short": false
-    },
-    {
-     "id": "MNS3nQPxmS0",
-     "title": "1 of these dishes has been sabotaged… Would you dare take the one on a different coloured plate?!",
-     "published": "2026-11-20T15:00:03+00:00",
-     "short": true
     }
    ]
   },
@@ -1829,6 +1829,12 @@
    "id": "UCqoAEDirJPjEUFcF2FklnBA",
    "title": "StarTalk",
    "videos": [
+    {
+     "id": "7GBPufUpqfY",
+     "title": "Imagine getting a push notification before a star explodes 💀",
+     "published": "2026-12-02T16:00:06+00:00",
+     "short": true
+    },
     {
      "id": "m69knyJKQbE",
      "title": "Why have we never landed a spacecraft on Mercury?",
@@ -1911,12 +1917,6 @@
      "id": "HDoPPFsVHmw",
      "title": "Neil & Jordan Confront Conspiracies | Cosmic Queries #116",
      "published": "2026-11-17T18:04:49+00:00",
-     "short": false
-    },
-    {
-     "id": "IOPNaFKEbRc",
-     "title": "Why You Don’t Actually Want to Lose Weight...",
-     "published": "2026-11-12T23:17:32+00:00",
      "short": false
     }
    ]
