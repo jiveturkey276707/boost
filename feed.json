@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-03T18:44:07+00:00",
+ "updated": "2026-12-03T19:09:36+00:00",
  "channels": {
+  "abrahamhicks": {
+   "id": "UCnBfVA-8WFwOXACivW1rPyA",
+   "title": "Abraham-Hicks Publications",
+   "videos": [
+    {
+     "id": "NG0JjbTBJ88",
+     "title": "Official Book Preview #2 - “The Art of Allowing” by Esther and Jerry Hicks",
+     "published": "2026-11-25T15:54:12+00:00",
+     "short": false
+    },
+    {
+     "id": "Wqb9RJX9tCQ",
+     "title": "New book preview - It's All About Balance - You won't need patience to practice this...",
+     "published": "2026-11-18T16:05:27+00:00",
+     "short": true
+    },
+    {
+     "id": "OIIOBskGrqs",
+     "title": "Abraham explains why the Universe is hearing “YES” when you shout “NO!” (The Value of Contrast)",
+     "published": "2026-11-13T22:13:38+00:00",
+     "short": true
+    },
+    {
+     "id": "EEg0SOK4niI",
+     "title": "Official Book Preview - Segment Intending #AbrahamHicks #EstherHicks #LawOfAttraction #Manifestation",
+     "published": "2026-11-09T20:00:20+00:00",
+     "short": true
+    },
+    {
+     "id": "5Sa4uX1dr1I",
+     "title": "Official Book Preview - Discovering Your Hindering Beliefs #AbrahamHicks #EstherHicks #Energy",
+     "published": "2026-11-06T20:08:05+00:00",
+     "short": true
+    },
+    {
+     "id": "v3mP5Y2CO7c",
+     "title": "Official Book Preview - \"The Art of Allowing\" by Esther and Jerry Hicks",
+     "published": "2026-11-02T13:00:07+00:00",
+     "short": false
+    },
+    {
+     "id": "FeCie162rck",
+     "title": "Abraham RARELY Gives Homework! — excerpted from the 2018 Law of Attraction Greek Islands Cruise",
+     "published": "2023-09-20T19:27:42+00:00",
+     "short": false
+    },
+    {
+     "id": "TKHde5J0W2U",
+     "title": "Your Bag of Marbles — Abraham NOW excerpt from September 5, 2023",
+     "published": "2023-09-06T22:19:15+00:00",
+     "short": false
+    },
+    {
+     "id": "81p-hzhz3fE",
+     "title": "The Structure of This Universe — Abraham NOW excerpt from April 2, 2022",
+     "published": "2022-04-13T15:46:46+00:00",
+     "short": false
+    },
+    {
+     "id": "_VeFzz_dupk",
+     "title": "Video question submissions — something new and fun for Abraham NOW!",
+     "published": "2021-12-06T23:01:25+00:00",
+     "short": false
+    },
+    {
+     "id": "BhyLEfpJjis",
+     "title": "Abraham NOW excerpt from November 28, 2020",
+     "published": "2020-12-03T14:32:39+00:00",
+     "short": false
+    },
+    {
+     "id": "1Fu4dMZ2szk",
+     "title": "Abraham NOW excerpt from October 31, 2020 regarding US election",
+     "published": "2020-10-31T22:15:17+00:00",
+     "short": false
+    },
+    {
+     "id": "XaoQWcg0QhI",
+     "title": "Abraham NOW excerpt from September 19, 2020",
+     "published": "2020-10-23T20:02:40+00:00",
+     "short": false
+    },
+    {
+     "id": "GW8EJr7eck4",
+     "title": "Abraham NOW excerpt - June 18, 2020",
+     "published": "2020-06-26T20:45:31+00:00",
+     "short": false
+    },
+    {
+     "id": "cqVrAHx0-Kk",
+     "title": "Abraham NOW - March 21, 2020",
+     "published": "2020-04-13T16:56:21+00:00",
+     "short": false
+    }
+   ]
+  },
   "alisiddiqcomedy": {
    "id": "UCp1m5biWDhP6ogRCpD-qKpw",
    "title": "Ali Siddiq",
@@ -1367,6 +1463,12 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "n31MkL5xKJU",
+     "title": "The Lincoln Mark VIII Was the End of Old-School Luxury",
+     "published": "2026-12-03T19:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "3hc0D82p8hM",
      "title": "The Lincoln Mark VIII Was the End of Old-School Luxury",
      "published": "2026-12-03T16:55:21+00:00",
@@ -1449,12 +1551,6 @@
      "title": "The New 2027 Volkswagen Atlas Is a Huge Improvement",
      "published": "2026-11-24T19:00:06+00:00",
      "short": true
-    },
-    {
-     "id": "CVHP_E5kFQU",
-     "title": "The New 2027 Volkswagen Atlas Is a Huge Improvement",
-     "published": "2026-11-24T16:55:26+00:00",
-     "short": false
     }
    ]
   },
@@ -2702,6 +2798,102 @@
      "id": "iiRGQ7k7d5g",
      "title": "Prison: a great way to save some cash?",
      "published": "2026-11-24T13:23:03+00:00",
+     "short": true
+    }
+   ]
+  },
+  "jayshetty": {
+   "id": "UCbV60AGIHKz2xIGvbk0LLvg",
+   "title": "Jay Shetty",
+   "videos": [
+    {
+     "id": "JrzMkkK5MOs",
+     "title": "Do These Four Things Every Night",
+     "published": "2026-12-03T13:00:33+00:00",
+     "short": false
+    },
+    {
+     "id": "HbYvsD9iUsA",
+     "title": "How To Talk To ANYONE",
+     "published": "2026-11-23T13:00:38+00:00",
+     "short": false
+    },
+    {
+     "id": "i4Z8VZZMO8Y",
+     "title": "7 Years of Podcast Knowledge in 13 Minutes",
+     "published": "2026-10-22T12:00:08+00:00",
+     "short": false
+    },
+    {
+     "id": "I3fv3yqh6fY",
+     "title": "How I Prepared to Interview Sylvester Stallone",
+     "published": "2026-10-01T15:24:07+00:00",
+     "short": false
+    },
+    {
+     "id": "ehwrLdJm7t0",
+     "title": "How I Built A $100M Podcast",
+     "published": "2026-09-25T12:00:21+00:00",
+     "short": false
+    },
+    {
+     "id": "xs1rSdbtHDs",
+     "title": "Jay Shetty's Morning Routine",
+     "published": "2026-08-31T12:30:20+00:00",
+     "short": false
+    },
+    {
+     "id": "uddC5U7_cjQ",
+     "title": "Don't fall in love too fast ❤️ #jayshetty #shorts",
+     "published": "2026-07-28T13:00:02+00:00",
+     "short": true
+    },
+    {
+     "id": "hjYMeIy9TyE",
+     "title": "Therapy is exhausting...",
+     "published": "2026-07-23T15:26:10+00:00",
+     "short": false
+    },
+    {
+     "id": "7uIoaENOFdo",
+     "title": "Therapy is exhausting...",
+     "published": "2026-07-23T12:30:10+00:00",
+     "short": true
+    },
+    {
+     "id": "X6gPf9VAvIc",
+     "title": "Weak people VS strong people ❤️ #jayshetty #shorts",
+     "published": "2026-07-21T11:45:17+00:00",
+     "short": true
+    },
+    {
+     "id": "jzCM-vmAPyY",
+     "title": "Your focus is everything ❤️ #jayshetty #shorts",
+     "published": "2026-07-16T13:30:22+00:00",
+     "short": true
+    },
+    {
+     "id": "3SBi9WaFQaA",
+     "title": "It's okay to fail ❤️ #jayshetty #shorts",
+     "published": "2026-07-14T12:45:01+00:00",
+     "short": true
+    },
+    {
+     "id": "_rGeKdk0oIU",
+     "title": "What is for you will never miss you ❤️ #jayshetty #shorts",
+     "published": "2026-07-09T13:15:05+00:00",
+     "short": true
+    },
+    {
+     "id": "GshlKAzNUOM",
+     "title": "No one is going to remember this.. #jayshetty #shorts",
+     "published": "2026-07-07T13:30:23+00:00",
+     "short": true
+    },
+    {
+     "id": "Uu_dDRpApks",
+     "title": "Don't forget to check in on your people ❤️ #jayshetty #shorts",
+     "published": "2026-07-02T12:15:01+00:00",
      "short": true
     }
    ]
@@ -5738,6 +5930,102 @@
      "id": "a-KAaIWmQdU",
      "title": "Trevor Noah: Pilots Never Tell You When Something's Wrong",
      "published": "2026-11-27T16:00:37+00:00",
+     "short": false
+    }
+   ]
+  },
+  "UCs2nMAtEoZf_FYRqdR9IggQ": {
+   "id": "UCs2nMAtEoZf_FYRqdR9IggQ",
+   "title": "Mobb Deep",
+   "videos": [
+    {
+     "id": "mkVtJwRg3qw",
+     "title": "12.19 POP-UP Mass Appeal x Marvel Legend Has It VARIANT COVER Series - details in comments",
+     "published": "2025-12-17T20:53:06+00:00",
+     "short": true
+    },
+    {
+     "id": "sLESpF6kg5o",
+     "title": "Zohran Mamdani knows the M-O-B-B? 🎧 via @track-star-show",
+     "published": "2025-11-08T19:00:50+00:00",
+     "short": true
+    },
+    {
+     "id": "NROwKJIw6Jc",
+     "title": "Mobb Deep - Down For You ft. Nas x Jorja Smith [Official Video]",
+     "published": "2025-10-10T13:00:07+00:00",
+     "short": false
+    },
+    {
+     "id": "_noP--J_n8c",
+     "title": "Against The World video out now! #mobbdeep",
+     "published": "2025-10-04T02:35:32+00:00",
+     "short": true
+    },
+    {
+     "id": "0GE2T6NUc2I",
+     "title": "Taj Mahal prod by @alanthechemist out now! INFINITE out 10/10",
+     "published": "2025-09-26T04:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "zX1DMqB_HE0",
+     "title": "Mobb Deep - The Making of 'Shook Ones, Pt. II' (Vevo Footnotes)",
+     "published": "2023-08-17T16:00:56+00:00",
+     "short": false
+    },
+    {
+     "id": "h1YQaI6Butw",
+     "title": "Mobb Deep - Trife Life (Official Audio)",
+     "published": "2020-05-04T20:13:07+00:00",
+     "short": false
+    },
+    {
+     "id": "51qX7C3KAXE",
+     "title": "Mobb Deep - Temperature's Rising (Official Audio) ft. Crystal Johnson",
+     "published": "2020-04-24T23:11:57+00:00",
+     "short": false
+    },
+    {
+     "id": "q5apUhTJdwE",
+     "title": "Mobb Deep - The Start of Your Ending (41st Side) (Official Audio)",
+     "published": "2020-04-24T07:00:33+00:00",
+     "short": false
+    },
+    {
+     "id": "unN7GfhHfPI",
+     "title": "Mobb Deep - Lifestyles of the Infamous (Infamous Sessions Mix - Official Audio)",
+     "published": "2020-04-24T07:00:32+00:00",
+     "short": false
+    },
+    {
+     "id": "_rXHhnnmEDs",
+     "title": "Mobb Deep - Shook Ones, Part I (Official Audio)",
+     "published": "2020-04-24T07:00:21+00:00",
+     "short": false
+    },
+    {
+     "id": "nfM43P_kIFU",
+     "title": "Mobb Deep - Survival of the Fittest (Official Audio)",
+     "published": "2020-04-24T07:00:20+00:00",
+     "short": false
+    },
+    {
+     "id": "TvUj93m2rj8",
+     "title": "Mobb Deep - Up North Trip (Official Audio)",
+     "published": "2020-04-24T07:00:19+00:00",
+     "short": false
+    },
+    {
+     "id": "iLbp8xLV6os",
+     "title": "Mobb Deep - Cradle to the Grave (Official Audio)",
+     "published": "2020-04-24T07:00:16+00:00",
+     "short": false
+    },
+    {
+     "id": "MDqfgvIp6Ys",
+     "title": "Mobb Deep - (The Grave Prelude) (Official Audio)",
+     "published": "2020-04-24T07:00:11+00:00",
      "short": false
     }
    ]
