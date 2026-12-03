@@ -95,44 +95,52 @@ h1{font-family:var(--display);font-weight:400;font-size:clamp(46px,11vw,104px);l
 .empty{background:var(--panel);border:1px dashed var(--line);border-radius:14px;padding:16px;color:var(--muted)}
 .picks{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;align-items:start}
 .picks>div{min-width:0;overflow:hidden}
+
+.mix{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));grid-auto-flow:dense;gap:10px}
+.mix .vid.long{grid-column:span 2}
+.vid .chip2{position:absolute;top:8px;left:8px;font:500 10px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#fff;padding:4px 7px;border-radius:6px}
+.vid .wrap2{position:relative}
+.vid.short .cap b{font-size:13px}
+.explore{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
+.explore .card{min-height:190px}
+.explore .card .big{font-size:26px}
+#crewLinks{display:flex;flex-direction:column;gap:14px}
 </style>
 </head>
 <body>
-
 <div class="wrap">
-  <nav class="rail" id="rail" aria-label="Boost times"></nav>
   <header class="hero">
     <div class="hero-txt">
       <div class="eyebrow" id="eyebrow"></div>
-      <h1 id="title"></h1>
+      <h1 id="title">Boost</h1>
       <p class="hype" id="hype"></p>
     </div>
     <div class="actions">
-      <button class="btn primary" id="surprise" type="button">Surprise me</button>
-      <button class="btn ghost" id="shuffle" type="button">Shuffle this set</button>
+      <button class="btn primary" id="remix" type="button">New mix</button>
+      <button class="btn ghost" id="surprise" type="button">Surprise me</button>
     </div>
   </header>
   <nav class="feeds" aria-label="My feeds">
     <a href="https://www.instagram.com/" target="_blank" rel="noopener"><b>My Instagram feed</b><small>@jive_turkey.276707</small></a>
     <a href="https://www.tiktok.com/following" target="_blank" rel="noopener"><b>My TikTok feed</b><small>@jive_turkey.276707</small></a>
   </nav>
-  <section class="sec" id="dropsSec">
-    <h2>Fresh drops</h2>
-    <p class="note" id="dropsNote">Newest videos from your channels. Tap to play here.</p>
-    <div class="drops" id="drops"></div>
+  <section class="sec">
+    <p class="note" id="mixNote">Loading your mix…</p>
+    <div class="mix" id="mix"></div>
   </section>
   <section class="sec" id="picksSec" hidden>
     <h2>Your picks</h2>
     <p class="note">Posts you saved in picks.txt.</p>
     <div class="picks" id="picks"></div>
   </section>
-  <h2 class="sec" style="font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:28px;margin:0 0 4px">Explore</h2>
-  <div class="meta" id="meta"></div>
-  <main class="grid" id="grid"></main>
-  <section class="crew" id="crew"><h2 id="crewTitle"></h2><div id="crewLinks"></div></section>
-  <p class="foot">Tip: edit channels.json to change which YouTube channels play, and picks.txt to add Instagram or TikTok posts. New picks every day. Tap a card to open the photos or video. Cards you've opened today fade out.</p>
+  <section class="sec">
+    <h2>More to explore</h2>
+    <p class="note">Tap to open photos and videos.</p>
+    <div class="explore" id="explore"></div>
+  </section>
+  <section class="crew" id="crew"><h2>Your follows</h2><div id="crewLinks"></div></section>
+  <p class="foot">Every boost is a fresh mix with at least two picks from each topic. Videos you've played are skipped for a week. Edit channels.json to change channels and picks.txt to add Instagram or TikTok posts.</p>
 </div>
-
 <script>
 const yt=q=>"https://www.youtube.com/results?search_query="+encodeURIComponent(q);
 const img=q=>"https://www.google.com/search?tbm=isch&q="+encodeURIComponent(q);
@@ -255,116 +263,114 @@ const CORE=[
   lx("Tailored","bespoke suit tailoring","Made to measure"),lx("Penthouse life","penthouse tour","High up")]
 ];
 
-/* ---------- live videos + picks (self-hosted only) ---------- */
-let CH=null, FEED=null, PICKS=[];
-function dataUrl(file){
-  const host=location.hostname;
+
+const W2=W;
+const TOPICS=[
+ {id:"cars",label:"Cars",colors:["#8c1d18","#1a0b0a"],cards:SLOTS[1].pool},
+ {id:"travel",label:"Travel",colors:["#0e5a6b","#071a1f"],cards:SLOTS[3].pool},
+ {id:"food",label:"Food",colors:["#9b4a12","#1d1007"],cards:SLOTS[2].pool},
+ {id:"sneakers",label:"Kicks & fits",colors:["#3d3a8f","#0f0e24"],cards:SLOTS[4].pool},
+ {id:"hiphop",label:"Hip hop",colors:["#6b2a5e","#1a0a17"],cards:SLOTS[5].pool.filter(x=>x.sub==="Live")},
+ {id:"comedy",label:"Comedy",colors:["#8a2b4a","#1c0a10"],cards:SLOTS[5].pool.filter(x=>x.sub==="Comedy")},
+ {id:"science",label:"Curiosity",colors:["#1f5f8a","#08151f"],cards:[W2("Space in 4K","space documentary 4K","Space"),W2("Engineering marvels","engineering megastructures documentary","Engineering"),W2("Future tech","future technology","Tech"),W2("Deep ocean","deep sea documentary","Ocean")]},
+ {id:"lifestyle",label:"Lifestyle",colors:["#7a5a12","#1c1408"],cards:SLOTS[0].pool},
+ {id:"hustle",label:"Hustle",colors:["#a36a00","#1d1203"],cards:CORE[0]},
+ {id:"calm",label:"Calm",colors:["#2f6656","#0a1a15"],cards:CORE[1]},
+ {id:"manifest",label:"Manifest",colors:["#5b3f8c","#140e22"],cards:CORE[2]},
+ {id:"luxury",label:"Luxe",colors:["#7a6440","#17120b"],cards:CORE[3]},
+];
+const PER_TOPIC=2;
+const TITLES=["Build the empire","Go anywhere","New metal","Fresh pairs","Golden era","Eat the world","Stay hungry","Freedom of movement"];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const rnd=a=>a[Math.floor(Math.random()*a.length)];
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function ago(iso){const d=(Date.now()-new Date(iso))/864e5;if(d<1){const h=Math.max(1,Math.round(d*24));return h+"h ago"}if(d<30)return Math.round(d)+"d ago";if(d<365)return Math.round(d/30)+"mo ago";return Math.round(d/365)+"y ago"}
+
+let played={};try{played=JSON.parse(localStorage.getItem("boost-played")||"{}");const cut=Date.now()-7*864e5;for(const k in played)if(played[k]<cut)delete played[k]}catch(e){}
+function savePlayed(){try{localStorage.setItem("boost-played",JSON.stringify(played))}catch(e){}}
+
+function dataUrl(file){const host=location.hostname;
   if(host.endsWith(".github.io")){const user=host.split(".")[0];const seg=location.pathname.split("/").filter(Boolean)[0];
     const repo=seg&&!seg.includes(".")?seg:host;return `https://raw.githubusercontent.com/${user}/${repo}/main/${file}?t=${Date.now()}`}
-  return file+"?t="+Date.now();
+  return file+"?t="+Date.now()}
+async function getRaw(f){try{const r=await fetch(dataUrl(f),{cache:"no-store"});if(r.ok)return r.text()}catch(e){}
+  try{const r=await fetch(f+"?t="+Date.now());if(r.ok)return r.text()}catch(e){}return null}
+async function getJSON(f){const t=await getRaw(f);try{return t?JSON.parse(t):null}catch(e){return null}}
+
+let CH={},FEED={channels:{}},PICKS=[];
+const weight=v=>{const age=Math.max(0,(Date.now()-new Date(v.published))/864e5);return Math.exp(-age/21)+0.05};
+function wpick(arr){const tot=arr.reduce((s,v)=>s+v.w,0);let r=Math.random()*tot;for(const v of arr){r-=v.w;if(r<=0)return v}return arr[arr.length-1]}
+
+function buildMix(){
+  const vids=[],fallback=[];
+  TOPICS.forEach(t=>{
+    let pool=[];(CH[t.id]||[]).forEach(h=>{const c=FEED.channels&&FEED.channels[h];if(c)c.videos.forEach(v=>pool.push({...v,ch:c.title||h,h,topic:t}))});
+    const fresh=pool.filter(v=>!played[v.id]);if(fresh.length>=PER_TOPIC)pool=fresh;
+    const usedCh={};let got=0;
+    for(let k=0;k<PER_TOPIC&&pool.length;k++){
+      let cand=pool;const sh=cand.filter(v=>v.short);if(sh.length&&Math.random()<0.75)cand=sh;
+      const nc=cand.filter(v=>!usedCh[v.h]);if(nc.length)cand=nc;
+      cand.forEach(v=>v.w=weight(v));const v=wpick(cand);usedCh[v.h]=1;vids.push(v);got++;pool=pool.filter(x=>x!==v)}
+    const left=shuffle(t.cards.slice());for(let k=got;k<PER_TOPIC&&left.length;k++)fallback.push({...left.pop(),topic:t});
+  });
+  return {vids:shuffle(vids),fallback};
 }
-async function getJSON(f){try{const r=await fetch(dataUrl(f),{cache:"no-store"});if(r.ok)return r.json()}catch(e){}
-  try{const r=await fetch(f+"?t="+Date.now());if(r.ok)return r.json()}catch(e){}return null}
-async function getText(f){try{const r=await fetch(dataUrl(f),{cache:"no-store"});if(r.ok)return r.text()}catch(e){}
-  try{const r=await fetch(f+"?t="+Date.now());if(r.ok)return r.text()}catch(e){}return ""}
-function ago(iso){const d=(Date.now()-new Date(iso))/864e5;if(d<1){const h=Math.max(1,Math.round(d*24));return h+"h ago"}if(d<30)return Math.round(d)+"d ago";return Math.round(d/30)+"mo ago"}
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-function vidTile(v){const d=document.createElement("div");d.className="vid"+(v.short?" short":"");
-  d.innerHTML=`<button class="frame" type="button" aria-label="Play ${esc(v.title)}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg"><span class="play">▶ ${v.short?"SHORT":"PLAY"}</span></button>
+
+function vidTile(v){const d=document.createElement("div");d.className="vid "+(v.short?"short":"long");
+  d.innerHTML=`<div class="wrap2"><button class="frame" type="button" aria-label="Play ${esc(v.title)}"><img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg"><span class="play">▶ ${v.short?"SHORT":"PLAY"}</span></button>
+    <span class="chip2" style="background:${v.topic.colors[0]}">${esc(v.topic.label)}</span></div>
     <div class="cap"><b>${esc(v.title)}</b><small>${esc(v.ch)} · ${ago(v.published)}</small></div>`;
-  d.querySelector(".frame").onclick=e=>{const f=document.createElement("iframe");
+  d.querySelector(".frame").onclick=e=>{played[v.id]=Date.now();savePlayed();const f=document.createElement("iframe");
     f.src=`https://www.youtube-nocookie.com/embed/${v.id}?autoplay=1&playsinline=1&rel=0${v.short?"&loop=1&playlist="+v.id:""}`;
     f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=v.title;
     e.currentTarget.replaceWith(f)};
   return d}
-function renderDrops(s){
-  const box=$("drops");box.innerHTML="";
-  if(!CH||!FEED){$("dropsNote").textContent="Loading videos…";return}
-  const handles=[...(CH.always||[]),...(CH[s.id]||[])];
-  let all=[];
-  handles.forEach(h=>{const c=FEED.channels&&FEED.channels[h];if(!c)return;
-    c.videos.forEach(v=>all.push({...v,ch:c.title||h,h}))});
-  all.sort((a,b)=>b.published.localeCompare(a.published));
-  const cap=(list,n,max)=>{const per={};return list.filter(v=>{per[v.h]=(per[v.h]||0)+1;return per[v.h]<=max}).slice(0,n)};
-  const shorts=cap(all.filter(v=>v.short),12,3);
-  const longs=cap(all.filter(v=>!v.short),shorts.length>=6?4:8,2);
-  if(!shorts.length&&!longs.length){box.innerHTML=`<div class="empty">No videos yet. They appear after the update job runs on GitHub (every 3 hours, or run it by hand from the Actions tab).</div>`;
-    $("dropsNote").textContent="Newest videos from your channels.";return}
-  $("dropsNote").textContent="Shorts first, then longer videos. Tap to play here."+(FEED.updated?` Updated ${ago(FEED.updated)}.`:"");
-  if(shorts.length){const row=document.createElement("div");row.className="shorts";shorts.forEach(v=>row.appendChild(vidTile(v)));box.appendChild(row)}
-  if(longs.length){const g=document.createElement("div");g.className="longs";longs.forEach(v=>g.appendChild(vidTile(v)));box.appendChild(g)}
-}
-let igLoaded=false, ttLoaded=false;
-function loadScript(src){const s=document.createElement("script");s.async=true;s.src=src;document.body.appendChild(s)}
-function renderPicks(s){
-  const mine=PICKS.filter(p=>p.set===s.id||p.set==="all");
-  $("picksSec").hidden=!mine.length;const box=$("picks");box.innerHTML="";
-  mine.forEach(p=>{const d=document.createElement("div");
-    if(/instagram\.com/.test(p.url)){d.innerHTML=`<blockquote class="instagram-media" data-instgrm-permalink="${esc(p.url)}" data-instgrm-version="14" style="margin:0;width:100%;min-width:0;max-width:540px"><a href="${esc(p.url)}" target="_blank" rel="noopener">Open on Instagram</a></blockquote>`}
-    else if(/tiktok\.com/.test(p.url)){const id=(p.url.match(/video\/(\d+)/)||[])[1]||"";
-      d.innerHTML=`<blockquote class="tiktok-embed" cite="${esc(p.url)}" data-video-id="${id}" style="margin:0;max-width:605px;min-width:0"><section><a href="${esc(p.url)}" target="_blank" rel="noopener">Open on TikTok</a></section></blockquote>`}
-    else d.innerHTML=`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url)}</a>`;
-    box.appendChild(d)});
-  if(mine.some(p=>/instagram/.test(p.url))){if(igLoaded&&window.instgrm)window.instgrm.Embeds.process();else if(!igLoaded){igLoaded=true;loadScript("https://www.instagram.com/embed.js")}}
-  if(mine.some(p=>/tiktok/.test(p.url))){loadScript("https://www.tiktok.com/embed.js");ttLoaded=true}
-}
-async function loadLive(){
-  const [ch,feed,picks]=await Promise.all([getJSON("channels.json"),getJSON("feed.json"),getText("picks.txt")]);
-  CH=ch||{};FEED=feed||{channels:{}};
-  PICKS=picks.split(/\r?\n/).map(l=>l.trim()).filter(l=>l&&!l.startsWith("#")).map(l=>{const [set,...rest]=l.split(/\s+/);return{set:set.toLowerCase(),url:rest.join("")}}).filter(p=>p.url.startsWith("http"));
-  render();
-}
-const STARTS=[0,9,11.5,14,16,18]; // hour each slot takes over
-const PER=6;
-
-const today=new Date().toISOString().slice(0,10);
-const seenKey="boost-seen-"+today;
-let seen={};try{seen=JSON.parse(localStorage.getItem(seenKey)||"{}")}catch(e){}
-function saveSeen(){try{localStorage.setItem(seenKey,JSON.stringify(seen))}catch(e){}}
-
-function rng(seed){let h=2166136261;for(const c of seed){h^=c.charCodeAt(0);h=Math.imul(h,16777619)}return()=>{h^=h<<13;h^=h>>>17;h^=h<<5;return((h>>>0)%1e6)/1e6}}
-function pick(pool,seed){const r=rng(seed),a=pool.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,PER)}
-
-const $=id=>document.getElementById(id);
-let current, extra=0;
-
-function nowSlot(){const d=new Date(),h=d.getHours()+d.getMinutes()/60;let i=0;STARTS.forEach((s,k)=>{if(h>=s)i=k});return SLOTS[i].id}
+function cardEl(it,i){const a=document.createElement("a");a.className="card";a.href=it.href;a.target="_blank";a.rel="noopener";
+  const col=it.colors||it.topic.colors;a.style.background=`linear-gradient(${120+((i*37)%80)}deg,${col[0]},${col[1]})`;
+  a.innerHTML=`<span class="kind">${esc(it.topic.label)} · ${esc(it.kind.split("·").pop().trim())}</span><div><div class="big">${esc(it.big)}</div>${it.sub?`<div class="sub">${esc(it.sub)}</div>`:""}</div>`;
+  return a}
 
 function render(){
-  const s=SLOTS.find(x=>x.id===current)||SLOTS[0];
-  $("rail").innerHTML="";
-  SLOTS.forEach(x=>{const b=document.createElement("button");b.className="chip";b.type="button";
-    b.setAttribute("aria-pressed",x.id===s.id);b.innerHTML=`${x.chip}<small>${x.time}</small>`;
-    b.onclick=()=>{location.hash=x.id};$("rail").appendChild(b);
-    if(x.id===s.id)requestAnimationFrame(()=>b.scrollIntoView({inline:"center",block:"nearest"}))});
-  $("eyebrow").textContent=`${s.chip} boost · ${s.time}`;
-  $("title").textContent=s.title;$("hype").textContent=s.hype;
-  const items=pick(s.pool,today+s.id+extra);
-  CORE.forEach((pool,k)=>{const c=pick(pool,today+s.id+"core"+k+extra)[0];items.splice(1+k*2,0,c)});
-  $("meta").textContent=`${PER} ${s.chip.toLowerCase()} picks + hustle, calm, manifest and luxe · ${new Date().toLocaleDateString(undefined,{weekday:"long",month:"short",day:"numeric"})}`;
-  $("grid").innerHTML="";
-  items.forEach((it,i)=>{const a=document.createElement("a");a.className="card"+(seen[it.href]?" seen":"");
-    a.href=it.href;a.target="_blank";a.rel="noopener";
-    const ang=120+((i*37)%80);
-    const col=it.colors||s.colors;
-    a.style.background=`linear-gradient(${ang}deg,${col[0]},${col[1]})`;
-    a.innerHTML=`<span class="kind">${it.kind}</span><div><div class="big">${it.big}</div>${it.sub?`<div class="sub">${it.sub}</div>`:""}</div>`;
-    a.addEventListener("click",()=>{seen[it.href]=1;saveSeen();a.classList.add("seen")});
-    $("grid").appendChild(a)});
-  renderDrops(s);renderPicks(s);
-  $("crew").hidden=false;
-  $("crewTitle").textContent="Your follows";
-  const groups={};[["YouTube","garyvee","Hustle"],["TikTok","garyvee","Hustle"]].concat(s.crew).forEach(([p,h,g])=>{(groups[g||"Your follows"]=groups[g||"Your follows"]||[]).push([p,h])});
-  $("crewLinks").innerHTML=Object.entries(groups).map(([g,list])=>`<div class="grp"><h3>${g}</h3><div>${list.map(([p,h])=>`<a href="${p==="TikTok"?tt(h):ytc(h)}" target="_blank" rel="noopener"><b>${p}</b> @${h}</a>`).join("")}</div></div>`).join("");
+  const now=new Date();
+  $("eyebrow").textContent=now.toLocaleDateString(undefined,{weekday:"long"})+" · "+now.toLocaleTimeString(undefined,{hour:"numeric",minute:"2-digit"})+" boost";
+  $("title").textContent=rnd(TITLES);
+  const {vids,fallback}=buildMix();
+  const box=$("mix");box.innerHTML="";vids.forEach(v=>box.appendChild(vidTile(v)));
+  const topicsWithVids=new Set(vids.map(v=>v.topic.id)).size;
+  $("hype").textContent=`${vids.length} videos across ${topicsWithVids} topics. Tap New mix for another round.`;
+  $("mixNote").textContent=vids.length?`Shorts first when there are any. Tap to play here.${FEED.updated?" Videos updated "+ago(FEED.updated)+".":""}`:"No videos yet. They appear after the update job runs on GitHub.";
+  const extra=[];while(extra.length<6){const t=rnd(TOPICS);const c=rnd(t.cards);if(c&&!extra.some(x=>x.href===c.href)&&!fallback.some(x=>x.href===c.href))extra.push({...c,topic:t})}
+  const ex=$("explore");ex.innerHTML="";fallback.concat(extra).forEach((c,i)=>ex.appendChild(cardEl(c,i)));
+  renderPicks();
 }
-function route(){const h=location.hash.slice(1);current=SLOTS.some(s=>s.id===h)?h:nowSlot();extra=0;render();window.scrollTo(0,0)}
-$("shuffle").onclick=()=>{extra++;render()};
-$("surprise").onclick=()=>{const all=SLOTS.flatMap(s=>s.pool).concat(CORE.flat());const r=all[Math.floor(Math.random()*all.length)];seen[r.href]=1;saveSeen();
-  const a=document.createElement("a");a.href=r.href;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove();render()};
-addEventListener("hashchange",route);
-route();
-loadLive();
+function loadScript(src){const s=document.createElement("script");s.async=true;s.src=src;document.body.appendChild(s)}
+let igLoaded=false;
+function renderPicks(){
+  $("picksSec").hidden=!PICKS.length;const box=$("picks");box.innerHTML="";
+  PICKS.forEach(p=>{const d=document.createElement("div");
+    if(/instagram\.com/.test(p.url))d.innerHTML=`<blockquote class="instagram-media" data-instgrm-permalink="${esc(p.url)}" data-instgrm-version="14" style="margin:0;width:100%;min-width:0;max-width:540px"><a href="${esc(p.url)}" target="_blank" rel="noopener">Open on Instagram</a></blockquote>`;
+    else if(/tiktok\.com/.test(p.url)){const id=(p.url.match(/video\/(\d+)/)||[])[1]||"";d.innerHTML=`<blockquote class="tiktok-embed" cite="${esc(p.url)}" data-video-id="${id}" style="margin:0;max-width:605px;min-width:0"><section><a href="${esc(p.url)}" target="_blank" rel="noopener">Open on TikTok</a></section></blockquote>`}
+    else d.innerHTML=`<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.url)}</a>`;
+    box.appendChild(d)});
+  if(PICKS.some(p=>/instagram/.test(p.url))){if(igLoaded&&window.instgrm)window.instgrm.Embeds.process();else if(!igLoaded){igLoaded=true;loadScript("https://www.instagram.com/embed.js")}}
+  if(PICKS.some(p=>/tiktok/.test(p.url)))loadScript("https://www.tiktok.com/embed.js");
+}
+function renderCrew(){
+  const groups={};[["YouTube","garyvee","Hustle"],["TikTok","garyvee","Hustle"]].concat(...SLOTS.map(s=>s.crew.map(c=>[c[0],c[1],c[2]||({midmorning:"Cars",noon:"Food"}[s.id])||"More"]))).forEach(([p,h,g])=>{g=g||"More";(groups[g]=groups[g]||[]).push([p,h])});
+  $("crewLinks").innerHTML=Object.entries(groups).map(([g,list])=>`<div class="grp"><h3>${esc(g)}</h3><div>${list.map(([p,h])=>`<a href="${p==="TikTok"?tt(h):ytc(h)}" target="_blank" rel="noopener"><b>${p}</b> @${esc(h)}</a>`).join("")}</div></div>`).join("");
+}
+$("remix").onclick=()=>{render();window.scrollTo({top:0,behavior:"smooth"})};
+$("surprise").onclick=()=>{const t=rnd(TOPICS),c=rnd(t.cards);const a=document.createElement("a");a.href=c.href;a.target="_blank";a.rel="noopener";document.body.appendChild(a);a.click();a.remove()};
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible"&&Date.now()-lastRender>30*60e3){lastRender=Date.now();render()}});
+let lastRender=Date.now();
+(async()=>{
+  renderCrew();
+  const [ch,feed,picks]=await Promise.all([getJSON("channels.json"),getJSON("feed.json"),getRaw("picks.txt")]);
+  CH=ch||{};FEED=feed||{channels:{}};
+  PICKS=(picks||"").split(/\r?\n/).map(l=>l.trim()).filter(l=>l&&!l.startsWith("#")).map(l=>{const parts=l.split(/\s+/);const url=parts.find(x=>x.startsWith("http"))||"";return{url}}).filter(p=>p.url);
+  render();
+})();
 </script>
-
 </body>
 </html>

@@ -1,10 +1,96 @@
 {
-  "_note": "YouTube handles (without the @) whose newest videos play in each set. 'always' shows up in every set. Edit freely; the update job picks up changes on its next run.",
-  "always": ["garyvee", "lofigirl"],
-  "morning": ["life.uncontained", "skoteoutdoors", "blackbirdcoop"],
-  "midmorning": ["carwow", "DougDeMuro", "TheStraightPipes", "supercarblondie"],
-  "noon": ["bingingwithbabish", "altonbrown", "sortedfood", "goodmythicalmorning"],
-  "midafternoon": ["ceciliablomdahl", "greenergrass", "trektrendy", "downielive", "emmacruises"],
-  "lateafternoon": ["nike"],
-  "evening": ["joescott", "brightsunfilms", "StarTalk", "AllTheSmoke"]
+  "_note": "YouTube handles (without the @) for each topic. Every boost mixes in videos from every topic. Edit freely; the update job picks up changes on its next run.",
+  "cars": [
+    "carwow",
+    "DougDeMuro",
+    "TheStraightPipes",
+    "supercarblondie"
+  ],
+  "travel": [
+    "ceciliablomdahl",
+    "greenergrass",
+    "trektrendy",
+    "downielive",
+    "emmacruises"
+  ],
+  "food": [
+    "bingingwithbabish",
+    "altonbrown",
+    "sortedfood",
+    "goodmythicalmorning"
+  ],
+  "sneakers": [
+    "nike",
+    "jordan",
+    "complex"
+  ],
+  "hiphop": [
+    "nas",
+    "kendricklamar",
+    "jcole",
+    "bustarhymes",
+    "atribecalledquest",
+    "wutangclan",
+    "missyelliott",
+    "erykahbadu",
+    "common",
+    "mobbdeep",
+    "gangstarr",
+    "delasoul",
+    "clipse",
+    "bennythebutcher",
+    "conwaythemachine",
+    "fugees",
+    "outkast",
+    "NPRMusic"
+  ],
+  "comedy": [
+    "alisiddiqcomedy",
+    "nealbfree",
+    "joshjohnsoncomedy",
+    "netflixisajoke",
+    "trevornoah",
+    "marcmaronofficial",
+    "kevonstagestudios",
+    "baldxbrothers",
+    "tonybakercomedy",
+    "kevonstage",
+    "jimgaffigan",
+    "tahirmoore",
+    "youshouldknowpodcast",
+    "hasanminhaj",
+    "michelleisawolf",
+    "findingnimesh",
+    "theromeshshow",
+    "thedailyshow",
+    "LateNightSeth"
+  ],
+  "science": [
+    "joescott",
+    "brightsunfilms",
+    "StarTalk"
+  ],
+  "lifestyle": [
+    "life.uncontained",
+    "skoteoutdoors",
+    "blackbirdcoop"
+  ],
+  "hustle": [
+    "garyvee",
+    "TheDiaryOfACEO",
+    "etthehiphoppreacher"
+  ],
+  "calm": [
+    "lofigirl",
+    "calm"
+  ],
+  "manifest": [
+    "JayShettyPodcast",
+    "AbrahamHicksPublications",
+    "drjoedispenza"
+  ],
+  "luxury": [
+    "EnesYilmazer",
+    "LuxuryTravelExpert"
+  ]
 }
