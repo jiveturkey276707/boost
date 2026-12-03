@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:57:47+00:00",
+ "updated": "2026-12-03T02:33:47+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -966,6 +966,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "hUGy0aZwddw",
+     "title": "What Nike missed about resale",
+     "published": "2026-12-02T23:00:27+00:00",
+     "short": true
+    },
+    {
      "id": "k5D9lijc4OA",
      "title": "How Gary spotted YouTube early",
      "published": "2026-12-02T19:15:31+00:00",
@@ -1047,12 +1053,6 @@
      "id": "BTvsK-_2p98",
      "title": "Show People How to Use What You Sell",
      "published": "2026-11-28T17:00:26+00:00",
-     "short": true
-    },
-    {
-     "id": "Ww8emh6LcnM",
-     "title": "Listen to thsi video with your eyes closed",
-     "published": "2026-11-28T14:04:38+00:00",
      "short": true
     }
    ]
