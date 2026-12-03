@@ -1,0 +1,95 @@
+{
+  "_note": "YouTube handles (without the @) for each topic, or a channel ID starting with UC. Every boost mixes in videos from every topic. Edit freely; the update job picks up changes on its next run.",
+  "cars": [
+    "carwow",
+    "DougDeMuro",
+    "TheStraightPipes",
+    "supercarblondie"
+  ],
+  "travel": [
+    "ceciliablomdahl",
+    "greenergrass",
+    "trektrendy",
+    "downielive",
+    "emmacruises"
+  ],
+  "food": [
+    "bingingwithbabish",
+    "altonbrown",
+    "sortedfood",
+    "goodmythicalmorning"
+  ],
+  "sneakers": [
+    "nike",
+    "jordan",
+    "complex"
+  ],
+  "hiphop": [
+    "nas",
+    "kendricklamar",
+    "jcole",
+    "bustarhymes",
+    "atribecalledquest",
+    "wutangclan",
+    "missyelliott",
+    "erykahbadu",
+    "common",
+    "UCs2nMAtEoZf_FYRqdR9IggQ",
+    "gangstarr",
+    "delasoul",
+    "clipse",
+    "conwaythemachine",
+    "fugees",
+    "outkast",
+    "NPRMusic"
+  ],
+  "comedy": [
+    "alisiddiqcomedy",
+    "nealbfree",
+    "joshjohnsoncomedy",
+    "netflixisajoke",
+    "trevornoah",
+    "marcmaronofficial",
+    "kevonstagestudios",
+    "baldxbrothers",
+    "tonybakercomedy",
+    "kevonstage",
+    "jimgaffigan",
+    "tahirmoore",
+    "youshouldknowpodcast",
+    "hasanminhaj",
+    "michelleisawolf",
+    "findingnimesh",
+    "theromeshshow",
+    "thedailyshow",
+    "LateNightSeth"
+  ],
+  "science": [
+    "joescott",
+    "brightsunfilms",
+    "StarTalk"
+  ],
+  "lifestyle": [
+    "life.uncontained",
+    "skoteoutdoors",
+    "blackbirdcoop"
+  ],
+  "hustle": [
+    "garyvee",
+    "TheDiaryOfACEO",
+    "etthehiphoppreacher"
+  ],
+  "calm": [
+    "lofigirl",
+    "calm"
+  ],
+  "manifest": [
+    "jayshetty",
+    "abrahamhicks",
+    "drjoedispenza"
+  ],
+  "luxury": [
+    "EnesYilmazer",
+    "LuxuryTravelExpert"
+  ]
+}
