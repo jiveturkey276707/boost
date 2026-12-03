@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T08:43:08+00:00",
+ "updated": "2026-12-03T11:31:43+00:00",
  "channels": {
   "AllTheSmoke": {
    "id": "UC3A45obTvPvyaGdfeC07lyw",
@@ -1062,6 +1062,12 @@
    "title": "Good Mythical Morning",
    "videos": [
     {
+     "id": "Y3AW47NDFGw",
+     "title": "Are Holiday Foods Better Spicy?",
+     "published": "2026-12-03T11:00:07+00:00",
+     "short": false
+    },
+    {
      "id": "Ta0S5eUDQqI",
      "title": "Colin Farrell tries to guess who is Irish",
      "published": "2026-12-02T18:36:04+00:00",
@@ -1144,12 +1150,6 @@
      "title": "Brennan Lee Mulligan KNOWS about Putt-Putt ⛳️",
      "published": "2026-11-24T18:07:18+00:00",
      "short": true
-    },
-    {
-     "id": "rkjpUGx-Czw",
-     "title": "Can We Beat a Game Show Champion at Trivia? (Ft. Brennan Lee Mulligan)",
-     "published": "2026-11-24T11:00:15+00:00",
-     "short": false
     }
    ]
   },
