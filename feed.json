@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:10:29+00:00",
+ "updated": "2026-12-03T20:06:30+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,12 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "aMQzYEBxe-U",
+     "title": "Hotel Standards",
+     "published": "2026-12-03T20:00:08+00:00",
+     "short": true
+    },
+    {
      "id": "bn9D9fv0RJw",
      "title": "Shawn Wick",
      "published": "2026-12-03T17:00:16+00:00",
@@ -472,12 +478,6 @@
      "title": "Tony Baker Eats Fruit RAW Out The Grocery Bag 😳 KevOnStage Questions His Whole Lifestyle",
      "published": "2026-11-26T23:58:38+00:00",
      "short": false
-    },
-    {
-     "id": "5edPt_Vb1Qk",
-     "title": "Bust-berry biscuits",
-     "published": "2026-11-26T23:00:07+00:00",
-     "short": true
     }
    ]
   },
@@ -3287,6 +3287,12 @@
    "title": "Josh Johnson",
    "videos": [
     {
+     "id": "c7nl_Wnf3Xc",
+     "title": "Before Anyone Knew Me, My Teacher Believed in Me. Thank a Teacher Today. Trust Me, They Need It.",
+     "published": "2026-12-03T19:30:33+00:00",
+     "short": true
+    },
+    {
      "id": "Xupf1Ry7eMo",
      "title": "Jensen Huang and The Altruists",
      "published": "2026-12-02T02:00:08+00:00",
@@ -3368,12 +3374,6 @@
      "id": "A7Rcsz5qET8",
      "title": "This is when I am the most intolerant",
      "published": "2026-11-15T11:55:43+00:00",
-     "short": true
-    },
-    {
-     "id": "OkNWrK-Kvhc",
-     "title": "He lost 450 million dollars! 🤯",
-     "published": "2026-11-14T15:13:07+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "QCp8s0aMtm4",
+     "title": "I got my class schedule for seminary.  I start next month! 👀",
+     "published": "2026-12-03T19:09:58+00:00",
+     "short": true
+    },
+    {
      "id": "RhSRjuOb2KI",
      "title": "Chitlin juice spilled on him.",
      "published": "2026-12-03T17:06:41+00:00",
@@ -3560,12 +3566,6 @@
      "id": "M3PPVBdQnSU",
      "title": "Gen Z ticketing agents don’t let you assume no religions. Watch “The Airport” 🆓 on Tubi.",
      "published": "2026-12-01T02:27:18+00:00",
-     "short": true
-    },
-    {
-     "id": "IciiZkCNnII",
-     "title": "We gotta start going to HBCUs yall.  Like me.",
-     "published": "2026-12-01T02:24:27+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "qha6h62V4ww",
+     "title": "Jon Stewart questions why the very future of humanity seems to rest on Jensen Huang’s shoulders",
+     "published": "2026-12-03T19:03:11+00:00",
+     "short": true
+    },
+    {
      "id": "xvN2xda1kDo",
      "title": "Jensen Huang: AI visionary, HR nightmare, and master of “I don’t recall” #dailyshow",
      "published": "2026-12-03T16:02:36+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Ava DuVernay Explains the 14th Amendment’s Relevance Today | The Daily Show",
      "published": "2026-12-01T04:32:17+00:00",
      "short": false
-    },
-    {
-     "id": "tlDIuljqDvw",
-     "title": "Jensen Huang Returns to Nvidia & Jon Stewart Asks Why Our Future Rests on AI CEOs | The Daily Show",
-     "published": "2026-12-01T04:01:06+00:00",
-     "short": false
     }
    ]
   },
@@ -5364,7 +5364,7 @@
    "videos": [
     {
      "id": "H09zz0PMOIQ",
-     "title": "The Savings Expert: The AI Financial Meltdown Is Coming! | Michael Cembalest",
+     "title": "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest",
      "published": "2026-12-03T08:00:11+00:00",
      "short": false
     },
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "Izd5fFW6TH4",
+     "title": "Angela Duckworth on Grit, Goals and a Porsche 😂",
+     "published": "2026-12-03T20:00:34+00:00",
+     "short": true
+    },
+    {
      "id": "L6a26Xi2_Ow",
      "title": "Angela Duckworth: True Grit Means Knowing When to Quit",
      "published": "2026-12-03T15:00:09+00:00",
@@ -5925,12 +5931,6 @@
      "title": "Who Really Gets Rich From a Money Course? 💸",
      "published": "2026-11-27T20:00:18+00:00",
      "short": true
-    },
-    {
-     "id": "a-KAaIWmQdU",
-     "title": "Trevor Noah: Pilots Never Tell You When Something's Wrong",
-     "published": "2026-11-27T16:00:37+00:00",
-     "short": false
     }
    ]
   },
@@ -6035,6 +6035,12 @@
    "title": "Wu-Tang Clan",
    "videos": [
     {
+     "id": "1OY0lu7wEGg",
+     "title": "Wu-Tang Clan Holiday Gear — Shop Before Christmas ❄️",
+     "published": "2026-12-03T19:53:50+00:00",
+     "short": false
+    },
+    {
      "id": "A7kY463QfnY",
      "title": "1 2, 1 2 👐 Re-listen on the @siriusxm app with @rza1235",
      "published": "2026-12-02T21:42:51+00:00",
@@ -6116,12 +6122,6 @@
      "id": "Flrvgu_T138",
      "title": "Peace and love to U-God on his bornday 💪",
      "published": "2026-11-10T18:27:08+00:00",
-     "short": true
-    },
-    {
-     "id": "Hk0A0uni4LQ",
-     "title": "G-STAR × Wu-Tang Clan. See the full collection Thursday, November 12.",
-     "published": "2026-11-10T16:05:11+00:00",
      "short": true
     }
    ]
