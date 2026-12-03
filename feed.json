@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:09:36+00:00",
+ "updated": "2026-12-03T19:10:29+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -102,6 +102,12 @@
    "title": "Ali Siddiq",
    "videos": [
     {
+     "id": "Ddhnw5pFRYk",
+     "title": "I Tried Fighting a Professional Boxer | Ali Siddiq Stand Up Comedy",
+     "published": "2026-12-03T19:00:04+00:00",
+     "short": false
+    },
+    {
      "id": "n_bLjKO6qmM",
      "title": "I will never make this mistake again... 😅 | Ali Siddiq Stand Up Comedy",
      "published": "2026-12-02T19:00:31+00:00",
@@ -183,12 +189,6 @@
      "id": "JAgErVA-BeM",
      "title": "Hassan showed up in Chicago and it was up from there. 9200 people came!!!! I Love You Chicago!",
      "published": "2026-11-16T05:15:57+00:00",
-     "short": true
-    },
-    {
-     "id": "Hb8Savy0vwI",
-     "title": "Thank you Europe!  Much love!  I’ll be back in 2028. Chicago, I’m on my way!",
-     "published": "2026-11-12T19:15:31+00:00",
      "short": true
     }
    ]
