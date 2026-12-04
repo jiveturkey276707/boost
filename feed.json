@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:51:43+00:00",
+ "updated": "2026-12-04T02:29:06+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "79YiGE8nyKU",
+     "title": "How to build an empire without being a jerk...",
+     "published": "2026-12-03T23:00:03+00:00",
+     "short": true
+    },
+    {
      "id": "OFXF-0gExbs",
      "title": "Stop needing people to understand you...",
      "published": "2026-12-03T18:21:05+00:00",
@@ -2504,12 +2510,6 @@
      "id": "0twje3Rqj28",
      "title": "Spot a trend before it peaks",
      "published": "2026-11-29T12:46:33+00:00",
-     "short": true
-    },
-    {
-     "id": "TQDrasl26QQ",
-     "title": "Stop Making Every Decision Yourself",
-     "published": "2026-11-28T22:45:10+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "TRIe7BkThmY",
+     "title": "Put Kevonstage in the LIBRARY OF CONGRESS @xiandivyne",
+     "published": "2026-12-04T01:28:13+00:00",
+     "short": true
+    },
+    {
+     "id": "ODs8Slxk2IM",
+     "title": "Top 10 Action Movies",
+     "published": "2026-12-03T23:00:12+00:00",
+     "short": true
+    },
+    {
      "id": "QCp8s0aMtm4",
      "title": "I got my class schedule for seminary.  I start next month! 👀",
      "published": "2026-12-03T19:09:58+00:00",
@@ -3554,18 +3566,6 @@
      "id": "8cxbb0NNNbY",
      "title": "How to properly use an oxygen mask with @iamtabithabrown Watch “The Airport” 🆓 on Tubi.",
      "published": "2026-12-01T18:21:51+00:00",
-     "short": true
-    },
-    {
-     "id": "d2ol_Z38wtI",
-     "title": "I’m operating at an elite level as a husband tonight.",
-     "published": "2026-12-01T05:18:05+00:00",
-     "short": true
-    },
-    {
-     "id": "M3PPVBdQnSU",
-     "title": "Gen Z ticketing agents don’t let you assume no religions. Watch “The Airport” 🆓 on Tubi.",
-     "published": "2026-12-01T02:27:18+00:00",
      "short": true
     }
    ]
@@ -4583,6 +4583,12 @@
    "title": "Nike",
    "videos": [
     {
+     "id": "zurD9zQXhek",
+     "title": "The Chase | Swoosh TC: Provo | Nike",
+     "published": "2026-12-03T23:19:44+00:00",
+     "short": false
+    },
+    {
      "id": "TG8g38nYlTA",
      "title": "2027. Formula 1 x Nike. There’s more fast out there.",
      "published": "2026-11-19T23:58:15+00:00",
@@ -4664,12 +4670,6 @@
      "id": "Yl-2rEIClJU",
      "title": "*Just Caitlin Clark wishing assembling furniture was as easy as dismantling defenses",
      "published": "2026-10-14T14:00:09+00:00",
-     "short": true
-    },
-    {
-     "id": "jyRLtaYSuFU",
-     "title": "Congratulations on No. 5",
-     "published": "2026-10-08T20:37:17+00:00",
      "short": true
     }
    ]
@@ -4884,13 +4884,13 @@
    "videos": [
     {
      "id": "52402gl1nt0",
-     "title": "I Woke Up My Friends at 2AM to Cook",
+     "title": "I woke my mates at 2AM with a cooking challenge | Sorted Food",
      "published": "2026-12-03T17:00:15+00:00",
      "short": false
     },
     {
      "id": "Gh6NjgmUYqc",
-     "title": "We Tested 12 Gifts For Cooks (Cheap to Luxury)",
+     "title": "Testing the best gifts for cooks (cheap to luxury)",
      "published": "2026-12-02T17:00:21+00:00",
      "short": false
     },
