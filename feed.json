@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:28:18+00:00",
+ "updated": "2026-12-04T07:37:11+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "OphVPcseXh8",
+     "title": "Robert Greene Taught Us Power, Seduction, & War. Now He’s Onto the Sublime | The Daily Show",
+     "published": "2026-12-04T04:29:21+00:00",
+     "short": false
+    },
+    {
      "id": "0hPeVoH_GKU",
      "title": "Jensen Huang Gets Roasted on Capitol Hill & Nvidia Needs an HR Department | The Daily Show",
      "published": "2026-12-04T03:00:08+00:00",
@@ -5348,12 +5354,6 @@
      "id": "eHIfmojzVfU",
      "title": "Oscar-nominated filmmaker Ava DuVernay discusses “14th,” her new documentary on the 14th Amendment",
      "published": "2026-12-01T22:34:37+00:00",
-     "short": true
-    },
-    {
-     "id": "nM-nmVdWOX0",
-     "title": "No one thought Jensen Huang would EVER return to Nvidia…until like four minutes after they said that",
-     "published": "2026-12-01T19:02:15+00:00",
      "short": true
     }
    ]
