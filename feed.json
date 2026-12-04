@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:18:38+00:00",
+ "updated": "2026-12-04T13:31:46+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2519,6 +2519,12 @@
    "title": "Good Mythical Morning",
    "videos": [
     {
+     "id": "JhWZEHzciAQ",
+     "title": "Testing Vintage Electronics",
+     "published": "2026-12-04T11:00:34+00:00",
+     "short": false
+    },
+    {
      "id": "Y3AW47NDFGw",
      "title": "Are Holiday Foods Better Spicy?",
      "published": "2026-12-03T11:00:07+00:00",
@@ -2601,12 +2607,6 @@
      "title": "What’s The Best Reheated Fast Food?",
      "published": "2026-11-25T11:00:31+00:00",
      "short": false
-    },
-    {
-     "id": "WQfKEjHYkZA",
-     "title": "Brennan Lee Mulligan KNOWS about Putt-Putt ⛳️",
-     "published": "2026-11-24T18:07:18+00:00",
-     "short": true
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "nZN5rNs_W74",
+     "title": "New MAGA Rep. Anthony Constantino Is on a Mission to Turn Gays Into Republicans | The Daily Show",
+     "published": "2026-12-04T12:22:07+00:00",
+     "short": false
+    },
+    {
      "id": "OphVPcseXh8",
      "title": "Robert Greene Taught Us Power, Seduction, & War. Now He’s Onto the Sublime | The Daily Show",
      "published": "2026-12-04T04:29:21+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Senate Dems Stick with Schumer, Knicks Blow Off Trump & Don Jr. Gets a Boo-Boo | The Daily Show",
      "published": "2026-12-02T03:00:19+00:00",
      "short": false
-    },
-    {
-     "id": "eHIfmojzVfU",
-     "title": "Oscar-nominated filmmaker Ava DuVernay discusses “14th,” her new documentary on the 14th Amendment",
-     "published": "2026-12-01T22:34:37+00:00",
-     "short": true
     }
    ]
   },
@@ -5459,15 +5459,15 @@
    "title": "The Romesh Ranganathan Show",
    "videos": [
     {
-     "id": "yAJo3jDqW70",
-     "title": "Ear we go again 🎄😂",
-     "published": "2026-12-04T08:13:27+00:00",
-     "short": true
-    },
-    {
      "id": "N2xgni3WbqA",
      "title": "Tis the season for family games 🎁 Team Romesh or Team Shanthi? @SkyTV #AD",
      "published": "2026-12-03T17:00:25+00:00",
+     "short": true
+    },
+    {
+     "id": "WXbdCW9hO5s",
+     "title": "Ear we go again 🎄😂",
+     "published": "2026-12-03T08:00:12+00:00",
      "short": true
     },
     {
@@ -5555,6 +5555,12 @@
    "title": "TheStraightPipes",
    "videos": [
     {
+     "id": "4M23yfahBy8",
+     "title": "BEST INTERIOR LIGHTING EVER! 2027 Mercedes-Benz GLC 400 Review",
+     "published": "2026-12-04T13:05:16+00:00",
+     "short": false
+    },
+    {
      "id": "37WEM_zJL5s",
      "title": "PEAK 90's! 93 Geo Tracker Review",
      "published": "2026-12-01T13:00:00+00:00",
@@ -5637,12 +5643,6 @@
      "title": "Does this hurt the car?",
      "published": "2026-10-18T13:07:52+00:00",
      "short": true
-    },
-    {
-     "id": "cO2EHFk-Huw",
-     "title": "LAUNCH OF THE YEAR! 2027 Hyundai Ioniq 6N Review",
-     "published": "2026-10-16T11:55:59+00:00",
-     "short": false
     }
    ]
   },
@@ -5653,7 +5653,7 @@
     {
      "id": "r7kuxpqpLNg",
      "title": "Tony Is Playing COD",
-     "published": "2026-12-04T08:02:21+00:00",
+     "published": "2026-12-04T10:52:18+00:00",
      "short": false
     },
     {
