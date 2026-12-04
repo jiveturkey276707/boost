@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:31:46+00:00",
+ "updated": "2026-12-04T16:13:05+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "IushZ1lcSZ0",
+     "title": "Knife skills final boss…",
+     "published": "2026-12-04T14:48:16+00:00",
+     "short": true
+    },
+    {
      "id": "_HBwTPS8Cos",
      "title": "I suspect the fragile one is the guy having a meltdown in a strangers comments 😅",
      "published": "2026-12-03T20:41:56+00:00",
@@ -663,12 +669,6 @@
      "id": "W21Sy1eix_I",
      "title": "Eggs in the yiddies, tho?",
      "published": "2026-11-27T17:16:37+00:00",
-     "short": true
-    },
-    {
-     "id": "4hyt89IQvj4",
-     "title": "Happy Thanksgiving!",
-     "published": "2026-11-26T20:30:01+00:00",
      "short": true
     }
    ]
@@ -1350,6 +1350,18 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "Fj5a0WjPLko",
+     "title": "Ziwe and Amelia take over GOAT Talk",
+     "published": "2026-12-04T15:54:42+00:00",
+     "short": true
+    },
+    {
+     "id": "djrnhw0dst8",
+     "title": "What Is Virgil Abloh's Legacy? With Robin Givhan | The Complex Style Pod",
+     "published": "2026-12-04T15:00:21+00:00",
+     "short": false
+    },
+    {
      "id": "xHNVeB202r0",
      "title": "Ziwe and Amelia Dimoldenberg Debate the Best & Worst Things Ever | GOAT Talk",
      "published": "2026-12-02T17:00:34+00:00",
@@ -1426,18 +1438,6 @@
      "title": "Altro Paradiso’s Porterhouse Steak Is on Another Level #HuangsWorld",
      "published": "2026-11-18T17:00:46+00:00",
      "short": true
-    },
-    {
-     "id": "y7tU0iitnwc",
-     "title": "Ryan Gosling Being Nice Makes It WORSE for Pete Davidson 😭",
-     "published": "2026-11-18T17:00:16+00:00",
-     "short": true
-    },
-    {
-     "id": "opWdv3XDDKw",
-     "title": "Ice-T and Tony Yayo Crown the Best Duck in NYC | Feed Yayo",
-     "published": "2026-11-18T17:00:05+00:00",
-     "short": false
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "wHKi7-V4I24",
+     "title": "McLaren Sues Gordon Murray! Ford GT41 Revealed! WhistlinDiesel Koenigsegg! THIS CAR POD! EP140",
+     "published": "2026-12-04T14:55:01+00:00",
+     "short": false
+    },
     {
      "id": "n31MkL5xKJU",
      "title": "The Lincoln Mark VIII Was the End of Old-School Luxury",
@@ -1544,12 +1550,6 @@
      "id": "Hmp7gAdvJ_E",
      "title": "Waymo Highway Ban In California!",
      "published": "2026-11-25T19:15:31+00:00",
-     "short": true
-    },
-    {
-     "id": "z3f-nKyDAQM",
-     "title": "The New 2027 Volkswagen Atlas Is a Huge Improvement",
-     "published": "2026-11-24T19:00:06+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "Tw4lcW3oNLQ",
+     "title": "The Most Overlooked Business Opportunities to Jump on Before 2027",
+     "published": "2026-12-04T15:02:53+00:00",
+     "short": false
+    },
+    {
      "id": "79YiGE8nyKU",
      "title": "How to build an empire without being a jerk...",
      "published": "2026-12-03T23:00:03+00:00",
@@ -2504,12 +2510,6 @@
      "id": "Mz0yzM9X4Ac",
      "title": "What posting more gets you",
      "published": "2026-11-29T17:00:27+00:00",
-     "short": true
-    },
-    {
-     "id": "0twje3Rqj28",
-     "title": "Spot a trend before it peaks",
-     "published": "2026-11-29T12:46:33+00:00",
      "short": true
     }
    ]
@@ -2711,6 +2711,12 @@
    "title": "Hasan Minhaj",
    "videos": [
     {
+     "id": "MsmpWvGn4qc",
+     "title": "Oligarchs vs. everyone else?",
+     "published": "2026-12-04T13:24:55+00:00",
+     "short": true
+    },
+    {
      "id": "pmoxkZIY-u0",
      "title": "#NotAllBoomers",
      "published": "2026-12-03T18:29:31+00:00",
@@ -2793,12 +2799,6 @@
      "title": "Ms. Rachel is So Mad She Said F*ck",
      "published": "2026-11-25T13:30:18+00:00",
      "short": false
-    },
-    {
-     "id": "iiRGQ7k7d5g",
-     "title": "Prison: a great way to save some cash?",
-     "published": "2026-11-24T13:23:03+00:00",
-     "short": true
     }
    ]
   },
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "92Ny89ObJmY",
+     "title": "That time I gave the party all I had to give. 😔",
+     "published": "2026-12-04T13:49:00+00:00",
+     "short": true
+    },
+    {
      "id": "gLEpdHIteYA",
      "title": "Unpopular opinion: Men in LA can’t dress.",
      "published": "2026-12-04T03:49:29+00:00",
@@ -3561,12 +3567,6 @@
      "title": "If you’re a man in tech one fully remote job AINT ENOUGH!!",
      "published": "2026-12-01T23:59:16+00:00",
      "short": true
-    },
-    {
-     "id": "ACUqo_mEUrY",
-     "title": "Dogs of today don’t know just how good they got it!",
-     "published": "2026-12-01T19:21:07+00:00",
-     "short": true
     }
    ]
   },
@@ -3574,6 +3574,12 @@
    "id": "UC_VyMH33jngaVysIivLKTlw",
    "title": "KevOnStage Studios",
    "videos": [
+    {
+     "id": "uevKDt9jpZ0",
+     "title": "KevOnStage Did 14 Podcasts In One Day | Random Questions",
+     "published": "2026-12-04T14:00:01+00:00",
+     "short": false
+    },
     {
      "id": "NQYBlWjb7uY",
      "title": "Banana Pudding IS TRASH | Random Questions",
@@ -3656,12 +3662,6 @@
      "id": "I4i7IZzGvck",
      "title": "One On One with Jasmine's Garden",
      "published": "2026-11-06T02:23:08+00:00",
-     "short": false
-    },
-    {
-     "id": "B_RlFUoAv5Y",
-     "title": "2026 Election REACTION: The Blue Wave Nobody Saw Coming | #heresthething",
-     "published": "2026-11-05T23:12:23+00:00",
      "short": false
     }
    ]
@@ -4391,6 +4391,12 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "dfnL0QdRtOY",
+     "title": "Judd Apatow on Larry David",
+     "published": "2026-12-04T16:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "NvphU9v737E",
      "title": "How Pete Holmes Handled a Youtube Heckler",
      "published": "2026-12-03T16:00:13+00:00",
@@ -4473,12 +4479,6 @@
      "title": "David Koechner on Transcendental Meditation",
      "published": "2026-11-19T16:00:24+00:00",
      "short": true
-    },
-    {
-     "id": "-Y2ZIIts9t4",
-     "title": "Judd Apatow on Maria Bamford",
-     "published": "2026-11-19T16:00:05+00:00",
-     "short": false
     }
    ]
   },
@@ -4486,6 +4486,12 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "o2RMH0p3bNk",
+     "title": "Arnold Schwarzenegger on his rivalry with Sylvester Stallone #ThePeteDavidsonShow",
+     "published": "2026-12-04T14:00:00+00:00",
+     "short": true
+    },
     {
      "id": "U3YlPA8U_DA",
      "title": "Born this way #NoGoodDeed",
@@ -4568,12 +4574,6 @@
      "id": "3Fbx56K2kAw",
      "title": "Voice acting is the best possible gig #ThePeteDavidsonShow",
      "published": "2026-11-28T14:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "NCMgTIPshEk",
-     "title": "Nate Bargatze on the perseverance required in the entertainment industry #ThePeteDavidsonShow",
-     "published": "2026-11-27T23:00:00+00:00",
      "short": true
     }
    ]
@@ -4883,6 +4883,12 @@
    "title": "Sorted Food",
    "videos": [
     {
+     "id": "xjq75JU6vRg",
+     "title": "One of us is chosen to sabotage EVERYTHING - Live",
+     "published": "2026-12-04T15:27:47+00:00",
+     "short": false
+    },
+    {
      "id": "52402gl1nt0",
      "title": "I woke my mates at 2AM with a cooking challenge | Sorted Food",
      "published": "2026-12-03T17:00:15+00:00",
@@ -4965,12 +4971,6 @@
      "title": "Survive the SABOTAGED DISH to Win",
      "published": "2026-11-22T17:00:34+00:00",
      "short": false
-    },
-    {
-     "id": "bJjs6825mP0",
-     "title": "Cheeseburger Taste Test...  Is This Cheese Too Creamy?!",
-     "published": "2026-11-21T15:00:35+00:00",
-     "short": true
     }
    ]
   },
