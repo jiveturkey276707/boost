@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:13:05+00:00",
+ "updated": "2026-12-04T19:18:40+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -102,6 +102,12 @@
    "title": "Ali Siddiq",
    "videos": [
     {
+     "id": "OJCyPDti6Gk",
+     "title": "My mama regretted asking me this... 😂 | Ali Siddiq Stand Up Comedy",
+     "published": "2026-12-04T19:00:11+00:00",
+     "short": true
+    },
+    {
      "id": "Ddhnw5pFRYk",
      "title": "I Tried Fighting a Professional Boxer | Ali Siddiq Stand Up Comedy",
      "published": "2026-12-03T19:00:04+00:00",
@@ -183,12 +189,6 @@
      "id": "hsiiOEFyXjQ",
      "title": "A lot of black people talk about this... 😅 | Ali Siddiq Stand Up Comedy",
      "published": "2026-11-16T19:00:35+00:00",
-     "short": true
-    },
-    {
-     "id": "JAgErVA-BeM",
-     "title": "Hassan showed up in Chicago and it was up from there. 9200 people came!!!! I Love You Chicago!",
-     "published": "2026-11-16T05:15:57+00:00",
      "short": true
     }
    ]
@@ -870,6 +870,12 @@
    "title": "Calm",
    "videos": [
     {
+     "id": "AN_QSHvWEQE",
+     "title": "Calm noise has one job and it's helping you drift off ✨",
+     "published": "2026-12-04T18:00:01+00:00",
+     "short": true
+    },
+    {
      "id": "elm19ZDLGug",
      "title": "The new Blue Planet III collection is in the Calm app, and find out where to watch on @bbcearth.",
      "published": "2026-11-30T21:05:34+00:00",
@@ -952,12 +958,6 @@
      "title": "It’s never too late to romanticize the little things 🕯️✨",
      "published": "2026-10-25T19:00:01+00:00",
      "short": true
-    },
-    {
-     "id": "c3KsWKFD8Ko",
-     "title": "Nothing to fix right now. Just water doing its thing.",
-     "published": "2026-10-23T17:00:00+00:00",
-     "short": true
     }
    ]
   },
@@ -965,6 +965,12 @@
    "id": "UCUhFaUpnq31m6TNX2VKVSVA",
    "title": "carwow",
    "videos": [
+    {
+     "id": "nFhu1lkfkso",
+     "title": "Is it game over for legacy manufacturers?",
+     "published": "2026-12-04T19:04:16+00:00",
+     "short": true
+    },
     {
      "id": "FhSdU1MFUps",
      "title": "I drove the LONGEST range EVs until they DIED!",
@@ -1048,12 +1054,6 @@
      "title": "Turbo V8 LS-swap Nissan 200SX v BMW M2: DRAG RACE",
      "published": "2026-11-24T11:04:18+00:00",
      "short": false
-    },
-    {
-     "id": "2Jmn4ynE14U",
-     "title": "Towing Capacity: 180 tonnes?! 🤯",
-     "published": "2026-11-23T19:04:20+00:00",
-     "short": true
     }
    ]
   },
@@ -1463,6 +1463,12 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "5zsGYI4v-44",
+     "title": "What Was Your First \"Wow\" Car?",
+     "published": "2026-12-04T19:00:20+00:00",
+     "short": true
+    },
+    {
      "id": "wHKi7-V4I24",
      "title": "McLaren Sues Gordon Murray! Ford GT41 Revealed! WhistlinDiesel Koenigsegg! THIS CAR POD! EP140",
      "published": "2026-12-04T14:55:01+00:00",
@@ -1545,12 +1551,6 @@
      "title": "The 2027 BMW X5 Feels Like the Future",
      "published": "2026-11-26T16:55:24+00:00",
      "short": false
-    },
-    {
-     "id": "Hmp7gAdvJ_E",
-     "title": "Waymo Highway Ban In California!",
-     "published": "2026-11-25T19:15:31+00:00",
-     "short": true
     }
    ]
   },
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "gLK8ih8XCdo",
+     "title": "Parenting is hard. From my new Netflix special BUY THE DIP.",
+     "published": "2026-12-04T18:15:17+00:00",
+     "short": true
+    },
+    {
      "id": "CPWg7KRNgmM",
      "title": "It started early",
      "published": "2026-12-03T17:11:06+00:00",
@@ -2216,12 +2222,6 @@
      "id": "wfI4lz2Nmic",
      "title": "It's universal really",
      "published": "2026-11-19T17:09:24+00:00",
-     "short": true
-    },
-    {
-     "id": "-DeJN_HX-KA",
-     "title": "Whoopsie",
-     "published": "2026-11-18T17:11:02+00:00",
      "short": true
     }
    ]
@@ -2423,8 +2423,14 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "wDWV2h4Qals",
+     "title": "Brand is the ULTIMATE moat in the AI era",
+     "published": "2026-12-04T17:34:50+00:00",
+     "short": true
+    },
+    {
      "id": "Tw4lcW3oNLQ",
-     "title": "The Most Overlooked Business Opportunities to Jump on Before 2027",
+     "title": "The Next BIG Opportunity to Make Money Online",
      "published": "2026-12-04T15:02:53+00:00",
      "short": false
     },
@@ -2505,12 +2511,6 @@
      "title": "Give value before you sell",
      "published": "2026-11-29T20:45:37+00:00",
      "short": true
-    },
-    {
-     "id": "Mz0yzM9X4Ac",
-     "title": "What posting more gets you",
-     "published": "2026-11-29T17:00:27+00:00",
-     "short": true
     }
    ]
   },
@@ -2518,6 +2518,12 @@
    "id": "UC4PooiX37Pld1T8J5SYT-SQ",
    "title": "Good Mythical Morning",
    "videos": [
+    {
+     "id": "pxnRwwKtw_E",
+     "title": "The jokes write themselves",
+     "published": "2026-12-04T18:00:08+00:00",
+     "short": true
+    },
     {
      "id": "JhWZEHzciAQ",
      "title": "Testing Vintage Electronics",
@@ -2601,12 +2607,6 @@
      "title": "We're glad Rhett had someone (something??) 🌳",
      "published": "2026-11-25T18:00:09+00:00",
      "short": true
-    },
-    {
-     "id": "eM7aRH8mAM8",
-     "title": "What’s The Best Reheated Fast Food?",
-     "published": "2026-11-25T11:00:31+00:00",
-     "short": false
     }
    ]
   },
@@ -2711,6 +2711,12 @@
    "title": "Hasan Minhaj",
    "videos": [
     {
+     "id": "yJ3rsu4JM8Q",
+     "title": "The origins of “grassroots politics”",
+     "published": "2026-12-04T17:54:22+00:00",
+     "short": true
+    },
+    {
      "id": "MsmpWvGn4qc",
      "title": "Oligarchs vs. everyone else?",
      "published": "2026-12-04T13:24:55+00:00",
@@ -2793,12 +2799,6 @@
      "title": "Why Mr. Rogers and Sesame Street were radical",
      "published": "2026-11-25T15:49:36+00:00",
      "short": true
-    },
-    {
-     "id": "p_c9rFOcZTw",
-     "title": "Ms. Rachel is So Mad She Said F*ck",
-     "published": "2026-11-25T13:30:18+00:00",
-     "short": false
     }
    ]
   },
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "HYDwLNh0MbY",
+     "title": "Why did i put lettuce, tomato, and onions thru the flame broiler at Burger King?",
+     "published": "2026-12-04T17:18:24+00:00",
+     "short": true
+    },
+    {
      "id": "92Ny89ObJmY",
      "title": "That time I gave the party all I had to give. 😔",
      "published": "2026-12-04T13:49:00+00:00",
@@ -3560,12 +3566,6 @@
      "id": "zU44nsaqdE0",
      "title": "His friends MEAT is 10 inches long and his girl still cheated on him.",
      "published": "2026-12-02T00:03:49+00:00",
-     "short": true
-    },
-    {
-     "id": "fC2RstJGgyc",
-     "title": "If you’re a man in tech one fully remote job AINT ENOUGH!!",
-     "published": "2026-12-01T23:59:16+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "lgXHozgIbE4",
+     "title": "Fred Armisen and Seth clear the air",
+     "published": "2026-12-04T18:45:53+00:00",
+     "short": true
+    },
+    {
      "id": "bTLoJQkf63g",
      "title": "Ina Garten shares her advice for hosting a dinner party 🍽️",
      "published": "2026-12-03T18:07:42+00:00",
@@ -3752,12 +3758,6 @@
      "id": "9kv2R9Vwqe8",
      "title": "Answer Your Uncle with Ashe, Axel and Adelaide Meyers",
      "published": "2026-11-27T11:00:25+00:00",
-     "short": false
-    },
-    {
-     "id": "PRDYyf0uSCA",
-     "title": "Tina Fey and Amy Poehler Reveal Their Favorite SNL Thanksgiving Sketches, Talk Celebrating NBC100",
-     "published": "2026-11-27T11:00:02+00:00",
      "short": false
     }
    ]
@@ -4487,6 +4487,12 @@
    "title": "Netflix Is A Joke",
    "videos": [
     {
+     "id": "Zd3BFIkkYqY",
+     "title": "The coolest way to drive #NateBargatze #GoodForNathan",
+     "published": "2026-12-04T18:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "o2RMH0p3bNk",
      "title": "Arnold Schwarzenegger on his rivalry with Sylvester Stallone #ThePeteDavidsonShow",
      "published": "2026-12-04T14:00:00+00:00",
@@ -4568,12 +4574,6 @@
      "id": "mgqS3zHdgaA",
      "title": "Ya I’ve tried food #IlizaShlesinger",
      "published": "2026-11-28T15:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "3Fbx56K2kAw",
-     "title": "Voice acting is the best possible gig #ThePeteDavidsonShow",
-     "published": "2026-11-28T14:00:00+00:00",
      "short": true
     }
    ]
@@ -4679,6 +4679,12 @@
    "title": "NPR Music",
    "videos": [
     {
+     "id": "4igifeHlQRA",
+     "title": "Developing news: This duo brings their own kind of magic to the Desk. 👀⁠",
+     "published": "2026-12-04T19:00:30+00:00",
+     "short": true
+    },
+    {
      "id": "5E-yIjq2U-8",
      "title": "Interpol: Tiny Desk Concert",
      "published": "2026-12-03T10:00:33+00:00",
@@ -4761,12 +4767,6 @@
      "title": "Alt.Latino’s Anamaria Sayre shares her predictions for the 2026 Latin Grammys.",
      "published": "2026-11-12T23:22:01+00:00",
      "short": true
-    },
-    {
-     "id": "R39hGT1iM7w",
-     "title": "Robyn: Tiny Desk Concert",
-     "published": "2026-11-12T10:00:34+00:00",
-     "short": false
     }
    ]
   },
@@ -5267,6 +5267,18 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "IzrIQQKHmEc",
+     "title": "Jensen Huang doesn’t have a computer in his office? Yeah, that’s because it’s in evidence #DailyShow",
+     "published": "2026-12-04T19:00:24+00:00",
+     "short": true
+    },
+    {
+     "id": "qs59Jc0RvRQ",
+     "title": "Jensen Huang testified about his “chips for ass” policy with a Chinese spy, and IT. WENT. GREAT.",
+     "published": "2026-12-04T17:04:46+00:00",
+     "short": true
+    },
+    {
      "id": "nZN5rNs_W74",
      "title": "New MAGA Rep. Anthony Constantino Is on a Mission to Turn Gays Into Republicans | The Daily Show",
      "published": "2026-12-04T12:22:07+00:00",
@@ -5342,18 +5354,6 @@
      "id": "bPDAorhq9fY",
      "title": "Ko$ta Doing Business: A Very Merry Biz-Mas Cash-tacular! | The Daily Show",
      "published": "2026-12-02T12:22:27+00:00",
-     "short": false
-    },
-    {
-     "id": "KnbVfcAqM4I",
-     "title": "Carrie Coon on Dancing to Freedom in “The Liberation” | The Daily Show",
-     "published": "2026-12-02T04:30:04+00:00",
-     "short": false
-    },
-    {
-     "id": "UUDSGKEiwsA",
-     "title": "Senate Dems Stick with Schumer, Knicks Blow Off Trump & Don Jr. Gets a Boo-Boo | The Daily Show",
-     "published": "2026-12-02T03:00:19+00:00",
      "short": false
     }
    ]
@@ -5459,6 +5459,12 @@
    "title": "The Romesh Ranganathan Show",
    "videos": [
     {
+     "id": "eJucVEkzhXU",
+     "title": "Netflix expect to hear from Saoirse-Monica Jackson's grandfather shortly over the barnet debacle.",
+     "published": "2026-12-04T17:00:15+00:00",
+     "short": true
+    },
+    {
      "id": "N2xgni3WbqA",
      "title": "Tis the season for family games 🎁 Team Romesh or Team Shanthi? @SkyTV #AD",
      "published": "2026-12-03T17:00:25+00:00",
@@ -5540,12 +5546,6 @@
      "id": "Q1xo24XaoeU",
      "title": "Welcome to our new studio 🏡",
      "published": "2026-11-26T08:00:06+00:00",
-     "short": true
-    },
-    {
-     "id": "kf9jzoPC5kA",
-     "title": "Don’t let Alan Carr near the property search filters 🏰",
-     "published": "2026-11-25T08:00:23+00:00",
      "short": true
     }
    ]
