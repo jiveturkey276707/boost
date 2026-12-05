@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:03:50+00:00",
+ "updated": "2026-12-05T21:56:54+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "TjBjQDteVa0",
+     "title": "Ferrari SF90 XX vs Xiaomi SU7 Ultra!",
+     "published": "2026-12-05T19:04:17+00:00",
+     "short": true
+    },
+    {
      "id": "gcninPQ50-w",
      "title": "Hellcat Redeye v Tuned Corvette & Camaro DRAG RACE",
      "published": "2026-12-05T09:04:38+00:00",
@@ -1048,12 +1054,6 @@
      "title": "I Specced the Most Expensive Aston Martin",
      "published": "2026-11-26T12:07:46+00:00",
      "short": false
-    },
-    {
-     "id": "G0RGJoeE0i8",
-     "title": "615hp Range Rover LWB SV vs 571hp Li Auto L9 Livis! 🔥😱",
-     "published": "2026-11-25T11:04:12+00:00",
-     "short": true
     }
    ]
   },
@@ -1463,6 +1463,12 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "HvL-BCAaqVM",
+     "title": "How Long Does It Take To Bond With A Car?",
+     "published": "2026-12-05T19:00:05+00:00",
+     "short": true
+    },
+    {
      "id": "5zsGYI4v-44",
      "title": "What Was Your First \"Wow\" Car?",
      "published": "2026-12-04T19:00:20+00:00",
@@ -1545,12 +1551,6 @@
      "title": "The 2027 X5 Is Here And It Feels Like The Future",
      "published": "2026-11-26T19:00:11+00:00",
      "short": true
-    },
-    {
-     "id": "qQ2pnpVyb8I",
-     "title": "The 2027 BMW X5 Feels Like the Future",
-     "published": "2026-11-26T16:55:24+00:00",
-     "short": false
     }
    ]
   },
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "jYly9koBI1Y",
+     "title": "Babies really are funny sometimes. 😂😂😂",
+     "published": "2026-12-05T20:38:18+00:00",
+     "short": true
+    },
+    {
      "id": "tXlrQNHKwfw",
      "title": "You unfortunately do have to be cringe.  Being cool gets you NOTHING!",
      "published": "2026-12-05T18:16:49+00:00",
@@ -3560,12 +3566,6 @@
      "id": "RhSRjuOb2KI",
      "title": "Chitlin juice spilled on him.",
      "published": "2026-12-03T17:06:41+00:00",
-     "short": true
-    },
-    {
-     "id": "Jn5kCHvcFJ0",
-     "title": "Jesus wants to pay FULL PRICE!",
-     "published": "2026-12-03T04:18:51+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "SaV1uDKQsvc",
+     "title": "Carrie Coon describes how she got a crash course in film acting in David Fincher’s “Gone Girl”",
+     "published": "2026-12-05T19:02:18+00:00",
+     "short": true
+    },
+    {
      "id": "g1dDQJmhego",
      "title": "Jensen Huang headed to Capitol Hill to testify about his chips-for-ass policy",
      "published": "2026-12-05T16:02:11+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Congress Grills Jensen Huang for 12 Hours & John Wayne’s Name Stripped from Airport | The Daily Show",
      "published": "2026-12-03T02:59:36+00:00",
      "short": false
-    },
-    {
-     "id": "SDZlo1zeM2c",
-     "title": "Did Don Jr. hit his face on a door, or was he doing cocaine off a bread knife? #DailyShow #DonJr",
-     "published": "2026-12-02T22:30:25+00:00",
-     "short": true
     }
    ]
   },
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "oAXX7N-NolE",
+     "title": "Your Why Is an Act of Creation 💡",
+     "published": "2026-12-05T20:00:34+00:00",
+     "short": true
+    },
+    {
      "id": "Km6XUEHJ7cU",
      "title": "The Worst Magic Show Ever 🎩",
      "published": "2026-12-05T00:00:13+00:00",
@@ -5925,12 +5931,6 @@
      "title": "Why 99% of South Africans Don't Understand Their Own Anthem | Trevor Noah",
      "published": "2026-11-29T16:00:14+00:00",
      "short": false
-    },
-    {
-     "id": "M3max9PtT1w",
-     "title": "You Can’t Just Wish Whenever!",
-     "published": "2026-11-29T00:00:05+00:00",
-     "short": true
     }
    ]
   },
