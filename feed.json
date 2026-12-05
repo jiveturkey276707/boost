@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:15:12+00:00",
+ "updated": "2026-12-05T15:56:48+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -198,6 +198,12 @@
    "title": "Alton Brown",
    "videos": [
     {
+     "id": "uDCSlLSfS8o",
+     "title": "Alton Brown Cooks Food | Holiday Bonus Episode!",
+     "published": "2026-12-05T14:00:03+00:00",
+     "short": false
+    },
+    {
      "id": "ZgnSZPrByQY",
      "title": "Alton Brown Cooks Food | Episode 46: GBC",
      "published": "2026-11-21T14:00:26+00:00",
@@ -279,12 +285,6 @@
      "id": "_9blI4QBSjs",
      "title": "Alton Brown Cooks Food | Episode 34: Everyone Romaine Calm",
      "published": "2026-07-25T13:00:36+00:00",
-     "short": false
-    },
-    {
-     "id": "ihJS1KBEc9A",
-     "title": "Alton Brown Cooks Food | Episode 33: Kentucky Fried Mint",
-     "published": "2026-07-18T13:00:04+00:00",
      "short": false
     }
    ]
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "FheZ5gqlGVM",
+     "title": "We sell chicken and eggs and beef and lamb and pet treats and junk and stuff 🥰",
+     "published": "2026-12-05T13:14:29+00:00",
+     "short": true
+    },
+    {
      "id": "IushZ1lcSZ0",
      "title": "Knife skills final boss…",
      "published": "2026-12-04T14:48:16+00:00",
@@ -663,12 +669,6 @@
      "id": "jKlnM6424s0",
      "title": "The guys that spent 100s of millions of $ to kill a billionaire tax will never give away dividends",
      "published": "2026-11-27T23:11:08+00:00",
-     "short": true
-    },
-    {
-     "id": "W21Sy1eix_I",
-     "title": "Eggs in the yiddies, tho?",
-     "published": "2026-11-27T17:16:37+00:00",
      "short": true
     }
    ]
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "px2z56ZxeEQ",
+     "title": "Ziwe and Amelia pick the WOAT British Food",
+     "published": "2026-12-05T15:00:04+00:00",
+     "short": true
+    },
+    {
      "id": "kVXGgU3IO4A",
      "title": "Ziwe and Amelia pick their GOAT Rappers",
      "published": "2026-12-04T20:00:15+00:00",
@@ -1431,12 +1437,6 @@
      "id": "cB-S0l6G5_E",
      "title": "Travis Barker Says Asics Helped Him Get Addicted to Running",
      "published": "2026-11-19T15:00:18+00:00",
-     "short": true
-    },
-    {
-     "id": "EkrBS9DiSAM",
-     "title": "Is Rod Wave the Most Underrated Rapper Right Now?",
-     "published": "2026-11-18T19:00:25+00:00",
      "short": true
     }
    ]
@@ -1559,8 +1559,14 @@
    "title": "DownieLive",
    "videos": [
     {
+     "id": "cksjbQ4MyG4",
+     "title": "2 weeks on the Orient Silk Road Express (part 2)",
+     "published": "2026-12-05T13:29:03+00:00",
+     "short": false
+    },
+    {
      "id": "ScduJ3CC2I0",
-     "title": "15 days on a train in Kazakhstan",
+     "title": "15 days on a sleeper train in Kazakhstan",
      "published": "2026-11-28T13:30:29+00:00",
      "short": false
     },
@@ -1641,12 +1647,6 @@
      "title": "Ep 2 - Taking the TRAIN from Bangkok to Bali",
      "published": "2026-07-25T14:45:06+00:00",
      "short": false
-    },
-    {
-     "id": "Lw_DOWAyGTE",
-     "title": "The customs problem I didn’t think of…",
-     "published": "2026-07-21T12:13:08+00:00",
-     "short": true
     }
    ]
   },
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "vEy5Df1oyQQ",
+     "title": "If you're under 50, it's not too late",
+     "published": "2026-12-05T15:16:19+00:00",
+     "short": true
+    },
+    {
      "id": "wDWV2h4Qals",
      "title": "Brand is the ULTIMATE moat in the AI era",
      "published": "2026-12-04T17:34:50+00:00",
@@ -2504,12 +2510,6 @@
      "id": "CCN_rzJYbA8",
      "title": "Turn a live sale into your next social clip",
      "published": "2026-11-30T17:22:38+00:00",
-     "short": true
-    },
-    {
-     "id": "zKR7kxDN-OE",
-     "title": "Give value before you sell",
-     "published": "2026-11-29T20:45:37+00:00",
      "short": true
     }
    ]
@@ -3287,6 +3287,12 @@
    "title": "Josh Johnson",
    "videos": [
     {
+     "id": "OU9GgkpPUjA",
+     "title": "Jensen Returns To Nvidia",
+     "published": "2026-12-05T13:48:35+00:00",
+     "short": true
+    },
+    {
      "id": "V7_GWy5lRp4",
      "title": "Thank you to everyone who made my comedy a part of their year.",
      "published": "2026-12-04T02:47:15+00:00",
@@ -3368,12 +3374,6 @@
      "id": "Vh_9DcbtVSI",
      "title": "How white friends can help black friends",
      "published": "2026-11-16T14:59:35+00:00",
-     "short": true
-    },
-    {
-     "id": "Xi-2G3KwCx8",
-     "title": "Portland Has A LOT of Food Trucks",
-     "published": "2026-11-15T21:49:53+00:00",
      "short": true
     }
    ]
@@ -4487,6 +4487,18 @@
    "title": "Netflix Is A Joke",
    "videos": [
     {
+     "id": "YoiLc5uNcog",
+     "title": "Welcome to Tech City #StavrosHalkias",
+     "published": "2026-12-05T15:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "WEIkI3Gfi_Q",
+     "title": "Jingle All The Way is peak Christmas movie #ThePeteDavidsonShow",
+     "published": "2026-12-05T14:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "Zd3BFIkkYqY",
      "title": "The coolest way to drive #NateBargatze #GoodForNathan",
      "published": "2026-12-04T18:00:00+00:00",
@@ -4562,18 +4574,6 @@
      "id": "mfZHEjPwl1E",
      "title": "Driving in New York City is outta control #ThePeteDavidsonShow",
      "published": "2026-11-29T14:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "MivO1KnmfRw",
-     "title": "\"How did you miss me?\" is an incredible flex by Nate Bargatze #ThePeteDavidsonShow",
-     "published": "2026-11-28T20:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "mgqS3zHdgaA",
-     "title": "Ya I’ve tried food #IlizaShlesinger",
-     "published": "2026-11-28T15:00:00+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "SZBXuCEclp0",
+     "title": "Jon Stewart and The News Team on Schumer's Re-Election & Huang's Senate Grilling | The Daily Show",
+     "published": "2026-12-05T14:00:38+00:00",
+     "short": false
+    },
+    {
      "id": "_tcNgo12Luk",
      "title": "To be a successful employee at Nvidia, just follow these simple rules #DailyShow #Nvidia #DesiLydic",
      "published": "2026-12-04T22:30:09+00:00",
@@ -5348,12 +5354,6 @@
      "id": "jrlwEg3G8sk",
      "title": "America is only 12 hours ahead of China in the AI race? Isn’t that just the time difference?",
      "published": "2026-12-02T19:03:31+00:00",
-     "short": true
-    },
-    {
-     "id": "UeAwih0ygMc",
-     "title": "Three cheers for Chuck Schumer! Hip hip... needs replacement! #dailyshow",
-     "published": "2026-12-02T16:01:06+00:00",
      "short": true
     }
    ]
