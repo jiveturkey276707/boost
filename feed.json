@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:10:30+00:00",
+ "updated": "2026-12-06T15:56:54+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "i6SDt7Mj7Ig",
+     "title": "Liam, heavy cream, and my $300 a day habit",
+     "published": "2026-12-06T15:20:03+00:00",
+     "short": true
+    },
+    {
      "id": "FheZ5gqlGVM",
      "title": "We sell chicken and eggs and beef and lamb and pet treats and junk and stuff 🥰",
      "published": "2026-12-05T13:14:29+00:00",
@@ -663,12 +669,6 @@
      "id": "4473PrsN7Xw",
      "title": "Imagine if this dude made his own content",
      "published": "2026-11-28T18:31:14+00:00",
-     "short": true
-    },
-    {
-     "id": "jKlnM6424s0",
-     "title": "The guys that spent 100s of millions of $ to kill a billionaire tax will never give away dividends",
-     "published": "2026-11-27T23:11:08+00:00",
      "short": true
     }
    ]
@@ -1062,6 +1062,12 @@
    "title": "Cecilia Blomdahl",
    "videos": [
     {
+     "id": "CUl2VlXDSoA",
+     "title": "Christmas Shopping in Longyearbyen & Getting Our Cabin Ready for the Holidays",
+     "published": "2026-12-06T15:00:33+00:00",
+     "short": false
+    },
+    {
      "id": "2PHQfQqJMIE",
      "title": "Finding My Way in This New Reality",
      "published": "2026-11-29T15:00:31+00:00",
@@ -1144,12 +1150,6 @@
      "title": "2 Weeks Until Polar Night on Svalbard",
      "published": "2026-10-18T14:00:06+00:00",
      "short": false
-    },
-    {
-     "id": "kQVqnuEt94k",
-     "title": "The Northern Lights Are Back on Svalbard!",
-     "published": "2026-10-16T18:03:55+00:00",
-     "short": true
     }
    ]
   },
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "MvxF4B1JrcI",
+     "title": "Ziwe and Amelia pick share their childhood crush",
+     "published": "2026-12-06T15:00:27+00:00",
+     "short": true
+    },
+    {
      "id": "px2z56ZxeEQ",
      "title": "Ziwe and Amelia pick the WOAT British Food",
      "published": "2026-12-05T15:00:04+00:00",
@@ -1431,12 +1437,6 @@
      "id": "LF--4j23tOo",
      "title": "Why 'Iceman' is AOTY",
      "published": "2026-11-19T16:00:32+00:00",
-     "short": true
-    },
-    {
-     "id": "cB-S0l6G5_E",
-     "title": "Travis Barker Says Asics Helped Him Get Addicted to Running",
-     "published": "2026-11-19T15:00:18+00:00",
      "short": true
     }
    ]
@@ -1655,6 +1655,12 @@
    "title": "Dr Joe Dispenza",
    "videos": [
     {
+     "id": "-KPmCY5D68U",
+     "title": "She Created a Future Free From Depression",
+     "published": "2026-12-06T15:00:19+00:00",
+     "short": false
+    },
+    {
      "id": "CVW9rOf1z6o",
      "title": "She Created the Life She Wanted",
      "published": "2026-12-03T15:00:26+00:00",
@@ -1736,12 +1742,6 @@
      "id": "hCMmBNVNjls",
      "title": "What If You Could Connect With Your Future Self? | Dr Joe Dispenza",
      "published": "2026-11-12T23:37:52+00:00",
-     "short": false
-    },
-    {
-     "id": "3WO7lcmv7GM",
-     "title": "How to Connect With Your Future Self — Dr Joe Dispenza",
-     "published": "2026-11-12T18:34:59+00:00",
      "short": false
     }
    ]
@@ -3191,6 +3191,12 @@
    "title": "Jordan",
    "videos": [
     {
+     "id": "FwwJaWWzgwE",
+     "title": "Space Jam: Beyond the Jam, Episode 4: Tales From The Dome",
+     "published": "2026-12-06T15:00:28+00:00",
+     "short": false
+    },
+    {
      "id": "ciFLfWlIwFE",
      "title": "Space Jam: Beyond the Jam, Episode 3: The Monstars",
      "published": "2026-11-29T15:00:04+00:00",
@@ -3273,12 +3279,6 @@
      "title": "Go ahead. Let 'em talk. Lock in to Lift Off in the Tatum 5.",
      "published": "2026-10-15T15:16:21+00:00",
      "short": true
-    },
-    {
-     "id": "rRTofTd-pd0",
-     "title": "Rema and The Note",
-     "published": "2026-10-12T19:25:18+00:00",
-     "short": false
     }
    ]
   },
@@ -4487,6 +4487,18 @@
    "title": "Netflix Is A Joke",
    "videos": [
     {
+     "id": "Xd8s51Xr_EY",
+     "title": "“Funniest Thing I’ve Ever Seen” #JeffFoxworthy",
+     "published": "2026-12-06T15:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "A-5RfpqSiVs",
+     "title": "Arnold tricked Jesse Ventura on who had bigger biceps #ThePeteDavidsonShow",
+     "published": "2026-12-06T14:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "PQc5bV3UcFw",
      "title": "Robin Williams pretended to be Russian when he met Jay Leno (and it worked) #MarthaStewart",
      "published": "2026-12-05T16:00:00+00:00",
@@ -4563,18 +4575,6 @@
      "title": "No one needs to know that much about their health #NateBargatze #GoodForNathan",
      "published": "2026-11-30T15:00:00+00:00",
      "short": true
-    },
-    {
-     "id": "PzUkSSu5h5E",
-     "title": "show don't tell #AsifAli",
-     "published": "2026-11-29T16:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "chYi4T5w7A0",
-     "title": "Do NOT tell her to speed up #NateBargatze #GoodForNathan",
-     "published": "2026-11-29T15:00:00+00:00",
-     "short": true
     }
    ]
   },
@@ -4582,6 +4582,12 @@
    "id": "UCUFgkRb0ZHc4Rpq15VRCICA",
    "title": "Nike",
    "videos": [
+    {
+     "id": "UQyzlGi4vIY",
+     "title": "Season of giving? Never been his thing. Jayden Daniels is here to take.",
+     "published": "2026-12-06T14:00:17+00:00",
+     "short": true
+    },
     {
      "id": "zurD9zQXhek",
      "title": "The Chase | Swoosh TC: Provo | Nike",
@@ -4664,12 +4670,6 @@
      "id": "5Hp1oHf0UBw",
      "title": "Rise and shine. Ja Morant.",
      "published": "2026-10-22T17:01:26+00:00",
-     "short": true
-    },
-    {
-     "id": "Yl-2rEIClJU",
-     "title": "*Just Caitlin Clark wishing assembling furniture was as easy as dismantling defenses",
-     "published": "2026-10-14T14:00:09+00:00",
      "short": true
     }
    ]
