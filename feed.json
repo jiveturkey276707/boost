@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:56:54+00:00",
+ "updated": "2026-12-06T01:24:37+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "DJuJvbaUOmw",
+     "title": "A live shopping idea for hair salons",
+     "published": "2026-12-05T23:15:11+00:00",
+     "short": true
+    },
+    {
      "id": "5vAUnqauHU0",
      "title": "Why creators and brands are scared to post...",
      "published": "2026-12-05T18:00:23+00:00",
@@ -2504,12 +2510,6 @@
      "id": "YJDVRUg7L4I",
      "title": "Reinvest in your business",
      "published": "2026-12-01T13:15:23+00:00",
-     "short": true
-    },
-    {
-     "id": "gzFQcEU8zPM",
-     "title": "You don’t have to be an influencer",
-     "published": "2026-11-30T21:00:20+00:00",
      "short": true
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "43Swp2TO4Ok",
+     "title": "Is This a Freestyle or a Nursery Rhyme?! 🎣🤣",
+     "published": "2026-12-06T00:00:33+00:00",
+     "short": true
+    },
+    {
      "id": "oAXX7N-NolE",
      "title": "Your Why Is an Act of Creation 💡",
      "published": "2026-12-05T20:00:34+00:00",
@@ -5925,12 +5931,6 @@
      "title": "The Hidden Cost of Making Everything Easier",
      "published": "2026-11-29T20:00:39+00:00",
      "short": true
-    },
-    {
-     "id": "qxRbNnwKzpY",
-     "title": "Why 99% of South Africans Don't Understand Their Own Anthem | Trevor Noah",
-     "published": "2026-11-29T16:00:14+00:00",
-     "short": false
     }
    ]
   },
