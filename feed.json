@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:56:54+00:00",
+ "updated": "2026-12-06T19:03:17+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -870,6 +870,12 @@
    "title": "Calm",
    "videos": [
     {
+     "id": "FVTEvsnJ6Fw",
+     "title": "Dawdling is my cardio.",
+     "published": "2026-12-06T18:00:01+00:00",
+     "short": true
+    },
+    {
      "id": "AN_QSHvWEQE",
      "title": "Calm noise has one job and it's helping you drift off ✨",
      "published": "2026-12-04T18:00:01+00:00",
@@ -951,12 +957,6 @@
      "id": "C53duYWgD1Q",
      "title": "Some of us watch scary movies and some of us just want to listen to a wicked thunderstorm 🌩️",
      "published": "2026-10-26T14:00:01+00:00",
-     "short": true
-    },
-    {
-     "id": "ROMOCOF6cIg",
-     "title": "It’s never too late to romanticize the little things 🕯️✨",
-     "published": "2026-10-25T19:00:01+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "8l7fTTz1k4A",
+     "title": "Out of content ideas? This is the best content strategy for you!",
+     "published": "2026-12-06T18:45:01+00:00",
+     "short": true
+    },
+    {
      "id": "4JyIlNDzIEg",
      "title": "Hire for character. Train for skill",
      "published": "2026-12-06T12:08:24+00:00",
@@ -2454,7 +2460,7 @@
     },
     {
      "id": "Tw4lcW3oNLQ",
-     "title": "The Next BIG Opportunity to Make Money Online",
+     "title": "The NEXT Wave of Making Money Online",
      "published": "2026-12-04T15:02:53+00:00",
      "short": false
     },
@@ -2504,12 +2510,6 @@
      "id": "nk9jbDSBQEA",
      "title": "Stop defaulting to hour long meetings",
      "published": "2026-12-01T19:30:24+00:00",
-     "short": true
-    },
-    {
-     "id": "gyiBpJJj_uI",
-     "title": "Small audience? Reply to everyone",
-     "published": "2026-12-01T18:35:43+00:00",
      "short": true
     }
    ]
@@ -3767,6 +3767,12 @@
    "title": "Life Uncontained",
    "videos": [
     {
+     "id": "6dlwVAv3cCQ",
+     "title": "The Hardest Goodbye & New Beginnings",
+     "published": "2026-12-06T17:28:15+00:00",
+     "short": false
+    },
+    {
      "id": "N607F3U8RhU",
      "title": "FINISHED ROOM IN THE CABIN & Searching For A Hidden Waterfall!",
      "published": "2026-11-29T16:37:14+00:00",
@@ -3848,12 +3854,6 @@
      "id": "RI521e-ns0s",
      "title": "Feels Like HOME!",
      "published": "2026-07-26T15:56:41+00:00",
-     "short": false
-    },
-    {
-     "id": "fzx0bsB6U2g",
-     "title": "NO GOING BACK (Extended Cut)",
-     "published": "2026-07-12T16:01:10+00:00",
      "short": false
     }
    ]
@@ -4391,6 +4391,12 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "fFrIzerYrA8",
+     "title": "Bobby Lee's Comedy Police",
+     "published": "2026-12-06T16:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "dfnL0QdRtOY",
      "title": "Judd Apatow on Larry David",
      "published": "2026-12-04T16:00:00+00:00",
@@ -4472,12 +4478,6 @@
      "id": "svJ9nT2Vr7U",
      "title": "Fortune Feimster on Moving to LA",
      "published": "2026-11-20T16:00:37+00:00",
-     "short": true
-    },
-    {
-     "id": "7YKtMm7ZILE",
-     "title": "David Koechner on Transcendental Meditation",
-     "published": "2026-11-19T16:00:24+00:00",
      "short": true
     }
    ]
@@ -4883,6 +4883,12 @@
    "title": "Sorted Food",
    "videos": [
     {
+     "id": "Dk8XpD9UBZA",
+     "title": "The Most Ridiculous Christmas Sandwich Battle | Sorted Food",
+     "published": "2026-12-06T17:00:02+00:00",
+     "short": false
+    },
+    {
      "id": "xjq75JU6vRg",
      "title": "One of us is chosen to sabotage EVERYTHING - Live",
      "published": "2026-12-04T15:27:47+00:00",
@@ -4965,12 +4971,6 @@
      "title": "Bad Taste - The spinning table of delight and horror is back!",
      "published": "2026-11-22T20:00:17+00:00",
      "short": true
-    },
-    {
-     "id": "oHqrp3GKiIk",
-     "title": "Survive the SABOTAGED DISH to Win",
-     "published": "2026-11-22T17:00:34+00:00",
-     "short": false
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "RA9dxwta-7E",
+     "title": "Who would’ve thought it would take this long for Trump’s crypto to collapse? #DailyShow #Trump",
+     "published": "2026-12-06T16:00:37+00:00",
+     "short": true
+    },
+    {
      "id": "SaV1uDKQsvc",
      "title": "Carrie Coon describes how she got a crash course in film acting in David Fincher’s “Gone Girl”",
      "published": "2026-12-05T19:02:18+00:00",
@@ -5348,12 +5354,6 @@
      "id": "dshvOSFsGWg",
      "title": "Syd on Producing Her Latest Solo Album “Beard” | The Daily Show",
      "published": "2026-12-03T04:30:10+00:00",
-     "short": false
-    },
-    {
-     "id": "cHkVk4y0kR8",
-     "title": "Congress Grills Jensen Huang for 12 Hours & John Wayne’s Name Stripped from Airport | The Daily Show",
-     "published": "2026-12-03T02:59:36+00:00",
      "short": false
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "Q2YrydmaxhI",
+     "title": "The Man Who Faked Sign Language in Front of the Entire World",
+     "published": "2026-12-06T16:00:01+00:00",
+     "short": false
+    },
+    {
      "id": "43Swp2TO4Ok",
      "title": "Is This a Freestyle or a Nursery Rhyme?! 🎣🤣",
      "published": "2026-12-06T00:00:33+00:00",
@@ -5924,12 +5930,6 @@
      "id": "RxkabaUfXl4",
      "title": "\"Aunt\" vs. \"Ant\" Misunderstanding 🐜😭",
      "published": "2026-11-30T00:00:24+00:00",
-     "short": true
-    },
-    {
-     "id": "3SGP9_siecE",
-     "title": "The Hidden Cost of Making Everything Easier",
-     "published": "2026-11-29T20:00:39+00:00",
      "short": true
     }
    ]
