@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T01:24:37+00:00",
+ "updated": "2026-12-06T04:07:44+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "G9tsPaj8wms",
+     "title": "Tasting toasted holiday turkey flavored chips.",
+     "published": "2026-12-06T02:34:17+00:00",
+     "short": true
+    },
+    {
      "id": "jYly9koBI1Y",
      "title": "Babies really are funny sometimes. 😂😂😂",
      "published": "2026-12-05T20:38:18+00:00",
@@ -3560,12 +3566,6 @@
      "id": "QCp8s0aMtm4",
      "title": "I got my class schedule for seminary.  I start next month! 👀",
      "published": "2026-12-03T19:09:58+00:00",
-     "short": true
-    },
-    {
-     "id": "RhSRjuOb2KI",
-     "title": "Chitlin juice spilled on him.",
-     "published": "2026-12-03T17:06:41+00:00",
      "short": true
     }
    ]
@@ -4890,7 +4890,7 @@
     },
     {
      "id": "52402gl1nt0",
-     "title": "I woke my mates at 2AM with a cooking challenge | Sorted Food",
+     "title": "I woke my mates at 2AM with a cooking challenge",
      "published": "2026-12-03T17:00:15+00:00",
      "short": false
     },
