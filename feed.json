@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:02:07+00:00",
+ "updated": "2026-12-06T13:10:30+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "4JyIlNDzIEg",
+     "title": "Hire for character. Train for skill",
+     "published": "2026-12-06T12:08:24+00:00",
+     "short": true
+    },
+    {
      "id": "DJuJvbaUOmw",
      "title": "A live shopping idea for hair salons",
      "published": "2026-12-05T23:15:11+00:00",
@@ -2504,12 +2510,6 @@
      "id": "gyiBpJJj_uI",
      "title": "Small audience? Reply to everyone",
      "published": "2026-12-01T18:35:43+00:00",
-     "short": true
-    },
-    {
-     "id": "YJDVRUg7L4I",
-     "title": "Reinvest in your business",
-     "published": "2026-12-01T13:15:23+00:00",
      "short": true
     }
    ]
@@ -4787,6 +4787,12 @@
    "title": "Skote Outdoors",
    "videos": [
     {
+     "id": "xvztUWTMUZA",
+     "title": "A Night Alone in the Newfoundland Woods With No Tent",
+     "published": "2026-12-06T12:30:21+00:00",
+     "short": false
+    },
+    {
      "id": "4vue1X1nDZE",
      "title": "There's No Easy Way to Live on This Remote Island",
      "published": "2026-11-29T12:30:01+00:00",
@@ -4868,12 +4874,6 @@
      "id": "vje-svrUQNQ",
      "title": "Live From Skote Field",
      "published": "2026-08-30T12:01:38+00:00",
-     "short": false
-    },
-    {
-     "id": "tjZMRZd6hiM",
-     "title": "Alone on a Remote Island: Predator in the Chicken Coop",
-     "published": "2026-08-30T11:30:21+00:00",
      "short": false
     }
    ]
@@ -5075,6 +5075,12 @@
    "title": "Supercar Blondie",
    "videos": [
     {
+     "id": "zJolxAFmqWo",
+     "title": "What millionaires buy to go camping! 🏕️",
+     "published": "2026-12-06T11:00:32+00:00",
+     "short": true
+    },
+    {
      "id": "eI7z-xOT8kE",
      "title": "Covering a car in crystals 🫣",
      "published": "2026-12-05T11:00:10+00:00",
@@ -5156,12 +5162,6 @@
      "id": "DxIfnTPKIT0",
      "title": "I can count 5 quirky features in the new Mission S from Porsche 😍",
      "published": "2026-11-20T18:24:38+00:00",
-     "short": true
-    },
-    {
-     "id": "iLawmE5lGY8",
-     "title": "Massive Helicopter Saw!",
-     "published": "2026-11-19T15:54:54+00:00",
      "short": true
     }
    ]
@@ -5653,7 +5653,7 @@
     {
      "id": "mg-rN0Zv83g",
      "title": "Tony Is Playing COD",
-     "published": "2026-12-06T07:05:14+00:00",
+     "published": "2026-12-06T11:26:23+00:00",
      "short": false
     },
     {
