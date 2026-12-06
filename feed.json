@@ -1,10 +1,28 @@
 {
- "updated": "2026-12-06T19:03:17+00:00",
+ "updated": "2026-12-06T21:57:47+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
    "title": "Abraham-Hicks Publications",
    "videos": [
+    {
+     "id": "52SdSnPOjcU",
+     "title": "\"Tell the stories about what you want to come to you.\" - Abraham NOW Online Broadcast, Aug. 19, 2026",
+     "published": "2026-12-06T21:55:18+00:00",
+     "short": true
+    },
+    {
+     "id": "4btYePAO2oM",
+     "title": "“We want you to care about how you feel” - Abraham-Hicks Workshop Clip, Aug. 16, 2025  #AbrahamHicks",
+     "published": "2026-12-06T20:10:49+00:00",
+     "short": true
+    },
+    {
+     "id": "2HoaVuinCm0",
+     "title": "“You know how you attract love to you? By loving.” - Abraham-Hicks Workshop Clip, Oct. 11, 2025",
+     "published": "2026-12-06T19:23:57+00:00",
+     "short": true
+    },
     {
      "id": "NG0JjbTBJ88",
      "title": "Official Book Preview #2 - “The Art of Allowing” by Esther and Jerry Hicks",
@@ -76,24 +94,6 @@
      "title": "Abraham NOW excerpt from October 31, 2020 regarding US election",
      "published": "2020-10-31T22:15:17+00:00",
      "short": false
-    },
-    {
-     "id": "XaoQWcg0QhI",
-     "title": "Abraham NOW excerpt from September 19, 2020",
-     "published": "2020-10-23T20:02:40+00:00",
-     "short": false
-    },
-    {
-     "id": "GW8EJr7eck4",
-     "title": "Abraham NOW excerpt - June 18, 2020",
-     "published": "2020-06-26T20:45:31+00:00",
-     "short": false
-    },
-    {
-     "id": "cqVrAHx0-Kk",
-     "title": "Abraham NOW - March 21, 2020",
-     "published": "2020-04-13T16:56:21+00:00",
-     "short": false
     }
    ]
   },
@@ -101,6 +101,12 @@
    "id": "UCp1m5biWDhP6ogRCpD-qKpw",
    "title": "Ali Siddiq",
    "videos": [
+    {
+     "id": "Z_LykrXVKAM",
+     "title": "My Arrest Story | Ali Siddiq Stand Up Comedy",
+     "published": "2026-12-06T19:00:02+00:00",
+     "short": false
+    },
     {
      "id": "OJCyPDti6Gk",
      "title": "My mama regretted asking me this... 😂 | Ali Siddiq Stand Up Comedy",
@@ -184,12 +190,6 @@
      "title": "Tink the Sissy | Ali Siddiq Stand Up Comedy",
      "published": "2026-11-17T19:00:21+00:00",
      "short": false
-    },
-    {
-     "id": "hsiiOEFyXjQ",
-     "title": "A lot of black people talk about this... 😅 | Ali Siddiq Stand Up Comedy",
-     "published": "2026-11-16T19:00:35+00:00",
-     "short": true
     }
    ]
   },
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "2YJWlXuLIUo",
+     "title": "Lambo fans didn't see this one coming...",
+     "published": "2026-12-06T19:04:38+00:00",
+     "short": true
+    },
+    {
      "id": "TjBjQDteVa0",
      "title": "Ferrari SF90 XX vs Xiaomi SU7 Ultra!",
      "published": "2026-12-05T19:04:17+00:00",
@@ -1048,12 +1054,6 @@
      "title": "Who makes the best supercar, America or Italy?!",
      "published": "2026-11-26T19:04:04+00:00",
      "short": true
-    },
-    {
-     "id": "sspnJPlS7mo",
-     "title": "I Specced the Most Expensive Aston Martin",
-     "published": "2026-11-26T12:07:46+00:00",
-     "short": false
     }
    ]
   },
@@ -1463,6 +1463,12 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "QpuZKj1Bu-E",
+     "title": "Is He Right About The New Challenge Stradale?",
+     "published": "2026-12-06T19:00:38+00:00",
+     "short": true
+    },
+    {
      "id": "HvL-BCAaqVM",
      "title": "How Long Does It Take To Bond With A Car?",
      "published": "2026-12-05T19:00:05+00:00",
@@ -1544,12 +1550,6 @@
      "id": "fpaFM8ocaGI",
      "title": "REO Announces Pricing and Models!",
      "published": "2026-11-26T23:00:04+00:00",
-     "short": true
-    },
-    {
-     "id": "BHs3dSvXE1g",
-     "title": "The 2027 X5 Is Here And It Feels Like The Future",
-     "published": "2026-11-26T19:00:11+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "5065kDTKW5c",
+     "title": "Why did Dukie have to become a heroin junkie on The Wire? BECAUSE THE GAME STAY THE SAME!",
+     "published": "2026-12-06T21:50:05+00:00",
+     "short": true
+    },
+    {
      "id": "G9tsPaj8wms",
      "title": "Tasting toasted holiday turkey flavored chips.",
      "published": "2026-12-06T02:34:17+00:00",
@@ -3560,12 +3566,6 @@
      "id": "ODs8Slxk2IM",
      "title": "Top 10 Action Movies",
      "published": "2026-12-03T23:00:12+00:00",
-     "short": true
-    },
-    {
-     "id": "QCp8s0aMtm4",
-     "title": "I got my class schedule for seminary.  I start next month! 👀",
-     "published": "2026-12-03T19:09:58+00:00",
      "short": true
     }
    ]
@@ -4055,6 +4055,12 @@
    "title": "Marc Maron",
    "videos": [
     {
+     "id": "pIteNn0neWQ",
+     "title": "Solving the emotional puzzle. @TrashTuesday #motherhood #moms #comedyshorts #podcastclips",
+     "published": "2026-12-06T19:57:56+00:00",
+     "short": true
+    },
+    {
      "id": "k7bSa4fAO9g",
      "title": "Christianity is a racket. From my special “From Bleak to Dark” (2023). #standupcomedy #christians",
      "published": "2026-12-03T21:14:25+00:00",
@@ -4136,12 +4142,6 @@
      "id": "ibo83nlnSls",
      "title": "Norm Macdonald's WTF full ep out now!",
      "published": "2026-10-18T16:00:31+00:00",
-     "short": true
-    },
-    {
-     "id": "vLA0VK8vRHQ",
-     "title": "Check out my full conversation with Norm Macdonald",
-     "published": "2026-10-17T17:00:09+00:00",
      "short": true
     }
    ]
@@ -4979,6 +4979,12 @@
    "title": "StarTalk",
    "videos": [
     {
+     "id": "gC9FTicGS3k",
+     "title": "The Dawn of Synthetic Cells, with Kate Adamala",
+     "published": "2026-12-06T19:43:53+00:00",
+     "short": false
+    },
+    {
      "id": "7GBPufUpqfY",
      "title": "Imagine getting a push notification before a star explodes 💀",
      "published": "2026-12-02T16:00:06+00:00",
@@ -5061,12 +5067,6 @@
      "title": "Are Parents Getting in the Way of Science?",
      "published": "2026-11-18T18:05:58+00:00",
      "short": true
-    },
-    {
-     "id": "HDoPPFsVHmw",
-     "title": "Neil & Jordan Confront Conspiracies | Cosmic Queries #116",
-     "published": "2026-11-17T18:04:49+00:00",
-     "short": false
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "9m26R0GLZQ4",
+     "title": "Rachel Maddow on how residents of Social Circle, GA, fought against Trump’s detention center and won",
+     "published": "2026-12-06T19:00:17+00:00",
+     "short": true
+    },
+    {
      "id": "RA9dxwta-7E",
      "title": "Who would’ve thought it would take this long for Trump’s crypto to collapse? #DailyShow #Trump",
      "published": "2026-12-06T16:00:37+00:00",
@@ -5348,12 +5354,6 @@
      "id": "RTmRWa4ykCY",
      "title": "Syd Performs \"Callin'\" | The Daily Show",
      "published": "2026-12-03T05:00:01+00:00",
-     "short": false
-    },
-    {
-     "id": "dshvOSFsGWg",
-     "title": "Syd on Producing Her Latest Solo Album “Beard” | The Daily Show",
-     "published": "2026-12-03T04:30:10+00:00",
      "short": false
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "q3gPYYzMtTo",
+     "title": "Some Children Get to Sample More 💡",
+     "published": "2026-12-06T20:00:09+00:00",
+     "short": true
+    },
+    {
      "id": "Q2YrydmaxhI",
      "title": "The Man Who Faked Sign Language in Front of the Entire World",
      "published": "2026-12-06T16:00:01+00:00",
@@ -5924,12 +5930,6 @@
      "id": "OKVaGk_LD_0",
      "title": "Michael Che Can't Believe Trevor Noah Eats Pig Feet 😳",
      "published": "2026-11-30T20:00:28+00:00",
-     "short": true
-    },
-    {
-     "id": "RxkabaUfXl4",
-     "title": "\"Aunt\" vs. \"Ant\" Misunderstanding 🐜😭",
-     "published": "2026-11-30T00:00:24+00:00",
      "short": true
     }
    ]
