@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:20:10+00:00",
+ "updated": "2026-12-07T19:35:17+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -102,6 +102,12 @@
    "title": "Ali Siddiq",
    "videos": [
     {
+     "id": "znDACMb2Iko",
+     "title": "My new special THE DOG premieres this Sunday, Dec 13, at 6pm EST. Please check it out!",
+     "published": "2026-12-07T19:00:20+00:00",
+     "short": true
+    },
+    {
      "id": "Z_LykrXVKAM",
      "title": "My Arrest Story | Ali Siddiq Stand Up Comedy",
      "published": "2026-12-06T19:00:02+00:00",
@@ -184,12 +190,6 @@
      "title": "Does anyone else parents do this?! 🤣 | Ali Siddiq Stand Up Comedy",
      "published": "2026-11-18T19:00:22+00:00",
      "short": true
-    },
-    {
-     "id": "bRZRsuDrNpM",
-     "title": "Tink the Sissy | Ali Siddiq Stand Up Comedy",
-     "published": "2026-11-17T19:00:21+00:00",
-     "short": false
     }
    ]
   },
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "qh_8ZXBHh8Y",
+     "title": "Elon doesn’t have a tax problem or a stock price problem. He has a political problem.",
+     "published": "2026-12-07T19:07:07+00:00",
+     "short": true
+    },
+    {
      "id": "D4YDxuME794",
      "title": "This is a level of hubris I could only ever dream of aspiring to 😂",
      "published": "2026-12-07T14:42:27+00:00",
@@ -663,12 +669,6 @@
      "id": "DIZKn6SMre0",
      "title": "I Am Asking Michelle Cottrell to Adopt Me",
      "published": "2026-11-30T03:40:17+00:00",
-     "short": false
-    },
-    {
-     "id": "bQRu69vHf58",
-     "title": "How I Met the Bog Witch",
-     "published": "2026-11-29T20:37:16+00:00",
      "short": false
     }
    ]
@@ -870,6 +870,12 @@
    "title": "Calm",
    "videos": [
     {
+     "id": "1_WA4Xs0PmU",
+     "title": "Brb! Relocating to somewhere with a fireplace.",
+     "published": "2026-12-07T18:00:01+00:00",
+     "short": true
+    },
+    {
      "id": "FVTEvsnJ6Fw",
      "title": "Dawdling is my cardio.",
      "published": "2026-12-06T18:00:01+00:00",
@@ -952,12 +958,6 @@
      "title": "For when your brain has 47 tabs open.",
      "published": "2026-10-31T17:00:01+00:00",
      "short": true
-    },
-    {
-     "id": "C53duYWgD1Q",
-     "title": "Some of us watch scary movies and some of us just want to listen to a wicked thunderstorm 🌩️",
-     "published": "2026-10-26T14:00:01+00:00",
-     "short": true
     }
    ]
   },
@@ -965,6 +965,12 @@
    "id": "UCUhFaUpnq31m6TNX2VKVSVA",
    "title": "carwow",
    "videos": [
+    {
+     "id": "Mq9KNaztraI",
+     "title": "This is just embarrassing for Range Rover 🫣",
+     "published": "2026-12-07T19:04:24+00:00",
+     "short": true
+    },
     {
      "id": "2YJWlXuLIUo",
      "title": "Lambo fans didn't see this one coming...",
@@ -1047,12 +1053,6 @@
      "id": "SXePOWR6B88",
      "title": "Lamborghini Huracan Sterrato vs BMW M4 CS! 🔥😱",
      "published": "2026-11-27T19:04:24+00:00",
-     "short": true
-    },
-    {
-     "id": "HjiVbfGerKk",
-     "title": "Who makes the best supercar, America or Italy?!",
-     "published": "2026-11-26T19:04:04+00:00",
      "short": true
     }
    ]
@@ -1350,8 +1350,20 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "r6Maw8sc-z4",
+     "title": "JLP delivered more gifts to Ronaldo’s number one fan 😂🔥",
+     "published": "2026-12-07T18:00:26+00:00",
+     "short": true
+    },
+    {
+     "id": "wToWDvfIugo",
+     "title": "Resellers are outside for the Swatch x AP release!",
+     "published": "2026-12-07T16:30:38+00:00",
+     "short": true
+    },
+    {
      "id": "-4VON14qeFY",
-     "title": "@ishowspeed returns to Sneaker Shopping, and his energy is still unmatched🔥😤",
+     "title": "@IShowSpeed Had No Chill On Sneaker Shopping 😂😂 🔥😤",
      "published": "2026-12-07T15:44:06+00:00",
      "short": true
     },
@@ -1426,18 +1438,6 @@
      "title": "Olivier Rogers on His Brand, Working With Ye, Tyrese Haliburton & More | The Complex Style Pod",
      "published": "2026-11-20T15:00:30+00:00",
      "short": false
-    },
-    {
-     "id": "A9b_IgjuPHc",
-     "title": "AK is Trying to get French and Drake to Collab Again",
-     "published": "2026-11-20T15:00:05+00:00",
-     "short": true
-    },
-    {
-     "id": "6Dc9gqC7Q8c",
-     "title": "Pete Davidson & Nicholas Hoult Debate the GOAT Billionaire💀",
-     "published": "2026-11-19T19:00:32+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "Tt0uYX8dlhU",
+     "title": "McLaren is SUING Gordon Murray!",
+     "published": "2026-12-07T19:05:01+00:00",
+     "short": true
+    },
     {
      "id": "QpuZKj1Bu-E",
      "title": "Is He Right About The New Challenge Stradale?",
@@ -1545,12 +1551,6 @@
      "title": "Ferrari Ditches Hybrid for Challenge Stradale Return! Best Enthusiast Sedans? THIS CAR POD! EP139",
      "published": "2026-11-27T14:55:16+00:00",
      "short": false
-    },
-    {
-     "id": "fpaFM8ocaGI",
-     "title": "REO Announces Pricing and Models!",
-     "published": "2026-11-26T23:00:04+00:00",
-     "short": true
     }
    ]
   },
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "jac3LTttAXA",
+     "title": "One happy family.",
+     "published": "2026-12-07T18:05:22+00:00",
+     "short": true
+    },
+    {
      "id": "gLK8ih8XCdo",
      "title": "Parenting is hard. From my new Netflix special BUY THE DIP.",
      "published": "2026-12-04T18:15:17+00:00",
@@ -2216,12 +2222,6 @@
      "id": "SzOeJfa24Yg",
      "title": "This was a mistake",
      "published": "2026-11-20T17:10:25+00:00",
-     "short": true
-    },
-    {
-     "id": "wfI4lz2Nmic",
-     "title": "It's universal really",
-     "published": "2026-11-19T17:09:24+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "CGd1ktcJYWM",
+     "title": "Small accounts can still get seen",
+     "published": "2026-12-07T18:53:20+00:00",
+     "short": true
+    },
+    {
      "id": "8l7fTTz1k4A",
      "title": "Out of content ideas? This is the best content strategy for you!",
      "published": "2026-12-06T18:45:01+00:00",
@@ -2504,12 +2510,6 @@
      "id": "hrkznxofHrI",
      "title": "When did we all decide that we were god?",
      "published": "2026-12-01T20:45:15+00:00",
-     "short": true
-    },
-    {
-     "id": "nk9jbDSBQEA",
-     "title": "Stop defaulting to hour long meetings",
-     "published": "2026-12-01T19:30:24+00:00",
      "short": true
     }
    ]
@@ -3095,6 +3095,12 @@
    "title": "Joe Scott",
    "videos": [
     {
+     "id": "tAp4lX0E0TY",
+     "title": "The Darién Gap: The Deadliest Jungle On Earth",
+     "published": "2026-12-07T16:40:59+00:00",
+     "short": false
+    },
+    {
      "id": "VCCSsqwQ5sw",
      "title": "The “Little Weirdos” We Found In The Mariana Trench",
      "published": "2026-12-01T01:27:29+00:00",
@@ -3176,12 +3182,6 @@
      "id": "y7XtGJ4b_6w",
      "title": "The Brightest Light Ever Made By Humans",
      "published": "2026-09-07T15:32:44+00:00",
-     "short": false
-    },
-    {
-     "id": "I6me9riotp0",
-     "title": "We Stopped Going To The Moon For A Very Good Reason | Lightning Round",
-     "published": "2026-08-31T16:20:42+00:00",
      "short": false
     }
    ]
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "wP1mqSWlq6A",
+     "title": "My beef is forever with JONNY MAC “That’s why your grandma prefers me” still haunts me till this day",
+     "published": "2026-12-07T18:33:10+00:00",
+     "short": true
+    },
+    {
      "id": "WgUajdPdzD0",
      "title": "Worldwide Kevonstage Day is CRAZY!!!!",
      "published": "2026-12-07T15:30:52+00:00",
@@ -3560,12 +3566,6 @@
      "id": "qc8G7m1DGvs",
      "title": "DJ Vlad is insulted that he wasn’t included in the Tupac Tapes.",
      "published": "2026-12-04T19:56:23+00:00",
-     "short": true
-    },
-    {
-     "id": "HYDwLNh0MbY",
-     "title": "Why did i put lettuce, tomato, and onions thru the flame broiler at Burger King?",
-     "published": "2026-12-04T17:18:24+00:00",
      "short": true
     }
    ]
@@ -3863,6 +3863,12 @@
    "title": "Lofi Girl",
    "videos": [
     {
+     "id": "7sYyuzqeTvs",
+     "title": "TFT goes lofi!",
+     "published": "2026-12-07T16:52:36+00:00",
+     "short": true
+    },
+    {
      "id": "1rL3Fj80pCY",
      "title": "TFT x Lofi Girl -  Prismatic Tour 🎮  lofi remixes for chilling between games",
      "published": "2026-12-07T16:00:12+00:00",
@@ -3944,12 +3950,6 @@
      "id": "-jOxfEwifis",
      "title": "keep going fam 🧡 #motivation #keepgoing",
      "published": "2026-11-08T19:30:08+00:00",
-     "short": true
-    },
-    {
-     "id": "RmoMitddWek",
-     "title": "in this economy, you're welcome",
-     "published": "2026-11-06T19:00:25+00:00",
      "short": true
     }
    ]
@@ -4055,6 +4055,12 @@
    "title": "Marc Maron",
    "videos": [
     {
+     "id": "q4c7bAKsx_8",
+     "title": "From Amy Poehler's ep of WTF out now!",
+     "published": "2026-12-07T18:00:27+00:00",
+     "short": true
+    },
+    {
      "id": "SHgNfhBzMFQ",
      "title": "Amy Poehler Gets Real: Fame, Failure & The Truth About Comedy | WTF with Marc Maron",
      "published": "2026-12-07T16:00:34+00:00",
@@ -4136,12 +4142,6 @@
      "id": "YbFh4sC5Ra8",
      "title": "The arc of technofascism and The Nerd Reich. Read it up! #booktube #books #bookreview #ai",
      "published": "2026-10-22T19:02:18+00:00",
-     "short": true
-    },
-    {
-     "id": "-n4r_A1bzR0",
-     "title": "Swearing is IMPORTANT",
-     "published": "2026-10-19T16:00:05+00:00",
      "short": true
     }
    ]
@@ -4883,6 +4883,12 @@
    "title": "Sorted Food",
    "videos": [
     {
+     "id": "mFmy4MOkNRo",
+     "title": "Chef Puts Ninja’s Ridiculous Claims to the Test | Sorted Food",
+     "published": "2026-12-07T17:00:36+00:00",
+     "short": false
+    },
+    {
      "id": "Dk8XpD9UBZA",
      "title": "The Most Ridiculous Christmas Sandwich Battle | Sorted Food",
      "published": "2026-12-06T17:00:02+00:00",
@@ -4964,12 +4970,6 @@
      "id": "Yw0t-SKF7OY",
      "title": "Pyscho Juice Chocolate Lava Cake?! Ft. @WilliamHansonEtiquette",
      "published": "2026-11-23T15:00:01+00:00",
-     "short": true
-    },
-    {
-     "id": "KUPGtJwH2BY",
-     "title": "Bad Taste - The spinning table of delight and horror is back!",
-     "published": "2026-11-22T20:00:17+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,18 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "-tRy99u2fjM",
+     "title": "Author Robert Greene on guiding men away from the manosphere with a push to better themselves",
+     "published": "2026-12-07T19:01:06+00:00",
+     "short": true
+    },
+    {
+     "id": "B2v3v_sGF9s",
+     "title": "Forget Bond’s signature watch, Michael Kosta is banking on creating the next iconic Bond girl",
+     "published": "2026-12-07T16:02:14+00:00",
+     "short": true
+    },
+    {
      "id": "9m26R0GLZQ4",
      "title": "Rachel Maddow on how residents of Social Circle, GA, fought against Trump’s detention center and won",
      "published": "2026-12-06T19:00:17+00:00",
@@ -5343,18 +5355,6 @@
      "title": "Jon Stewart questions why the very future of humanity seems to rest on Jensen Huang’s shoulders",
      "published": "2026-12-03T19:03:11+00:00",
      "short": true
-    },
-    {
-     "id": "xvN2xda1kDo",
-     "title": "Jensen Huang: AI visionary, HR nightmare, and master of “I don’t recall” #dailyshow",
-     "published": "2026-12-03T16:02:36+00:00",
-     "short": true
-    },
-    {
-     "id": "RTmRWa4ykCY",
-     "title": "Syd Performs \"Callin'\" | The Daily Show",
-     "published": "2026-12-03T05:00:01+00:00",
-     "short": false
     }
    ]
   },
@@ -5362,6 +5362,12 @@
    "id": "UCGq-a57w-aPwyi3pW7XLiHw",
    "title": "The Diary Of A CEO",
    "videos": [
+    {
+     "id": "gLRs4ZThmnA",
+     "title": "HOW TO MAKE YOUR OWN LUCK",
+     "published": "2026-12-07T18:45:38+00:00",
+     "short": true
+    },
     {
      "id": "9UfsMYCzwuQ",
      "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! | Dr Tina Seelig",
@@ -5445,12 +5451,6 @@
      "title": "Senator Bernie Sanders: Iran Wasn't Trump's Idea. Someone Else Pushed Him Into It!",
      "published": "2026-11-19T08:00:14+00:00",
      "short": false
-    },
-    {
-     "id": "M-FACdo_bfY",
-     "title": "HOW SPIES ARE TRAINED TO HONEYTRAP",
-     "published": "2026-11-18T20:15:28+00:00",
-     "short": true
     }
    ]
   },
@@ -6035,6 +6035,12 @@
    "title": "Wu-Tang Clan",
    "videos": [
     {
+     "id": "omsTQCuwxC8",
+     "title": "Bet you didn’t know Wu had a holiday song 👐",
+     "published": "2026-12-07T18:36:21+00:00",
+     "short": true
+    },
+    {
      "id": "1OY0lu7wEGg",
      "title": "Wu-Tang Clan Holiday Gear — Shop Before Christmas ❄️",
      "published": "2026-12-03T19:53:50+00:00",
@@ -6116,12 +6122,6 @@
      "id": "Jk5TKnfhb6Q",
      "title": "Live from Climate Pledge Arena and to your home 🏀",
      "published": "2026-11-11T18:44:59+00:00",
-     "short": true
-    },
-    {
-     "id": "Flrvgu_T138",
-     "title": "Peace and love to U-God on his bornday 💪",
-     "published": "2026-11-10T18:27:08+00:00",
      "short": true
     }
    ]
