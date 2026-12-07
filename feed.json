@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:27:16+00:00",
+ "updated": "2026-12-07T04:27:54+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "737U0BBIm0U",
+     "title": "You need to activate your Trump account right now.",
+     "published": "2026-12-07T02:38:18+00:00",
+     "short": true
+    },
+    {
      "id": "i6SDt7Mj7Ig",
      "title": "Liam, heavy cream, and my $300 a day habit",
      "published": "2026-12-06T15:20:03+00:00",
@@ -663,12 +669,6 @@
      "id": "LoB5xpUdrrk",
      "title": "ICYMI, the Bog Witch’s website is live and has weird sh*t on it",
      "published": "2026-11-29T03:21:29+00:00",
-     "short": true
-    },
-    {
-     "id": "4473PrsN7Xw",
-     "title": "Imagine if this dude made his own content",
-     "published": "2026-11-28T18:31:14+00:00",
      "short": true
     }
    ]
