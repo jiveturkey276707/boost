@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:35:17+00:00",
+ "updated": "2026-12-07T22:13:42+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -1350,6 +1350,18 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "GrVbTlZsJkU",
+     "title": "Taylor Swift Already has some pairs of the Caitlin Clark \"Friendship Bracelet\" 1s",
+     "published": "2026-12-07T21:00:03+00:00",
+     "short": true
+    },
+    {
+     "id": "aGLS30Fx9AU",
+     "title": "The cast was shook 😭😂😂Noah Centineo jumped on top of the ‘STREET FIGHTER’ car at ComplexCon",
+     "published": "2026-12-07T20:00:22+00:00",
+     "short": true
+    },
+    {
      "id": "r6Maw8sc-z4",
      "title": "JLP delivered more gifts to Ronaldo’s number one fan 😂🔥",
      "published": "2026-12-07T18:00:26+00:00",
@@ -1425,18 +1437,6 @@
      "id": "Phdoh8JkL3s",
      "title": "GTA VI ALTERNATE ENDING (92%)",
      "published": "2026-11-21T23:58:26+00:00",
-     "short": false
-    },
-    {
-     "id": "ZJ0H8xVW63w",
-     "title": "Idris Elba on Playing the Bond Villain",
-     "published": "2026-11-21T18:31:03+00:00",
-     "short": true
-    },
-    {
-     "id": "WP7U3NeI06I",
-     "title": "Olivier Rogers on His Brand, Working With Ye, Tyrese Haliburton & More | The Complex Style Pod",
-     "published": "2026-11-20T15:00:30+00:00",
      "short": false
     }
    ]
@@ -4884,7 +4884,7 @@
    "videos": [
     {
      "id": "mFmy4MOkNRo",
-     "title": "Chef Puts Ninja’s Ridiculous Claims to the Test | Sorted Food",
+     "title": "Chef Tests Ninja Products Against Their Own Ads",
      "published": "2026-12-07T17:00:36+00:00",
      "short": false
     },
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "ofu4GiYhi2A",
+     "title": "Why AA Works, According to Angela Duckworth",
+     "published": "2026-12-07T20:00:23+00:00",
+     "short": true
+    },
+    {
      "id": "WEyXNXiam5c",
      "title": "How Dinosaurs REALLY Went Extinct 🦖",
      "published": "2026-12-07T00:00:03+00:00",
@@ -5924,12 +5930,6 @@
      "id": "jfTjXPyx5xs",
      "title": "Man or Bear? Dulce Sloan Didn't Hesitate",
      "published": "2026-12-01T20:00:23+00:00",
-     "short": true
-    },
-    {
-     "id": "2uwkY8FEdac",
-     "title": "How Billionaires Avoid Paying Taxes 😳",
-     "published": "2026-12-01T00:00:03+00:00",
      "short": true
     }
    ]
