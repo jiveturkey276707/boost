@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:30:14+00:00",
+ "updated": "2026-12-07T13:33:59+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2519,6 +2519,12 @@
    "title": "Good Mythical Morning",
    "videos": [
     {
+     "id": "8KjpGbcv-ZU",
+     "title": "Making Nightmare Restaurant Orders",
+     "published": "2026-12-07T11:00:10+00:00",
+     "short": false
+    },
+    {
      "id": "fVDRxZtPyx0",
      "title": "Beware of metal fan blades! 👨‍🦲",
      "published": "2026-12-05T17:00:03+00:00",
@@ -2601,12 +2607,6 @@
      "title": "It'll just be Rhett and the garlic bread...don't call 🍞❤️",
      "published": "2026-11-26T18:00:05+00:00",
      "short": true
-    },
-    {
-     "id": "qxia121_S-M",
-     "title": "Name The Iconic GMM Moment (Game)",
-     "published": "2026-11-26T11:00:24+00:00",
-     "short": false
     }
    ]
   },
@@ -6131,6 +6131,12 @@
    "title": "You Should Know Podcast",
    "videos": [
     {
+     "id": "gDgPO7g4g6k",
+     "title": "TESTING THE WORLDS CRAZIEST INVENTIONS! -You Should Know Podcast- Episode 246",
+     "published": "2026-12-07T13:00:28+00:00",
+     "short": false
+    },
+    {
      "id": "mytSSRbZwbg",
      "title": "THE MOMENT OF TRUTH GAME! -You Should Know Podcast- Episode 245",
      "published": "2026-11-30T13:00:27+00:00",
@@ -6212,12 +6218,6 @@
      "id": "zEstNwPH_Vo",
      "title": "THE EXTREME FOOD ILLUSIONS CHALLENGE! -You Should Know Podcast- Episode 232",
      "published": "2026-08-31T12:05:01+00:00",
-     "short": false
-    },
-    {
-     "id": "1dUwAqCjtos",
-     "title": "GUESS THE NUMBER! -You Should Know Podcast- Episode 231",
-     "published": "2026-08-24T12:03:29+00:00",
      "short": false
     }
    ]
