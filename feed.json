@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:48:04+00:00",
+ "updated": "2026-12-07T10:30:14+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2039,6 +2039,18 @@
    "title": "etthehiphoppreacher",
    "videos": [
     {
+     "id": "rTMGsgOTsUQ",
+     "title": "STOP COMPETING. START DOMINATING | Eric Thomas",
+     "published": "2026-12-07T08:00:30+00:00",
+     "short": false
+    },
+    {
+     "id": "dgw1Qg_FdKY",
+     "title": "STOP MAKING DECISIONS BASED ON YOUR FEELINGS | Eric Thomas",
+     "published": "2026-12-07T07:45:31+00:00",
+     "short": true
+    },
+    {
      "id": "2vjUJpylAV0",
      "title": "YOU'RE GRINDING, BUT YOU'RE NOT GROWING! | Eric Thomas",
      "published": "2026-12-04T08:00:40+00:00",
@@ -2114,18 +2126,6 @@
      "id": "W3SB_T8j9n4",
      "title": "THE RAW TRUTH WILL SET YOU FREE | Eric Thomas",
      "published": "2026-11-13T08:00:08+00:00",
-     "short": true
-    },
-    {
-     "id": "E2bCeGpm2q0",
-     "title": "Why You Keep Self-Sabotaging (The Pain Trap)",
-     "published": "2026-11-12T08:00:03+00:00",
-     "short": true
-    },
-    {
-     "id": "t-YQ9zgOoXs",
-     "title": "20% BY YOURSELF OR 80% TOGETHER? | Eric Thomas",
-     "published": "2026-11-11T08:00:39+00:00",
      "short": true
     }
    ]
@@ -4679,6 +4679,12 @@
    "title": "NPR Music",
    "videos": [
     {
+     "id": "kucLcpuwcY4",
+     "title": "Erykah Badu & The Alchemist: Tiny Desk Concert",
+     "published": "2026-12-07T10:00:36+00:00",
+     "short": false
+    },
+    {
      "id": "4igifeHlQRA",
      "title": "Developing news: This duo brings their own kind of magic to the Desk. 👀⁠",
      "published": "2026-12-04T19:00:30+00:00",
@@ -4760,12 +4766,6 @@
      "id": "O_6MOksn9Pg",
      "title": "Video essayists like Vic Mensa, Deanté Kyle and F.D Signifier are worth watching.⁠",
      "published": "2026-11-13T18:31:20+00:00",
-     "short": true
-    },
-    {
-     "id": "U-F9eWafig4",
-     "title": "Alt.Latino’s Anamaria Sayre shares her predictions for the 2026 Latin Grammys.",
-     "published": "2026-11-12T23:22:01+00:00",
      "short": true
     }
    ]
@@ -5363,6 +5363,12 @@
    "title": "The Diary Of A CEO",
    "videos": [
     {
+     "id": "9UfsMYCzwuQ",
+     "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! | Dr Tina Seelig",
+     "published": "2026-12-07T08:00:26+00:00",
+     "short": false
+    },
+    {
      "id": "H09zz0PMOIQ",
      "title": "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest",
      "published": "2026-12-03T08:00:11+00:00",
@@ -5445,12 +5451,6 @@
      "title": "HOW SPIES ARE TRAINED TO HONEYTRAP",
      "published": "2026-11-18T20:15:28+00:00",
      "short": true
-    },
-    {
-     "id": "Cz-sbWva2fA",
-     "title": "$5 BILLION NVIDIA SPY OPERATION",
-     "published": "2026-11-17T18:30:20+00:00",
-     "short": true
     }
    ]
   },
@@ -5458,6 +5458,12 @@
    "id": "UClEwNmkntT7j4aNTBHBLNug",
    "title": "The Romesh Ranganathan Show",
    "videos": [
+    {
+     "id": "Nb8eLJfDRc4",
+     "title": "Lee Mack: Not Going Out, Would I Lie to You & The 1% Club",
+     "published": "2026-12-07T08:00:09+00:00",
+     "short": false
+    },
     {
      "id": "0F6yzs1gL2g",
      "title": "Lee Mack's first kiss was NOT a smooth one 😬",
@@ -5540,12 +5546,6 @@
      "id": "8RDSMuF_c1Y",
      "title": "Chatty Man’s secret? Make the guests laugh 😂",
      "published": "2026-11-28T09:00:10+00:00",
-     "short": true
-    },
-    {
-     "id": "UFhKkW2hJGk",
-     "title": "Alan Carr is on Team Frankie Valli & he has something to say to the doubters 🎤",
-     "published": "2026-11-27T17:00:05+00:00",
      "short": true
     }
    ]
