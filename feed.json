@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:30:02+00:00",
+ "updated": "2026-12-08T16:16:33+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,18 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "QmlX6-93I6k",
+     "title": "KevOnStage & Tony Break Down The Help 🥧 That Doodoo Pie Scene Still Got Us SCREAMING",
+     "published": "2026-12-08T16:10:31+00:00",
+     "short": false
+    },
+    {
+     "id": "BLa7xXLxuA0",
+     "title": "The Help Review & Top 10 Movies About Race That Made Us Mad | Bald Brothers",
+     "published": "2026-12-08T14:00:20+00:00",
+     "short": false
+    },
+    {
      "id": "iP5Q95Bl8-0",
      "title": "Shawn Stockman Breaks Down John Wick 2's 128 Kill Count 💀 Bald Brothers Go FULL Movie Nerd",
      "published": "2026-12-04T22:09:10+00:00",
@@ -466,18 +478,6 @@
      "title": "Failed gotcha moment",
      "published": "2026-12-01T17:16:57+00:00",
      "short": true
-    },
-    {
-     "id": "uqF1GvWQYpw",
-     "title": "Halle Berry as a VILLAIN?? KevOnStage & Tony Baker Get Uncomfortable Over Monster's Ball 😳",
-     "published": "2026-12-01T17:12:36+00:00",
-     "short": false
-    },
-    {
-     "id": "Werfch-rDmg",
-     "title": "Halle Berry’s Best & Worst Movies: KevOnStage & Tony Baker Debate | Bald Brothers",
-     "published": "2026-12-01T14:00:11+00:00",
-     "short": false
     }
    ]
   },
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "O7rrV7zMrJ8",
+     "title": "This is the wildest story I’ve heard in a minute 😂",
+     "published": "2026-12-08T14:03:33+00:00",
+     "short": true
+    },
+    {
      "id": "OuqHRPZEDJA",
      "title": "What money laundering ain’t,",
      "published": "2026-12-07T23:04:28+00:00",
@@ -663,12 +669,6 @@
      "id": "B7tf0f0noSo",
      "title": "Hair care for baldies!",
      "published": "2026-12-01T13:18:57+00:00",
-     "short": true
-    },
-    {
-     "id": "7Rcpg4PAkKs",
-     "title": "Goat problems…",
-     "published": "2026-11-30T23:33:57+00:00",
      "short": true
     }
    ]
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "oVWIGEIB534",
+     "title": "Shop North West’s fit at her Complex LA Pop Up to celebrate her newest EP “N0rth4evr”",
+     "published": "2026-12-08T16:00:36+00:00",
+     "short": true
+    },
+    {
      "id": "o6yQQbdSvWY",
      "title": "Caitlin lacing up Taylor Swift in this pair was mandatory❤️🔥",
      "published": "2026-12-07T22:00:00+00:00",
@@ -1432,12 +1438,6 @@
      "title": "Black Air Force 1 energy is undefeated fr 😭🔥",
      "published": "2026-12-01T17:00:00+00:00",
      "short": true
-    },
-    {
-     "id": "JISqTOD3qDE",
-     "title": "Caitlin Clark Goes Sneaker Shopping With Complex",
-     "published": "2026-11-30T15:00:38+00:00",
-     "short": false
     }
    ]
   },
@@ -2711,6 +2711,12 @@
    "title": "Hasan Minhaj",
    "videos": [
     {
+     "id": "5qWK4JVZi3I",
+     "title": "What Democrats can do now",
+     "published": "2026-12-08T14:06:05+00:00",
+     "short": true
+    },
+    {
      "id": "XbBCE-wWDEQ",
      "title": "The Republicans used to be TO THE LEFT of today’s Democrats",
      "published": "2026-12-07T14:34:23+00:00",
@@ -2792,12 +2798,6 @@
      "id": "drWH2lSxGF8",
      "title": "“I see all children of the world as my own” - Ms. Rachel",
      "published": "2026-11-28T14:38:57+00:00",
-     "short": true
-    },
-    {
-     "id": "hWYxNVyI5JQ",
-     "title": "“Wanting children to live… is not controversial” - Ms. Rachel",
-     "published": "2026-11-27T17:45:03+00:00",
      "short": true
     }
    ]
@@ -3708,7 +3708,7 @@
     },
     {
      "id": "myldUog83cQ",
-     "title": "Billy Crystal discusses his one-man show, \"860\" 🎭",
+     "title": "Billy Crystal talks about his one-man show, \"860\" 🎭",
      "published": "2026-12-08T01:10:43+00:00",
      "short": true
     },
@@ -4055,6 +4055,12 @@
    "title": "Marc Maron",
    "videos": [
     {
+     "id": "U57--evhCt8",
+     "title": "Throwback to the time we filmed a TV show in my house... from my WTF ep with Amy Poehler OUT NOW!",
+     "published": "2026-12-08T16:00:12+00:00",
+     "short": true
+    },
+    {
      "id": "q4c7bAKsx_8",
      "title": "From Amy Poehler's ep of WTF out now!",
      "published": "2026-12-07T18:00:27+00:00",
@@ -4136,12 +4142,6 @@
      "id": "3fvfSRRCmE8",
      "title": "Saving the polar bears. From \"End Times Fun\" (2020). #standupcomedy #environmentalawareness",
      "published": "2026-10-24T17:22:42+00:00",
-     "short": true
-    },
-    {
-     "id": "YbFh4sC5Ra8",
-     "title": "The arc of technofascism and The Nerd Reich. Read it up! #booktube #books #bookreview #ai",
-     "published": "2026-10-22T19:02:18+00:00",
      "short": true
     }
    ]
@@ -4391,6 +4391,12 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "8Q0PjqbgMCU",
+     "title": "Sebastian Maniscalco on Money 💰",
+     "published": "2026-12-08T16:00:26+00:00",
+     "short": true
+    },
+    {
      "id": "EuM4_IbF_tY",
      "title": "Pete Holmes on Fawning",
      "published": "2026-12-07T16:00:01+00:00",
@@ -4473,12 +4479,6 @@
      "title": "The Real Reason Judd Apatow Makes Documentaries",
      "published": "2026-11-23T16:00:21+00:00",
      "short": false
-    },
-    {
-     "id": "HVeSxti0DFk",
-     "title": "Jo Koy doesn't like patterns on clothes",
-     "published": "2026-11-22T16:00:14+00:00",
-     "short": true
     }
    ]
   },
@@ -4486,6 +4486,12 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "keWQWmHFS_8",
+     "title": "can't have nice things #TomPapa",
+     "published": "2026-12-08T14:00:02+00:00",
+     "short": true
+    },
     {
      "id": "Dq80wpdCpHU",
      "title": "Everyone in America knows that Oliver’s birthday cake was 10 outta 10 #BadThoughts",
@@ -4568,12 +4574,6 @@
      "id": "QYDGQOB7tSI",
      "title": "Ugh, mother-in-laws #JohnEarly #TheCharacters",
      "published": "2026-12-01T16:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "Gg5Ev8NEL_s",
-     "title": "Nate was always going to be a clean comic #ThePeteDavidsonShow",
-     "published": "2026-12-01T15:00:08+00:00",
      "short": true
     }
    ]
@@ -5075,6 +5075,12 @@
    "title": "Supercar Blondie",
    "videos": [
     {
+     "id": "Suh-ln3GzEU",
+     "title": "They use a Helicopter to support the tree! 😱",
+     "published": "2026-12-08T15:53:26+00:00",
+     "short": true
+    },
+    {
      "id": "zJolxAFmqWo",
      "title": "What millionaires buy to go camping! 🏕️",
      "published": "2026-12-06T11:00:32+00:00",
@@ -5156,12 +5162,6 @@
      "id": "fRY7FSlXZM0",
      "title": "Worlds thinnest car? 🤯",
      "published": "2026-11-21T11:00:19+00:00",
-     "short": true
-    },
-    {
-     "id": "DxIfnTPKIT0",
-     "title": "I can count 5 quirky features in the new Mission S from Porsche 😍",
-     "published": "2026-11-20T18:24:38+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "c9SgigRXtwg",
+     "title": "These senators should’ve cut Jensen Huang some slack. It’s only like his 30th year at the company!",
+     "published": "2026-12-08T16:05:47+00:00",
+     "short": true
+    },
+    {
      "id": "YUJCuBx9g94",
      "title": "Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show",
      "published": "2026-12-08T04:29:18+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Jensen Huang testified about his “chips for ass” policy with a Chinese spy, and IT. WENT. GREAT.",
      "published": "2026-12-04T17:04:46+00:00",
      "short": true
-    },
-    {
-     "id": "nZN5rNs_W74",
-     "title": "New MAGA Rep. Anthony Constantino Is on a Mission to Turn Gays Into Republicans | The Daily Show",
-     "published": "2026-12-04T12:22:07+00:00",
-     "short": false
     }
    ]
   },
