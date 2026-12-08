@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:13:42+00:00",
+ "updated": "2026-12-08T01:28:21+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "OuqHRPZEDJA",
+     "title": "What money laundering ain’t,",
+     "published": "2026-12-07T23:04:28+00:00",
+     "short": true
+    },
+    {
      "id": "qh_8ZXBHh8Y",
      "title": "Elon doesn’t have a tax problem or a stock price problem. He has a political problem.",
      "published": "2026-12-07T19:07:07+00:00",
@@ -664,12 +670,6 @@
      "title": "Goat problems…",
      "published": "2026-11-30T23:33:57+00:00",
      "short": true
-    },
-    {
-     "id": "DIZKn6SMre0",
-     "title": "I Am Asking Michelle Cottrell to Adopt Me",
-     "published": "2026-11-30T03:40:17+00:00",
-     "short": false
     }
    ]
   },
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "o6yQQbdSvWY",
+     "title": "Caitlin lacing up Taylor Swift in this pair was mandatory❤️🔥",
+     "published": "2026-12-07T22:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "GrVbTlZsJkU",
      "title": "Taylor Swift Already has some pairs of the Caitlin Clark \"Friendship Bracelet\" 1s",
      "published": "2026-12-07T21:00:03+00:00",
@@ -1431,12 +1437,6 @@
      "id": "JISqTOD3qDE",
      "title": "Caitlin Clark Goes Sneaker Shopping With Complex",
      "published": "2026-11-30T15:00:38+00:00",
-     "short": false
-    },
-    {
-     "id": "Phdoh8JkL3s",
-     "title": "GTA VI ALTERNATE ENDING (92%)",
-     "published": "2026-11-21T23:58:26+00:00",
      "short": false
     }
    ]
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "NzMBiDhM-eI",
+     "title": "👀 SpaceX? #spacex  #tesla",
+     "published": "2026-12-07T23:11:25+00:00",
+     "short": true
+    },
+    {
      "id": "jac3LTttAXA",
      "title": "One happy family.",
      "published": "2026-12-07T18:05:22+00:00",
@@ -2216,12 +2222,6 @@
      "id": "lac6xY1LcvI",
      "title": "Good ol' South",
      "published": "2026-11-23T17:13:26+00:00",
-     "short": true
-    },
-    {
-     "id": "SzOeJfa24Yg",
-     "title": "This was a mistake",
-     "published": "2026-11-20T17:10:25+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "ojOk7NOm8bo",
+     "title": "Don't blame the algorithm",
+     "published": "2026-12-07T22:15:27+00:00",
+     "short": true
+    },
+    {
      "id": "CGd1ktcJYWM",
      "title": "Small accounts can still get seen",
      "published": "2026-12-07T18:53:20+00:00",
@@ -2504,12 +2510,6 @@
      "id": "dD6xbANTaS8",
      "title": "How do you get your team to care?",
      "published": "2026-12-02T00:30:16+00:00",
-     "short": true
-    },
-    {
-     "id": "hrkznxofHrI",
-     "title": "When did we all decide that we were god?",
-     "published": "2026-12-01T20:45:15+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "MptOtc9_-io",
+     "title": "Detroit is one of the most influential and important cities in the United States.",
+     "published": "2026-12-07T23:09:53+00:00",
+     "short": true
+    },
+    {
      "id": "wP1mqSWlq6A",
      "title": "My beef is forever with JONNY MAC “That’s why your grandma prefers me” still haunts me till this day",
      "published": "2026-12-07T18:33:10+00:00",
@@ -3560,12 +3566,6 @@
      "id": "mAaLgyFCLY4",
      "title": "LL Cool J been tucking his ears in hats. @bewhittenfunny",
      "published": "2026-12-05T00:33:52+00:00",
-     "short": true
-    },
-    {
-     "id": "qc8G7m1DGvs",
-     "title": "DJ Vlad is insulted that he wasn’t included in the Tupac Tapes.",
-     "published": "2026-12-04T19:56:23+00:00",
      "short": true
     }
    ]
@@ -4890,7 +4890,7 @@
     },
     {
      "id": "Dk8XpD9UBZA",
-     "title": "The Most Ridiculous Christmas Sandwich Battle | Sorted Food",
+     "title": "Most Ridiculous Christmas Sandwich Battle",
      "published": "2026-12-06T17:00:02+00:00",
      "short": false
     },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "xKNA1Qt7x00",
+     "title": "MAGA’s Anthony Constantino is pushing gays to vote Republican, and Troy has a follow-up question",
+     "published": "2026-12-07T22:31:27+00:00",
+     "short": true
+    },
+    {
      "id": "-tRy99u2fjM",
      "title": "Author Robert Greene on guiding men away from the manosphere with a push to better themselves",
      "published": "2026-12-07T19:01:06+00:00",
@@ -5348,12 +5354,6 @@
      "id": "wtAOjzayK2o",
      "title": "John Wayne endorsing white supremacy makes him a white supremacist? This is just cancel culture",
      "published": "2026-12-03T22:30:31+00:00",
-     "short": true
-    },
-    {
-     "id": "qha6h62V4ww",
-     "title": "Jon Stewart questions why the very future of humanity seems to rest on Jensen Huang’s shoulders",
-     "published": "2026-12-03T19:03:11+00:00",
      "short": true
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "fPFVewOH0eI",
+     "title": "Is Trump Unfiltered on Facebook?",
+     "published": "2026-12-08T00:00:23+00:00",
+     "short": true
+    },
+    {
      "id": "ofu4GiYhi2A",
      "title": "Why AA Works, According to Angela Duckworth",
      "published": "2026-12-07T20:00:23+00:00",
@@ -5924,12 +5930,6 @@
      "id": "bDQ_GAdqVXs",
      "title": "The Real Way Governments Control Us 😳",
      "published": "2026-12-02T00:00:30+00:00",
-     "short": true
-    },
-    {
-     "id": "jfTjXPyx5xs",
-     "title": "Man or Bear? Dulce Sloan Didn't Hesitate",
-     "published": "2026-12-01T20:00:23+00:00",
      "short": true
     }
    ]
