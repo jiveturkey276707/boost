@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:28:21+00:00",
+ "updated": "2026-12-08T04:19:02+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "Ai7zjmCI2mQ",
+     "title": "Yall be having sex on Christmas Day and Easter?!",
+     "published": "2026-12-08T02:51:35+00:00",
+     "short": true
+    },
+    {
      "id": "MptOtc9_-io",
      "title": "Detroit is one of the most influential and important cities in the United States.",
      "published": "2026-12-07T23:09:53+00:00",
@@ -3560,12 +3566,6 @@
      "id": "iw7_6vwZxac",
      "title": "I got my @playasociety x @aja22wilson x @nike collab today! HEAT!!!",
      "published": "2026-12-05T00:36:01+00:00",
-     "short": true
-    },
-    {
-     "id": "mAaLgyFCLY4",
-     "title": "LL Cool J been tucking his ears in hats. @bewhittenfunny",
-     "published": "2026-12-05T00:33:52+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,30 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "1txXJ3x2pnk",
+     "title": "Senator John Kennedy questions Jensen Huang 😳 #ACloserLook",
+     "published": "2026-12-08T02:21:53+00:00",
+     "short": true
+    },
+    {
+     "id": "cOKPvTtW_cM",
+     "title": "Trump Allies Fear NVIDIA Scandal Could Lead to Impeachment After Jensen Huang Hearing: A Closer Look",
+     "published": "2026-12-08T02:00:08+00:00",
+     "short": false
+    },
+    {
+     "id": "K2_yMgRhz7E",
+     "title": "Ania Magliano recounts Tina Fey hosting the first episode of \"SNL UK\"",
+     "published": "2026-12-08T01:45:52+00:00",
+     "short": true
+    },
+    {
+     "id": "myldUog83cQ",
+     "title": "Billy Crystal discusses his one-man show, \"860\" 🎭",
+     "published": "2026-12-08T01:10:43+00:00",
+     "short": true
+    },
+    {
      "id": "0Wc6ze9l3HQ",
      "title": "Amanda Seyfried discusses playing Elizabeth Holmes in \"The Dropout\"",
      "published": "2026-12-05T18:45:19+00:00",
@@ -3735,30 +3759,6 @@
      "title": "Axel Meyers performs a card trick 🃏",
      "published": "2026-11-28T17:15:58+00:00",
      "short": true
-    },
-    {
-     "id": "01WjuXzOEvY",
-     "title": "Tina Fey and Amy Poehler revisit their favorite SNL Thanksgiving sketches",
-     "published": "2026-11-27T17:56:45+00:00",
-     "short": true
-    },
-    {
-     "id": "LW-hnXHkul8",
-     "title": "Ashe, Axel, and Addie Meyers reveal things their mom doesn't like 🤫",
-     "published": "2026-11-27T17:28:57+00:00",
-     "short": true
-    },
-    {
-     "id": "4o4XNSuQIJg",
-     "title": "The Meyers kids show off their duck walk 🦆",
-     "published": "2026-11-27T17:00:45+00:00",
-     "short": true
-    },
-    {
-     "id": "QKTI2zNOj9A",
-     "title": "Trump Posts Photo with \"Friend\" Putin, NVIDIA Reinstates Jensen: Late Night's News of the Week",
-     "published": "2026-11-27T15:00:15+00:00",
-     "short": false
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "sFe3Ws1Jhys",
+     "title": "Desi Lydic & Grace Kuhlenschmidt Celebrate 30 F**king Years of TDS in the Field | The Daily Show",
+     "published": "2026-12-08T02:00:50+00:00",
+     "short": false
+    },
+    {
      "id": "xKNA1Qt7x00",
      "title": "MAGA’s Anthony Constantino is pushing gays to vote Republican, and Troy has a follow-up question",
      "published": "2026-12-07T22:31:27+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Jensen Huang Gets Roasted on Capitol Hill & Nvidia Needs an HR Department | The Daily Show",
      "published": "2026-12-04T03:00:08+00:00",
      "short": false
-    },
-    {
-     "id": "wtAOjzayK2o",
-     "title": "John Wayne endorsing white supremacy makes him a white supremacist? This is just cancel culture",
-     "published": "2026-12-03T22:30:31+00:00",
-     "short": true
     }
    ]
   },
