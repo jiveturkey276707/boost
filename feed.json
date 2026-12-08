@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:19:02+00:00",
+ "updated": "2026-12-08T07:32:19+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -5267,6 +5267,18 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "YUJCuBx9g94",
+     "title": "Meredith Whittaker on Privacy & Challenging the Inevitability of AI | The Daily Show",
+     "published": "2026-12-08T04:29:18+00:00",
+     "short": false
+    },
+    {
+     "id": "Nrv88V8p9XQ",
+     "title": "Jon Stewart on Jensen Huang's Evasive Testimony & Chuck Schumer’s Teary Farewell | The Daily Show",
+     "published": "2026-12-08T04:00:48+00:00",
+     "short": false
+    },
+    {
      "id": "sFe3Ws1Jhys",
      "title": "Desi Lydic & Grace Kuhlenschmidt Celebrate 30 F**king Years of TDS in the Field | The Daily Show",
      "published": "2026-12-08T02:00:50+00:00",
@@ -5342,18 +5354,6 @@
      "id": "nZN5rNs_W74",
      "title": "New MAGA Rep. Anthony Constantino Is on a Mission to Turn Gays Into Republicans | The Daily Show",
      "published": "2026-12-04T12:22:07+00:00",
-     "short": false
-    },
-    {
-     "id": "OphVPcseXh8",
-     "title": "Robert Greene Taught Us Power, Seduction, & War. Now He’s Onto the Sublime | The Daily Show",
-     "published": "2026-12-04T04:29:21+00:00",
-     "short": false
-    },
-    {
-     "id": "0hPeVoH_GKU",
-     "title": "Jensen Huang Gets Roasted on Capitol Hill & Nvidia Needs an HR Department | The Daily Show",
-     "published": "2026-12-04T03:00:08+00:00",
      "short": false
     }
    ]
@@ -5651,6 +5651,12 @@
    "title": "Tony Baker",
    "videos": [
     {
+     "id": "iJH2La1kBt4",
+     "title": "Tony Is Playing COD",
+     "published": "2026-12-08T06:43:16+00:00",
+     "short": false
+    },
+    {
      "id": "mg-rN0Zv83g",
      "title": "Tony Is Playing COD",
      "published": "2026-12-06T11:26:23+00:00",
@@ -5732,12 +5738,6 @@
      "id": "fvMfnam0lec",
      "title": "Godzilla Minus Zero Movie Review",
      "published": "2026-11-11T23:31:26+00:00",
-     "short": false
-    },
-    {
-     "id": "-lVFR4bNzCo",
-     "title": "Tony Is Playing CALL OF DUTY",
-     "published": "2026-11-11T10:48:16+00:00",
      "short": false
     }
    ]
