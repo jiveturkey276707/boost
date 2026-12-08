@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:20:45+00:00",
+ "updated": "2026-12-08T13:30:02+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2519,6 +2519,12 @@
    "title": "Good Mythical Morning",
    "videos": [
     {
+     "id": "0pECIR69bQM",
+     "title": "We Rank Every U.S. State",
+     "published": "2026-12-08T11:00:07+00:00",
+     "short": false
+    },
+    {
      "id": "8KjpGbcv-ZU",
      "title": "Making Nightmare Restaurant Orders",
      "published": "2026-12-07T11:00:10+00:00",
@@ -2601,12 +2607,6 @@
      "title": "We Tried EVERY Flavored Almond",
      "published": "2026-11-27T11:00:21+00:00",
      "short": false
-    },
-    {
-     "id": "Ufs-VcbeoXk",
-     "title": "It'll just be Rhett and the garlic bread...don't call 🍞❤️",
-     "published": "2026-11-26T18:00:05+00:00",
-     "short": true
     }
    ]
   },
@@ -3671,6 +3671,18 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "A8f83Scagjg",
+     "title": "Ania Magliano Talks Co-Hosting Weekend Update on SNL UK and Her Tums Addiction (Extended)",
+     "published": "2026-12-08T12:00:36+00:00",
+     "short": false
+    },
+    {
+     "id": "eN9oRZxzkY4",
+     "title": "Billy Crystal Made an Unfortunate First Impression on Walter Cronkite",
+     "published": "2026-12-08T11:00:31+00:00",
+     "short": false
+    },
+    {
      "id": "UVVqXUGZsyc",
      "title": "Incoming Senate Majority Leader Chuck Schumer Announces 2028 Retirement",
      "published": "2026-12-08T10:00:06+00:00",
@@ -3747,18 +3759,6 @@
      "title": "A Closer Look Back: Pete Hegseth's Disastrous Tenure as Secretary of Defense",
      "published": "2026-12-01T14:00:01+00:00",
      "short": false
-    },
-    {
-     "id": "UBkbtOfDcMo",
-     "title": "Gabby Windey talks about her experience as a dance teacher 🤭",
-     "published": "2026-11-30T18:45:13+00:00",
-     "short": true
-    },
-    {
-     "id": "IqZ4vh6Un4o",
-     "title": "Tina Fey and Amy Poehler on celebrating 100 years of NBC! #NBC100",
-     "published": "2026-11-29T17:52:01+00:00",
-     "short": true
     }
    ]
   },
@@ -5555,6 +5555,12 @@
    "title": "TheStraightPipes",
    "videos": [
     {
+     "id": "EwCE3rgkE7w",
+     "title": "LAGUNA SECA! 2027 BMW M4 Legacy Edition Review",
+     "published": "2026-12-08T12:40:07+00:00",
+     "short": false
+    },
+    {
      "id": "4M23yfahBy8",
      "title": "BEST INTERIOR LIGHTING EVER! 2027 Mercedes-Benz GLC 400 Review",
      "published": "2026-12-04T13:05:16+00:00",
@@ -5637,12 +5643,6 @@
      "title": "HELL YEAH! 2027 Dodge Durango SRT Hellcat Review",
      "published": "2026-10-20T13:04:12+00:00",
      "short": false
-    },
-    {
-     "id": "F3EwzxRlYAM",
-     "title": "Does this hurt the car?",
-     "published": "2026-10-18T13:07:52+00:00",
-     "short": true
     }
    ]
   },
@@ -5653,7 +5653,7 @@
     {
      "id": "iJH2La1kBt4",
      "title": "Tony Is Playing COD",
-     "published": "2026-12-08T06:43:16+00:00",
+     "published": "2026-12-08T10:44:42+00:00",
      "short": false
     },
     {
