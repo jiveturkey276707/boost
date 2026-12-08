@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:16:33+00:00",
+ "updated": "2026-12-08T19:13:14+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,12 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "t4j4Bsy-jQQ",
+     "title": "Top race-based movies that pissed us off",
+     "published": "2026-12-08T17:03:51+00:00",
+     "short": true
+    },
+    {
      "id": "QmlX6-93I6k",
      "title": "KevOnStage & Tony Break Down The Help 🥧 That Doodoo Pie Scene Still Got Us SCREAMING",
      "published": "2026-12-08T16:10:31+00:00",
@@ -471,12 +477,6 @@
      "id": "6tWph2O5JIA",
      "title": "Why Tony didn't see \"How Stella got her groove back«",
      "published": "2026-12-01T20:00:24+00:00",
-     "short": true
-    },
-    {
-     "id": "uZVS8RgE2HE",
-     "title": "Failed gotcha moment",
-     "published": "2026-12-01T17:16:57+00:00",
      "short": true
     }
    ]
@@ -870,6 +870,12 @@
    "title": "Calm",
    "videos": [
     {
+     "id": "dMA4NZVKzy0",
+     "title": "Brown, pink, white, or green? ✨",
+     "published": "2026-12-08T18:00:01+00:00",
+     "short": true
+    },
+    {
      "id": "1_WA4Xs0PmU",
      "title": "Brb! Relocating to somewhere with a fireplace.",
      "published": "2026-12-07T18:00:01+00:00",
@@ -951,12 +957,6 @@
      "id": "Ana3_fsv0vs",
      "title": "Your thumb has been busy. Give it 20 seconds off 💛",
      "published": "2026-11-04T18:00:01+00:00",
-     "short": true
-    },
-    {
-     "id": "zaOKpY80-xg",
-     "title": "For when your brain has 47 tabs open.",
-     "published": "2026-10-31T17:00:01+00:00",
      "short": true
     }
    ]
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "wk-RbmcGBtM",
+     "title": "A classic Jaden Smith curve on the red carpet.",
+     "published": "2026-12-08T19:00:32+00:00",
+     "short": true
+    },
+    {
      "id": "oVWIGEIB534",
      "title": "Shop North West’s fit at her Complex LA Pop Up to celebrate her newest EP “N0rth4evr”",
      "published": "2026-12-08T16:00:36+00:00",
@@ -1432,12 +1438,6 @@
      "title": "Ziwe and Amelia Dimoldenberg Debate the Best & Worst Things Ever | GOAT Talk",
      "published": "2026-12-02T17:00:34+00:00",
      "short": false
-    },
-    {
-     "id": "XcfduHt6mv8",
-     "title": "Black Air Force 1 energy is undefeated fr 😭🔥",
-     "published": "2026-12-01T17:00:00+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "4zS6_2UoWdY",
+     "title": "Pagani Utopia Review: $3.5 Million Hypercar Beauty",
+     "published": "2026-12-08T16:55:12+00:00",
+     "short": false
+    },
     {
      "id": "Tt0uYX8dlhU",
      "title": "McLaren is SUING Gordon Murray!",
@@ -1545,12 +1551,6 @@
      "title": "I Rank SL Generations From Best To Worst!",
      "published": "2026-11-27T19:00:03+00:00",
      "short": true
-    },
-    {
-     "id": "oH0XbcXrPwo",
-     "title": "Ferrari Ditches Hybrid for Challenge Stradale Return! Best Enthusiast Sedans? THIS CAR POD! EP139",
-     "published": "2026-11-27T14:55:16+00:00",
-     "short": false
     }
    ]
   },
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "-IttH4WxYMQ",
+     "title": "How to Find Local Influencers on Instagram for Your Small Business",
+     "published": "2026-12-08T18:14:03+00:00",
+     "short": true
+    },
+    {
      "id": "ojOk7NOm8bo",
      "title": "Don't blame the algorithm",
      "published": "2026-12-07T22:15:27+00:00",
@@ -2505,12 +2511,6 @@
      "title": "Why a million looks easy online",
      "published": "2026-12-02T16:13:13+00:00",
      "short": true
-    },
-    {
-     "id": "dD6xbANTaS8",
-     "title": "How do you get your team to care?",
-     "published": "2026-12-02T00:30:16+00:00",
-     "short": true
     }
    ]
   },
@@ -2518,6 +2518,12 @@
    "id": "UC4PooiX37Pld1T8J5SYT-SQ",
    "title": "Good Mythical Morning",
    "videos": [
+    {
+     "id": "41ZziwxSjoM",
+     "title": "Link must be Scottish",
+     "published": "2026-12-08T18:00:30+00:00",
+     "short": true
+    },
     {
      "id": "0pECIR69bQM",
      "title": "We Rank Every U.S. State",
@@ -2601,12 +2607,6 @@
      "title": "We had to be sure",
      "published": "2026-11-27T18:00:30+00:00",
      "short": true
-    },
-    {
-     "id": "eyhMA24vJio",
-     "title": "We Tried EVERY Flavored Almond",
-     "published": "2026-11-27T11:00:21+00:00",
-     "short": false
     }
    ]
   },
@@ -2711,6 +2711,12 @@
    "title": "Hasan Minhaj",
    "videos": [
     {
+     "id": "EPBtJWrtaEI",
+     "title": "“We CREATED Abraham Lincoln”",
+     "published": "2026-12-08T16:34:14+00:00",
+     "short": true
+    },
+    {
      "id": "5qWK4JVZi3I",
      "title": "What Democrats can do now",
      "published": "2026-12-08T14:06:05+00:00",
@@ -2792,12 +2798,6 @@
      "id": "auROZd3G7z0",
      "title": "Why Ms. Rachel feels compelled to speak out for Palestinians",
      "published": "2026-11-29T14:33:27+00:00",
-     "short": true
-    },
-    {
-     "id": "drWH2lSxGF8",
-     "title": "“I see all children of the world as my own” - Ms. Rachel",
-     "published": "2026-11-28T14:38:57+00:00",
      "short": true
     }
    ]
@@ -3188,7 +3188,7 @@
   },
   "jordan": {
    "id": "UCqnGgTN0ajGp0LaoKkyxAxA",
-   "title": "Jordan",
+   "title": "Jordan TV",
    "videos": [
     {
      "id": "FwwJaWWzgwE",
@@ -3479,6 +3479,30 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "h7Nmjfl5pvo",
+     "title": "I’m just happy to be Black. This is from an upcoming episode of aboutthatlifehistory with garrisonh",
+     "published": "2026-12-08T17:44:01+00:00",
+     "short": true
+    },
+    {
+     "id": "OtlEcePTZ5k",
+     "title": "Some videos you watch in full everytime they on the timeline  This is one for me.  It’s perfect. 😂",
+     "published": "2026-12-08T17:28:48+00:00",
+     "short": true
+    },
+    {
+     "id": "2TEMQZw4HRc",
+     "title": "Tone looks great in a suit.  Idk why he don’t never wanna wear em! 😂😂😂 @tonybaker",
+     "published": "2026-12-08T17:25:22+00:00",
+     "short": true
+    },
+    {
+     "id": "RDep0fEbwxY",
+     "title": "We used to have some FUN promoting Keep Your Distance",
+     "published": "2026-12-08T17:21:40+00:00",
+     "short": true
+    },
+    {
      "id": "Ai7zjmCI2mQ",
      "title": "Yall be having sex on Christmas Day and Easter?!",
      "published": "2026-12-08T02:51:35+00:00",
@@ -3542,30 +3566,6 @@
      "id": "tXlrQNHKwfw",
      "title": "You unfortunately do have to be cringe.  Being cool gets you NOTHING!",
      "published": "2026-12-05T18:16:49+00:00",
-     "short": true
-    },
-    {
-     "id": "Mo1vIsOT3og",
-     "title": "I apologize to the people of South Africa! I UNDERESTIMATED YOU!!",
-     "published": "2026-12-05T17:22:49+00:00",
-     "short": true
-    },
-    {
-     "id": "y0vf5rdXcQk",
-     "title": "South Africa tickets on sale now!!",
-     "published": "2026-12-05T07:09:13+00:00",
-     "short": true
-    },
-    {
-     "id": "o7IpjCBuI4o",
-     "title": "The best place in LA for blue crab.",
-     "published": "2026-12-05T02:18:51+00:00",
-     "short": true
-    },
-    {
-     "id": "iw7_6vwZxac",
-     "title": "I got my @playasociety x @aja22wilson x @nike collab today! HEAT!!!",
-     "published": "2026-12-05T00:36:01+00:00",
      "short": true
     }
    ]
@@ -4487,6 +4487,12 @@
    "title": "Netflix Is A Joke",
    "videos": [
     {
+     "id": "hVpo71J7mUY",
+     "title": "JON RUDNITSKY: SPECIAL BOY premieres JANUARY 12, only on Netflix! 🎤 #JonRudnitsky",
+     "published": "2026-12-08T16:30:00+00:00",
+     "short": true
+    },
+    {
      "id": "keWQWmHFS_8",
      "title": "can't have nice things #TomPapa",
      "published": "2026-12-08T14:00:02+00:00",
@@ -4568,12 +4574,6 @@
      "id": "ivFd05P3qoU",
      "title": "life lessons all around #MattRife",
      "published": "2026-12-02T14:00:06+00:00",
-     "short": true
-    },
-    {
-     "id": "QYDGQOB7tSI",
-     "title": "Ugh, mother-in-laws #JohnEarly #TheCharacters",
-     "published": "2026-12-01T16:00:00+00:00",
      "short": true
     }
    ]
@@ -5459,6 +5459,12 @@
    "title": "The Romesh Ranganathan Show",
    "videos": [
     {
+     "id": "Zrny4dM9vPE",
+     "title": "Bluffing, charades and comedians with absolutely no clue 🤥",
+     "published": "2026-12-08T17:00:27+00:00",
+     "short": true
+    },
+    {
      "id": "Nb8eLJfDRc4",
      "title": "Lee Mack: Not Going Out, Would I Lie to You & The 1% Club",
      "published": "2026-12-07T08:00:09+00:00",
@@ -5540,12 +5546,6 @@
      "id": "4SqfJURR0iI",
      "title": "Alan Carr is re-evaluating everyone he’s ever met 🧠",
      "published": "2026-11-29T09:00:37+00:00",
-     "short": true
-    },
-    {
-     "id": "8RDSMuF_c1Y",
-     "title": "Chatty Man’s secret? Make the guests laugh 😂",
-     "published": "2026-11-28T09:00:10+00:00",
      "short": true
     }
    ]
