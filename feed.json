@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:32:19+00:00",
+ "updated": "2026-12-08T10:20:45+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2039,6 +2039,12 @@
    "title": "etthehiphoppreacher",
    "videos": [
     {
+     "id": "ma3KlAk8T_o",
+     "title": "YOUR NEXT LEVEL REQUIRES THE DEATH OF YOUR OLD SELF | Eric Thomas",
+     "published": "2026-12-08T08:00:28+00:00",
+     "short": true
+    },
+    {
      "id": "rTMGsgOTsUQ",
      "title": "STOP COMPETING. START DOMINATING | Eric Thomas",
      "published": "2026-12-07T08:00:30+00:00",
@@ -2120,12 +2126,6 @@
      "id": "VVpANjFa42Q",
      "title": "DON’T TRADE PURPOSE FOR COMFORT | Eric Thomas",
      "published": "2026-11-14T08:00:29+00:00",
-     "short": true
-    },
-    {
-     "id": "W3SB_T8j9n4",
-     "title": "THE RAW TRUTH WILL SET YOU FREE | Eric Thomas",
-     "published": "2026-11-13T08:00:08+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "UVVqXUGZsyc",
+     "title": "Incoming Senate Majority Leader Chuck Schumer Announces 2028 Retirement",
+     "published": "2026-12-08T10:00:06+00:00",
+     "short": false
+    },
+    {
      "id": "1txXJ3x2pnk",
      "title": "Senator John Kennedy questions Jensen Huang 😳 #ACloserLook",
      "published": "2026-12-08T02:21:53+00:00",
@@ -3752,12 +3758,6 @@
      "id": "IqZ4vh6Un4o",
      "title": "Tina Fey and Amy Poehler on celebrating 100 years of NBC! #NBC100",
      "published": "2026-11-29T17:52:01+00:00",
-     "short": true
-    },
-    {
-     "id": "jGSpoVBmmEA",
-     "title": "Axel Meyers performs a card trick 🃏",
-     "published": "2026-11-28T17:15:58+00:00",
      "short": true
     }
    ]
