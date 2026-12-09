@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:58:57+00:00",
+ "updated": "2026-12-09T10:58:03+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -774,6 +774,18 @@
    "title": "Busta Rhymes",
    "videos": [
     {
+     "id": "zFglJcQJf0U",
+     "title": "Busta Rhymes x J Dilla ft. Coast Contra 🔥 Dillagence II Deluxe",
+     "published": "2026-12-09T05:26:31+00:00",
+     "short": true
+    },
+    {
+     "id": "aT8xWWLwXu8",
+     "title": "Busta Rhymes x J Dilla \"GET READY\" ft. Leon Thomas & Ty Dolla $ign 🔥 Dillagence II Deluxe",
+     "published": "2026-12-09T05:22:33+00:00",
+     "short": true
+    },
+    {
      "id": "sBLJNrokAbA",
      "title": "RIP D'ANGELO",
      "published": "2026-10-23T02:14:37+00:00",
@@ -849,18 +861,6 @@
      "id": "qj-8RMk9YJs",
      "title": "The Dragon Goes To Comic Com",
      "published": "2026-10-14T05:36:28+00:00",
-     "short": true
-    },
-    {
-     "id": "1YjWqW96v0A",
-     "title": "For Your Consideration......This Woman",
-     "published": "2026-10-14T05:30:38+00:00",
-     "short": true
-    },
-    {
-     "id": "djn1KxbU-rg",
-     "title": "The Dragon Comes to Fox LA In The Morning",
-     "published": "2026-10-14T05:27:24+00:00",
      "short": true
     }
    ]
@@ -2039,6 +2039,12 @@
    "title": "etthehiphoppreacher",
    "videos": [
     {
+     "id": "_WlPnZGFzIk",
+     "title": "STOP TRYING TO BE SOMEBODY GOD NEVER CALLED YOU TO BE | Eric Thomas",
+     "published": "2026-12-09T08:00:39+00:00",
+     "short": true
+    },
+    {
      "id": "ma3KlAk8T_o",
      "title": "YOUR NEXT LEVEL REQUIRES THE DEATH OF YOUR OLD SELF | Eric Thomas",
      "published": "2026-12-08T08:00:28+00:00",
@@ -2121,12 +2127,6 @@
      "title": "The Secret to Being Untouchable Under Pressure",
      "published": "2026-11-15T08:00:34+00:00",
      "short": true
-    },
-    {
-     "id": "VVpANjFa42Q",
-     "title": "DON’T TRADE PURPOSE FOR COMFORT | Eric Thomas",
-     "published": "2026-11-14T08:00:29+00:00",
-     "short": true
     }
    ]
   },
@@ -2134,6 +2134,12 @@
    "id": "UCfcCtDUBliTW2mLqzJWuHDw",
    "title": "Nimesh Patel",
    "videos": [
+    {
+     "id": "UBaLofluPI0",
+     "title": "Philosophy 101",
+     "published": "2026-12-09T05:02:26+00:00",
+     "short": true
+    },
     {
      "id": "iU4sErfWr2c",
      "title": "There’s a GTA gender gap.",
@@ -2216,12 +2222,6 @@
      "id": "4MvZbCZ9FM4",
      "title": "Whiteclaw Sponsor me?",
      "published": "2026-11-25T17:12:22+00:00",
-     "short": true
-    },
-    {
-     "id": "aLzzU07g3zM",
-     "title": "Try it!",
-     "published": "2026-11-24T17:09:20+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "Y4fRoKwPSBM",
+     "title": "I watched Juju Watkins play basketball tonight. Kanye did too.",
+     "published": "2026-12-09T06:40:32+00:00",
+     "short": true
+    },
+    {
      "id": "Fzp8I2QZgPc",
      "title": "That’s entirely TOO MUCH GREASE!!",
      "published": "2026-12-09T03:41:53+00:00",
@@ -3560,12 +3566,6 @@
      "id": "0beL0pKlZK8",
      "title": "Went on a location scout today with Zay. Shooting  his 1st short film next month.  FAMILY BUSINESS.",
      "published": "2026-12-07T00:26:49+00:00",
-     "short": true
-    },
-    {
-     "id": "leX4vC5JOvQ",
-     "title": "Mama Ella was the best part of Roscoe’s.  I’ll miss the Roscoe’s she represented.",
-     "published": "2026-12-06T23:37:58+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "O8xvdic8SoQ",
+     "title": "Trump Mispronounces David Foster's Name Before Calling Him a Good Friend",
+     "published": "2026-12-09T10:00:38+00:00",
+     "short": false
+    },
+    {
      "id": "4IrRJ9xGojo",
      "title": "Millennials are taking over #ACloserLook",
      "published": "2026-12-09T02:00:31+00:00",
@@ -3752,12 +3758,6 @@
      "id": "myldUog83cQ",
      "title": "Billy Crystal talks about his one-man show, \"860\" 🎭",
      "published": "2026-12-08T01:10:43+00:00",
-     "short": true
-    },
-    {
-     "id": "0Wc6ze9l3HQ",
-     "title": "Amanda Seyfried discusses playing Elizabeth Holmes in \"The Dropout\"",
-     "published": "2026-12-05T18:45:19+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "Xs3HaWTtw3c",
+     "title": "Stephen Root Finds the Fun in Florida from GTA VI to “It’s Florida, Man.” | The Daily Show",
+     "published": "2026-12-09T04:30:04+00:00",
+     "short": false
+    },
+    {
      "id": "_Z7bidue5QM",
      "title": "AOC Wants a Senate Seat, Trump Wants a Nobel & Paul Anka Wants His Song Title Back | The Daily Show",
      "published": "2026-12-09T02:59:45+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Jensen Huang headed to Capitol Hill to testify about his chips-for-ass policy",
      "published": "2026-12-05T16:02:11+00:00",
      "short": true
-    },
-    {
-     "id": "SZBXuCEclp0",
-     "title": "Jon Stewart and The News Team on Schumer's Re-Election & Huang's Senate Grilling | The Daily Show",
-     "published": "2026-12-05T14:00:38+00:00",
-     "short": false
     }
    ]
   },
@@ -5362,6 +5362,12 @@
    "id": "UCGq-a57w-aPwyi3pW7XLiHw",
    "title": "The Diary Of A CEO",
    "videos": [
+    {
+     "id": "GfzOnhAAk48",
+     "title": "Tyson Fury & Anthony Joshua: The Unfiltered Sit-Down They Thought Would Never Happen!",
+     "published": "2026-12-09T08:00:39+00:00",
+     "short": false
+    },
     {
      "id": "NBbZhhkQXrs",
      "title": "COULD $5 CHANGE YOUR LIFE?",
@@ -5445,12 +5451,6 @@
      "title": "Billionaire's WARNING: The AI Bubble Is A Massive Lie! | Steve Eisman",
      "published": "2026-11-23T08:00:32+00:00",
      "short": false
-    },
-    {
-     "id": "u2YxtyIKff0",
-     "title": "\"I WORRY ABOUT WHAT'S COMING...\"",
-     "published": "2026-11-20T18:30:16+00:00",
-     "short": true
     }
    ]
   },
@@ -5458,6 +5458,12 @@
    "id": "UClEwNmkntT7j4aNTBHBLNug",
    "title": "The Romesh Ranganathan Show",
    "videos": [
+    {
+     "id": "U5eHI_fqgKo",
+     "title": "Everyone Loves… Lee Mack? 🇺🇸",
+     "published": "2026-12-09T08:00:14+00:00",
+     "short": true
+    },
     {
      "id": "Zrny4dM9vPE",
      "title": "Bluffing, charades and comedians with absolutely no clue 🤥",
@@ -5540,12 +5546,6 @@
      "id": "WhmccFh8rDo",
      "title": "Never argue with Shanthi about cooking...",
      "published": "2026-11-29T17:00:33+00:00",
-     "short": true
-    },
-    {
-     "id": "4SqfJURR0iI",
-     "title": "Alan Carr is re-evaluating everyone he’s ever met 🧠",
-     "published": "2026-11-29T09:00:37+00:00",
      "short": true
     }
    ]
