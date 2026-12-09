@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:54:17+00:00",
+ "updated": "2026-12-09T19:16:07+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -1655,6 +1655,12 @@
    "title": "Dr Joe Dispenza",
    "videos": [
     {
+     "id": "LwskZKtzOvc",
+     "title": "What Triggers Stress? | Dr Joe Dispenza",
+     "published": "2026-12-09T18:52:22+00:00",
+     "short": true
+    },
+    {
      "id": "-KPmCY5D68U",
      "title": "She Created a Future Free From Depression",
      "published": "2026-12-06T15:00:19+00:00",
@@ -1737,12 +1743,6 @@
      "title": "Deciding to Change | Dr Joe Dispenza",
      "published": "2026-11-14T17:22:53+00:00",
      "short": true
-    },
-    {
-     "id": "hCMmBNVNjls",
-     "title": "What If You Could Connect With Your Future Self? | Dr Joe Dispenza",
-     "published": "2026-11-12T23:37:52+00:00",
-     "short": false
     }
    ]
   },
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "26a1h5bw0XM",
+     "title": "Is your wife Indian?",
+     "published": "2026-12-09T18:00:25+00:00",
+     "short": true
+    },
+    {
      "id": "UBaLofluPI0",
      "title": "Philosophy 101",
      "published": "2026-12-09T05:02:26+00:00",
@@ -2216,12 +2222,6 @@
      "id": "R_aLRGoTU5E",
      "title": "Got 'em on lock",
      "published": "2026-11-26T17:09:34+00:00",
-     "short": true
-    },
-    {
-     "id": "4MvZbCZ9FM4",
-     "title": "Whiteclaw Sponsor me?",
-     "published": "2026-11-25T17:12:22+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "6i-2O9J1pWQ",
+     "title": "9-to-5 vs. Entrepreneurship: What You Give Up as a Founder",
+     "published": "2026-12-09T17:02:30+00:00",
+     "short": true
+    },
+    {
      "id": "0MbWesjsR4o",
      "title": "What to Do When You’re Not Getting Promoted at Work",
      "published": "2026-12-09T00:30:31+00:00",
@@ -2505,12 +2511,6 @@
      "title": "Stop needing people to understand you...",
      "published": "2026-12-03T18:21:05+00:00",
      "short": true
-    },
-    {
-     "id": "hUGy0aZwddw",
-     "title": "What Nike missed about resale",
-     "published": "2026-12-02T23:00:27+00:00",
-     "short": true
     }
    ]
   },
@@ -2518,6 +2518,12 @@
    "id": "UC4PooiX37Pld1T8J5SYT-SQ",
    "title": "Good Mythical Morning",
    "videos": [
+    {
+     "id": "WdbSf9FuZL8",
+     "title": "Another one!",
+     "published": "2026-12-09T18:00:08+00:00",
+     "short": true
+    },
     {
      "id": "FKgr7HDuHlI",
      "title": "Who Makes The Best Snack Cake? (Little Debbie vs Hostess)",
@@ -2600,12 +2606,6 @@
      "id": "42LeJIW8NkU",
      "title": "How the sausage gets made, like actually...",
      "published": "2026-11-29T18:00:34+00:00",
-     "short": true
-    },
-    {
-     "id": "UuaPjrwqC6g",
-     "title": "A gentle caress 😊",
-     "published": "2026-11-28T17:00:09+00:00",
      "short": true
     }
    ]
@@ -4151,6 +4151,12 @@
    "title": "Michelle Wolf",
    "videos": [
     {
+     "id": "o1oc8dXP3-E",
+     "title": "Manners are simple #comedy #theivy #lobster #hilton",
+     "published": "2026-12-09T18:29:27+00:00",
+     "short": true
+    },
+    {
      "id": "zelkamefbiU",
      "title": "I’m here for the accomplishments!",
      "published": "2026-12-08T22:50:29+00:00",
@@ -4232,12 +4238,6 @@
      "id": "G9WI-moqTfA",
      "title": "Watch all of my roast jokes on \"For Linda\", up now on my channel!",
      "published": "2026-11-10T20:59:42+00:00",
-     "short": true
-    },
-    {
-     "id": "T9uQieCzZaE",
-     "title": "My new special \"For Linda\" is available now on my channel!",
-     "published": "2026-11-06T22:37:01+00:00",
      "short": true
     }
    ]
@@ -4392,7 +4392,7 @@
    "videos": [
     {
      "id": "Mn6hnUbeGJU",
-     "title": "Pete Holmes on Saffron",
+     "title": "Why Pete Holmes Takes Saffron for Anxiety",
      "published": "2026-12-09T16:00:32+00:00",
      "short": false
     },
@@ -4487,6 +4487,12 @@
    "title": "Netflix Is A Joke",
    "videos": [
     {
+     "id": "J3kkk2xI-2g",
+     "title": "Stop driving so fast #JimmyCarr",
+     "published": "2026-12-09T17:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "6-X6fKQeMjI",
      "title": "START THE DEBATE! 🎤 HASAN VS RONNY premieres DECEMBER 31, only on Netflix #HasanvsRonny",
      "published": "2026-12-09T14:30:00+00:00",
@@ -4568,12 +4574,6 @@
      "id": "U3YlPA8U_DA",
      "title": "Born this way #NoGoodDeed",
      "published": "2026-12-03T17:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "fXSHG_Zwdm4",
-     "title": "It’s like a plank but worse #GianmarcoSoresi #GodForbid",
-     "published": "2026-12-02T18:00:00+00:00",
      "short": true
     }
    ]
@@ -4679,6 +4679,12 @@
    "title": "NPR Music",
    "videos": [
     {
+     "id": "5-UCY71UzSM",
+     "title": "Olivia Dean: Tiny Desk Concert",
+     "published": "2026-12-09T16:15:53+00:00",
+     "short": false
+    },
+    {
      "id": "zuNNm2pxAH0",
      "title": "The art of patience ✨️⁠",
      "published": "2026-12-08T23:00:27+00:00",
@@ -4761,12 +4767,6 @@
      "title": "Gracie's Corner: Tiny Desk Concert",
      "published": "2026-11-16T10:00:10+00:00",
      "short": false
-    },
-    {
-     "id": "3E3QSmMqKaQ",
-     "title": "What sets these nominations for the Latin Grammys apart from previous years?",
-     "published": "2026-11-13T21:03:52+00:00",
-     "short": true
     }
    ]
   },
@@ -4883,6 +4883,12 @@
    "title": "Sorted Food",
    "videos": [
     {
+     "id": "ymGgHpghGfs",
+     "title": "Which Supermarket Christmas Foods Are Actually Worth It? | Sorted Food",
+     "published": "2026-12-09T17:00:16+00:00",
+     "short": false
+    },
+    {
      "id": "mFmy4MOkNRo",
      "title": "Chef Tests Ninja Products Against Their Own Ads",
      "published": "2026-12-07T17:00:36+00:00",
@@ -4965,12 +4971,6 @@
      "title": "Testing Turkey Gadgets that Promise Perfection",
      "published": "2026-11-23T17:00:19+00:00",
      "short": false
-    },
-    {
-     "id": "Yw0t-SKF7OY",
-     "title": "Pyscho Juice Chocolate Lava Cake?! Ft. @WilliamHansonEtiquette",
-     "published": "2026-11-23T15:00:01+00:00",
-     "short": true
     }
    ]
   },
