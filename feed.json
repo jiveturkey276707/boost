@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:16:07+00:00",
+ "updated": "2026-12-09T22:24:14+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -102,6 +102,12 @@
    "title": "Ali Siddiq",
    "videos": [
     {
+     "id": "Lobk7yPtK2g",
+     "title": "ALI SIDDIQ: THE DOG | Official Trailer | Comedy Special",
+     "published": "2026-12-09T19:48:43+00:00",
+     "short": false
+    },
+    {
      "id": "znDACMb2Iko",
      "title": "My new special THE DOG premieres this Sunday, Dec 13, at 6pm EST. Please check it out!",
      "published": "2026-12-07T19:00:20+00:00",
@@ -183,12 +189,6 @@
      "id": "f6nY9wyvLzY",
      "title": "This is the worst part about my son being fired... 😂 | Ali Siddiq Stand Up Comedy",
      "published": "2026-11-19T16:57:55+00:00",
-     "short": true
-    },
-    {
-     "id": "X9KGFPlANbE",
-     "title": "Does anyone else parents do this?! 🤣 | Ali Siddiq Stand Up Comedy",
-     "published": "2026-11-18T19:00:22+00:00",
      "short": true
     }
    ]
@@ -774,6 +774,12 @@
    "title": "Busta Rhymes",
    "videos": [
     {
+     "id": "_JAlxI0YylI",
+     "title": "Busta Rhymes x J Dilla- How The Boss Will Deliver Dirty",
+     "published": "2026-12-09T21:08:50+00:00",
+     "short": false
+    },
+    {
      "id": "zFglJcQJf0U",
      "title": "Busta Rhymes x J Dilla ft. Coast Contra 🔥 Dillagence II Deluxe",
      "published": "2026-12-09T05:26:31+00:00",
@@ -855,12 +861,6 @@
      "id": "K0V0Qq2FvzI",
      "title": "This Woman Busta Rhymes & D'Angelo For Your Consideration",
      "published": "2026-10-14T05:46:20+00:00",
-     "short": true
-    },
-    {
-     "id": "qj-8RMk9YJs",
-     "title": "The Dragon Goes To Comic Com",
-     "published": "2026-10-14T05:36:28+00:00",
      "short": true
     }
    ]
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "LbYMsqbAyJo",
+     "title": "EXCLUSIVE: Aston Martin Valen REVS! 🔥",
+     "published": "2026-12-09T19:04:15+00:00",
+     "short": true
+    },
+    {
      "id": "_TXyPUzoNyA",
      "title": "Omoda 7 Review: It Went Horribly Wrong...",
      "published": "2026-12-09T11:05:46+00:00",
@@ -1047,12 +1053,6 @@
      "id": "ZURR2F0IO5Y",
      "title": "Porsche 911 Turbo S vs Lamborghini Revuelto! 🔥",
      "published": "2026-11-29T19:04:31+00:00",
-     "short": true
-    },
-    {
-     "id": "PEteEE59GPM",
-     "title": "Speakers in the headrest?! 😮",
-     "published": "2026-11-28T19:04:37+00:00",
      "short": true
     }
    ]
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "scWMrpGkocY",
+     "title": "NJ showed out for SZA 😳SZA pulled up to Foot Locker at Freehold Mall to sign pairs and take photos",
+     "published": "2026-12-09T21:10:01+00:00",
+     "short": true
+    },
+    {
      "id": "HXVbV1w546k",
      "title": "Doesn’t matter that it’s his shoe, @IShowSpeed is still copping 😂",
      "published": "2026-12-09T00:00:36+00:00",
@@ -1432,12 +1438,6 @@
      "title": "Ziwe and Amelia pick the WOAT British Food",
      "published": "2026-12-05T15:00:04+00:00",
      "short": true
-    },
-    {
-     "id": "kVXGgU3IO4A",
-     "title": "Ziwe and Amelia pick their GOAT Rappers",
-     "published": "2026-12-04T20:00:15+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "9bc9ZHw88wI",
+     "title": "Did China Just Push Ford Out of Germany?",
+     "published": "2026-12-09T19:00:22+00:00",
+     "short": true
+    },
     {
      "id": "S3DK01mCzxI",
      "title": "The Pagani Utopia Is a $3.5 Million Hypercar Beauty",
@@ -1544,12 +1550,6 @@
      "id": "UkRAs-gQ-j0",
      "title": "The Baby Defender Has Been Spotted",
      "published": "2026-11-29T19:00:07+00:00",
-     "short": true
-    },
-    {
-     "id": "MFAHgQ7PJvk",
-     "title": "The MC20 Is Actually A Great Car",
-     "published": "2026-11-28T19:00:10+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "Y1076L_amL8",
+     "title": "Where to Post Content Beyond Instagram and TikTok",
+     "published": "2026-12-09T21:30:18+00:00",
+     "short": true
+    },
+    {
      "id": "6i-2O9J1pWQ",
      "title": "9-to-5 vs. Entrepreneurship: What You Give Up as a Founder",
      "published": "2026-12-09T17:02:30+00:00",
@@ -2504,12 +2510,6 @@
      "id": "79YiGE8nyKU",
      "title": "How to build an empire without being a jerk...",
      "published": "2026-12-03T23:00:03+00:00",
-     "short": true
-    },
-    {
-     "id": "OFXF-0gExbs",
-     "title": "Stop needing people to understand you...",
-     "published": "2026-12-03T18:21:05+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "Mg1TQR54okY",
+     "title": "Kevonstage is Haitian?!",
+     "published": "2026-12-09T21:50:37+00:00",
+     "short": true
+    },
+    {
+     "id": "9YXL4ar7B8k",
+     "title": "No grown man should be asking for “all flats”.",
+     "published": "2026-12-09T19:27:59+00:00",
+     "short": true
+    },
+    {
      "id": "Yw50lWbH3jw",
      "title": "The UK REQUIRES an intermission at your shows.  Tony Baker has been added at no extra cost!",
      "published": "2026-12-09T15:44:52+00:00",
@@ -3554,18 +3566,6 @@
      "id": "MptOtc9_-io",
      "title": "Detroit is one of the most influential and important cities in the United States.",
      "published": "2026-12-07T23:09:53+00:00",
-     "short": true
-    },
-    {
-     "id": "wP1mqSWlq6A",
-     "title": "My beef is forever with JONNY MAC “That’s why your grandma prefers me” still haunts me till this day",
-     "published": "2026-12-07T18:33:10+00:00",
-     "short": true
-    },
-    {
-     "id": "WgUajdPdzD0",
-     "title": "Worldwide Kevonstage Day is CRAZY!!!!",
-     "published": "2026-12-07T15:30:52+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,24 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "jeNgt1lfjMs",
+     "title": "Seth takes #ACloserLook at Trump using TikTok settlement money to fund his vanity projects",
+     "published": "2026-12-09T20:56:36+00:00",
+     "short": true
+    },
+    {
+     "id": "eV5lk2JKQhI",
+     "title": "Danny Boyle reveals how his parents reacted when he decided to pursue a career in film 🎬",
+     "published": "2026-12-09T20:36:08+00:00",
+     "short": true
+    },
+    {
+     "id": "6XdlHEMiP3M",
+     "title": "Melissa McCarthy shares she disguised herself to surprise Mariska Hargitay on “Law & Order”",
+     "published": "2026-12-09T19:37:18+00:00",
+     "short": true
+    },
+    {
      "id": "pZA52q65asg",
      "title": "Danny Boyle Isn't Sure Rupert Murdoch Would Like His Movie Ink",
      "published": "2026-12-09T12:00:17+00:00",
@@ -3740,24 +3758,6 @@
      "id": "eN9oRZxzkY4",
      "title": "Billy Crystal Made an Unfortunate First Impression on Walter Cronkite",
      "published": "2026-12-08T11:00:31+00:00",
-     "short": false
-    },
-    {
-     "id": "UVVqXUGZsyc",
-     "title": "Incoming Senate Majority Leader Chuck Schumer Announces 2028 Retirement",
-     "published": "2026-12-08T10:00:06+00:00",
-     "short": false
-    },
-    {
-     "id": "1txXJ3x2pnk",
-     "title": "Senator John Kennedy questions Jensen Huang 😳 #ACloserLook",
-     "published": "2026-12-08T02:21:53+00:00",
-     "short": true
-    },
-    {
-     "id": "cOKPvTtW_cM",
-     "title": "Trump Allies Fear NVIDIA Scandal Could Lead to Impeachment After Jensen Huang Hearing: A Closer Look",
-     "published": "2026-12-08T02:00:08+00:00",
      "short": false
     }
    ]
@@ -3863,6 +3863,12 @@
    "title": "Lofi Girl",
    "videos": [
     {
+     "id": "_EDnCQiv9Dc",
+     "title": "a very busy day #dog #goldenretriever",
+     "published": "2026-12-09T21:47:18+00:00",
+     "short": true
+    },
+    {
      "id": "7sYyuzqeTvs",
      "title": "TFT goes lofi!",
      "published": "2026-12-07T16:52:36+00:00",
@@ -3944,12 +3950,6 @@
      "id": "TSfKPBQYJ8I",
      "title": "good luck with the exam, cya 👋 #studytube #examseason #studywithme",
      "published": "2026-11-10T20:00:03+00:00",
-     "short": true
-    },
-    {
-     "id": "-jOxfEwifis",
-     "title": "keep going fam 🧡 #motivation #keepgoing",
-     "published": "2026-11-08T19:30:08+00:00",
      "short": true
     }
    ]
@@ -4055,6 +4055,12 @@
    "title": "Marc Maron",
    "videos": [
     {
+     "id": "tCAFR3EWVjI",
+     "title": "Trump ruined irony. #comedyshorts #donaldtrump #trump #trumpadministration",
+     "published": "2026-12-09T21:41:36+00:00",
+     "short": true
+    },
+    {
      "id": "U57--evhCt8",
      "title": "Throwback to the time we filmed a TV show in my house... from my WTF ep with Amy Poehler OUT NOW!",
      "published": "2026-12-08T16:00:12+00:00",
@@ -4136,12 +4142,6 @@
      "id": "zl81xsthERE",
      "title": "The man who created Donald Trump. Great read! #books #trump #nonfiction #booktube",
      "published": "2026-10-28T20:17:03+00:00",
-     "short": true
-    },
-    {
-     "id": "3fvfSRRCmE8",
-     "title": "Saving the polar bears. From \"End Times Fun\" (2020). #standupcomedy #environmentalawareness",
-     "published": "2026-10-24T17:22:42+00:00",
      "short": true
     }
    ]
@@ -4679,6 +4679,12 @@
    "title": "NPR Music",
    "videos": [
     {
+     "id": "Qp4aeae7S2k",
+     "title": "NPR Music could only pick one album as the best of 2026.",
+     "published": "2026-12-09T21:00:37+00:00",
+     "short": true
+    },
+    {
      "id": "5-UCY71UzSM",
      "title": "Olivia Dean: Tiny Desk Concert",
      "published": "2026-12-09T16:15:53+00:00",
@@ -4761,12 +4767,6 @@
      "title": "Women artists across genres dominate the major nomination categories of the Grammy Awards.",
      "published": "2026-11-16T22:06:41+00:00",
      "short": true
-    },
-    {
-     "id": "DZ4-X4T7qyw",
-     "title": "Gracie's Corner: Tiny Desk Concert",
-     "published": "2026-11-16T10:00:10+00:00",
-     "short": false
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "gfpJ01YobKM",
+     "title": "Five years ago today, the War on Christmas claimed yet another victim: Fox News",
+     "published": "2026-12-09T19:02:25+00:00",
+     "short": true
+    },
+    {
      "id": "-tYqtRWcG5M",
      "title": "Conservative media’s reaction to AOC’s Senate bid ranges from “disappointed Karen” to boner-iffic",
      "published": "2026-12-09T16:01:32+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Rachel Maddow on how residents of Social Circle, GA, fought against Trump’s detention center and won",
      "published": "2026-12-06T19:00:17+00:00",
      "short": true
-    },
-    {
-     "id": "RA9dxwta-7E",
-     "title": "Who would’ve thought it would take this long for Trump’s crypto to collapse? #DailyShow #Trump",
-     "published": "2026-12-06T16:00:37+00:00",
-     "short": true
     }
    ]
   },
@@ -5362,6 +5362,12 @@
    "id": "UCGq-a57w-aPwyi3pW7XLiHw",
    "title": "The Diary Of A CEO",
    "videos": [
+    {
+     "id": "lSlMXQ8LeVE",
+     "title": "WHY DID FURY RETURN TO BOXING?",
+     "published": "2026-12-09T20:00:32+00:00",
+     "short": true
+    },
     {
      "id": "_0wUOn2Vhuw",
      "title": "\"I'M GOING TO KNOCK YOU OUT\"",
@@ -5445,12 +5451,6 @@
      "title": "The Hacker Who Hunts Predators: Do These 3 Things Before You Get Hacked! | Ryan \"0day\" Montgomery",
      "published": "2026-11-26T08:00:35+00:00",
      "short": false
-    },
-    {
-     "id": "pEIWY6lXw8I",
-     "title": "A RECESSION IS COMING!",
-     "published": "2026-11-23T19:00:27+00:00",
-     "short": true
     }
    ]
   },
@@ -6035,6 +6035,12 @@
    "title": "Wu-Tang Clan",
    "videos": [
     {
+     "id": "jMyyjRinPDk",
+     "title": "So bring it on 👐 Wu Wednesdays on @siriusxm Channel 43 @RockTheBellsTV with @rza1235",
+     "published": "2026-12-09T19:33:05+00:00",
+     "short": true
+    },
+    {
      "id": "3iNeSYVmNr8",
      "title": "Method Man: Congrats, rock 'n' roll Hall of Famers #wutangclan #lookmawemadeit",
      "published": "2026-12-09T02:44:43+00:00",
@@ -6116,12 +6122,6 @@
      "id": "0sf1TOd_Hek",
      "title": "Celebrating the life and legacy of Ol’ Dirty Bastard today 👐 Happy bornday to the one man army.",
      "published": "2026-11-15T16:00:45+00:00",
-     "short": true
-    },
-    {
-     "id": "XxTP_JhWk_w",
-     "title": "It’s @rockhall mf 👐",
-     "published": "2026-11-14T18:30:23+00:00",
      "short": true
     }
    ]
