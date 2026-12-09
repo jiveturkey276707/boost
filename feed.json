@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:31:48+00:00",
+ "updated": "2026-12-09T04:42:20+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,12 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "R-K51B3Z8x4",
+     "title": "KevOnStage & Tony Break Down The Help's Pie Revenge, Viola Davis' Walk & What REAL Allyship Costs 👀🥧",
+     "published": "2026-12-09T02:28:19+00:00",
+     "short": false
+    },
+    {
      "id": "QQSea5KQkAg",
      "title": "Nobody walks like Viola Davis",
      "published": "2026-12-08T23:00:09+00:00",
@@ -472,12 +478,6 @@
      "title": "KevOnStage & Tony Baker Debate Halle Berry's Best Role & Roast \"Stella Got Her Groove Back\" 😂",
      "published": "2026-12-02T02:19:27+00:00",
      "short": false
-    },
-    {
-     "id": "KpMwSIpsjkI",
-     "title": "Men wearing shapewear",
-     "published": "2026-12-01T23:00:11+00:00",
-     "short": true
     }
    ]
   },
@@ -3289,7 +3289,7 @@
     {
      "id": "uvuCOtDoXno",
      "title": "The Mad Pooper Is the Most Important Documentary of the Year",
-     "published": "2026-12-08T23:01:12+00:00",
+     "published": "2026-12-09T02:00:06+00:00",
      "short": false
     },
     {
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "Fzp8I2QZgPc",
+     "title": "That’s entirely TOO MUCH GREASE!!",
+     "published": "2026-12-09T03:41:53+00:00",
+     "short": true
+    },
+    {
+     "id": "tQaMZQmApgE",
+     "title": "Alabama needs to get this locked up for the next 10 years.",
+     "published": "2026-12-09T02:16:46+00:00",
+     "short": true
+    },
+    {
      "id": "OZ7UqkWx8Is",
      "title": "KevOnDrums",
      "published": "2026-12-08T20:09:15+00:00",
@@ -3554,18 +3566,6 @@
      "id": "leX4vC5JOvQ",
      "title": "Mama Ella was the best part of Roscoe’s.  I’ll miss the Roscoe’s she represented.",
      "published": "2026-12-06T23:37:58+00:00",
-     "short": true
-    },
-    {
-     "id": "5065kDTKW5c",
-     "title": "Why did Dukie have to become a heroin junkie on The Wire? BECAUSE THE GAME STAY THE SAME!",
-     "published": "2026-12-06T21:50:05+00:00",
-     "short": true
-    },
-    {
-     "id": "G9tsPaj8wms",
-     "title": "Tasting toasted holiday turkey flavored chips.",
-     "published": "2026-12-06T02:34:17+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,30 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "4IrRJ9xGojo",
+     "title": "Millennials are taking over #ACloserLook",
+     "published": "2026-12-09T02:00:31+00:00",
+     "short": true
+    },
+    {
+     "id": "FxqCbKautFg",
+     "title": "Trump Steals Public Money for Arch, Dems Promise to Investigate, AOC Runs for Senate: A Closer Look",
+     "published": "2026-12-09T02:00:14+00:00",
+     "short": false
+    },
+    {
+     "id": "6VDov3RlQpw",
+     "title": "Danny Boyle details the story of Rupert Murdoch’s “The Sun” newspaper in his new film, “Ink\"",
+     "published": "2026-12-09T01:30:07+00:00",
+     "short": true
+    },
+    {
+     "id": "HpycQrFqms4",
+     "title": "Melissa McCarthy opens up about starring in the drama miniseries, \"The Murder of JonBenét Ramsey\"",
+     "published": "2026-12-09T01:26:51+00:00",
+     "short": true
+    },
+    {
      "id": "xbIKId3Vyig",
      "title": "Jensen Huang's brilliant mind in action #ACloserLook",
      "published": "2026-12-08T21:23:41+00:00",
@@ -3734,30 +3758,6 @@
      "id": "0Wc6ze9l3HQ",
      "title": "Amanda Seyfried discusses playing Elizabeth Holmes in \"The Dropout\"",
      "published": "2026-12-05T18:45:19+00:00",
-     "short": true
-    },
-    {
-     "id": "NXXozZdn044",
-     "title": "Julia Louis-Dreyfus reflects on her early days with The Practical Theatre Company 🎭",
-     "published": "2026-12-04T20:59:29+00:00",
-     "short": true
-    },
-    {
-     "id": "lgXHozgIbE4",
-     "title": "Fred Armisen and Seth clear the air",
-     "published": "2026-12-04T18:45:53+00:00",
-     "short": true
-    },
-    {
-     "id": "bTLoJQkf63g",
-     "title": "Ina Garten shares her advice for hosting a dinner party 🍽️",
-     "published": "2026-12-03T18:07:42+00:00",
-     "short": true
-    },
-    {
-     "id": "ef-Hcv_fXBA",
-     "title": "Audience Q&A! An audience member reveals he named his dog after Wally",
-     "published": "2026-12-02T20:27:14+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "_Z7bidue5QM",
+     "title": "AOC Wants a Senate Seat, Trump Wants a Nobel & Paul Anka Wants His Song Title Back | The Daily Show",
+     "published": "2026-12-09T02:59:45+00:00",
+     "short": false
+    },
+    {
      "id": "inyZ8a61FRs",
      "title": "Did Chuck Schumer just discover the concept of “retirement?” #DailyShow #ChuckSchumer #JonStewart",
      "published": "2026-12-08T22:30:10+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Jon Stewart and The News Team on Schumer's Re-Election & Huang's Senate Grilling | The Daily Show",
      "published": "2026-12-05T14:00:38+00:00",
      "short": false
-    },
-    {
-     "id": "_tcNgo12Luk",
-     "title": "To be a successful employee at Nvidia, just follow these simple rules #DailyShow #Nvidia #DesiLydic",
-     "published": "2026-12-04T22:30:09+00:00",
-     "short": true
     }
    ]
   },
@@ -6035,6 +6035,18 @@
    "title": "Wu-Tang Clan",
    "videos": [
     {
+     "id": "3iNeSYVmNr8",
+     "title": "Method Man: Congrats, rock 'n' roll Hall of Famers #wutangclan #lookmawemadeit",
+     "published": "2026-12-09T02:44:43+00:00",
+     "short": true
+    },
+    {
+     "id": "w6pxfwP0nqE",
+     "title": "After watching Rock Hall on @ABC be sure to head over here for the official Wu After Party 👐",
+     "published": "2026-12-09T01:25:28+00:00",
+     "short": true
+    },
+    {
      "id": "UlK2amXlpI8",
      "title": "Wu-Tang Clan Station",
      "published": "2026-12-09T00:55:34+00:00",
@@ -6110,18 +6122,6 @@
      "id": "XxTP_JhWk_w",
      "title": "It’s @rockhall mf 👐",
      "published": "2026-11-14T18:30:23+00:00",
-     "short": true
-    },
-    {
-     "id": "-adI910NV0o",
-     "title": "Wu-Tang Clan - Wu-Tang Forever | Official Channel Trailer",
-     "published": "2026-11-13T20:07:01+00:00",
-     "short": false
-    },
-    {
-     "id": "61Mh6UlgZ1w",
-     "title": "@rza1235’s got your wisdom 👐 Tune in on @siriusxm Channel 43 with @rza1235.",
-     "published": "2026-11-11T20:21:18+00:00",
      "short": true
     }
    ]
