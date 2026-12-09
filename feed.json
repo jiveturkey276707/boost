@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:06:02+00:00",
+ "updated": "2026-12-09T01:31:48+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,12 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "QQSea5KQkAg",
+     "title": "Nobody walks like Viola Davis",
+     "published": "2026-12-08T23:00:09+00:00",
+     "short": true
+    },
+    {
      "id": "a6g8E_Hd6BM",
      "title": "KevOnStage & Tony Baker Name The Race Movies That LIVE In Their Soul 😤🎬 Bald Brothers",
      "published": "2026-12-08T21:17:07+00:00",
@@ -472,12 +478,6 @@
      "title": "Men wearing shapewear",
      "published": "2026-12-01T23:00:11+00:00",
      "short": true
-    },
-    {
-     "id": "cQa5Ivsovi4",
-     "title": "KevOnStage & Tony Baker Say Catwoman Was SABOTAGED On Purpose 😳 Halle Berry's Best & Worst Movies",
-     "published": "2026-12-01T22:41:52+00:00",
-     "short": false
     }
    ]
   },
@@ -1350,6 +1350,18 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "HXVbV1w546k",
+     "title": "Doesn’t matter that it’s his shoe, @IShowSpeed is still copping 😂",
+     "published": "2026-12-09T00:00:36+00:00",
+     "short": true
+    },
+    {
+     "id": "rxxNFmvGuDQ",
+     "title": "@IShowSpeed marks the end of an era on Sneaker Shopping 🥹",
+     "published": "2026-12-08T23:49:55+00:00",
+     "short": true
+    },
+    {
      "id": "CsDBN4RhQtw",
      "title": "Frank Miller on Neal Adams' Influence and Legacy",
      "published": "2026-12-08T21:35:49+00:00",
@@ -1426,18 +1438,6 @@
      "title": "Ziwe and Amelia pick their GOAT Rappers",
      "published": "2026-12-04T20:00:15+00:00",
      "short": true
-    },
-    {
-     "id": "Fj5a0WjPLko",
-     "title": "Ziwe and Amelia take over GOAT Talk",
-     "published": "2026-12-04T15:54:42+00:00",
-     "short": true
-    },
-    {
-     "id": "djrnhw0dst8",
-     "title": "What Is Virgil Abloh's Legacy? With Robin Givhan | The Complex Style Pod",
-     "published": "2026-12-04T15:00:21+00:00",
-     "short": false
     }
    ]
   },
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "0MbWesjsR4o",
+     "title": "What to Do When You’re Not Getting Promoted at Work",
+     "published": "2026-12-09T00:30:31+00:00",
+     "short": true
+    },
+    {
      "id": "KVMFG6AL7fA",
      "title": "Should You Follow Your Passion or Choose a Safer Career?",
      "published": "2026-12-08T21:00:39+00:00",
@@ -2504,12 +2510,6 @@
      "id": "hUGy0aZwddw",
      "title": "What Nike missed about resale",
      "published": "2026-12-02T23:00:27+00:00",
-     "short": true
-    },
-    {
-     "id": "k5D9lijc4OA",
-     "title": "How Gary spotted YouTube early",
-     "published": "2026-12-02T19:15:31+00:00",
      "short": true
     }
    ]
@@ -2999,6 +2999,12 @@
    "title": "jimgaffigan",
    "videos": [
     {
+     "id": "eUXQmml5xnY",
+     "title": "Marriage, Murder, and Other Normal Things | Jim Gaffigan",
+     "published": "2026-12-09T00:07:31+00:00",
+     "short": false
+    },
+    {
      "id": "YJCu7MTQNzU",
      "title": "I’m on tour. Get tour dates and tickets at JimGaffigan.com #jimgaffigan #comedyshorts",
      "published": "2026-12-04T21:24:03+00:00",
@@ -3081,12 +3087,6 @@
      "title": "The Strange Things We Trust People To Do | Jim Gaffigan",
      "published": "2026-11-15T20:02:06+00:00",
      "short": false
-    },
-    {
-     "id": "cTvDnWDHUwY",
-     "title": "Hard to believe strangers get away with this every day. Tour dates and tickets at JimGaffigan.com",
-     "published": "2026-11-15T20:00:14+00:00",
-     "short": true
     }
    ]
   },
@@ -3287,6 +3287,12 @@
    "title": "Josh Johnson",
    "videos": [
     {
+     "id": "uvuCOtDoXno",
+     "title": "The Mad Pooper Is the Most Important Documentary of the Year",
+     "published": "2026-12-08T23:01:12+00:00",
+     "short": false
+    },
+    {
      "id": "OU9GgkpPUjA",
      "title": "Jensen Returns To Nvidia",
      "published": "2026-12-05T13:48:35+00:00",
@@ -3369,12 +3375,6 @@
      "title": "Everything Is Breaking: Jensen Huang, Microsoft & Grounded Flights",
      "published": "2026-11-18T02:00:08+00:00",
      "short": false
-    },
-    {
-     "id": "Vh_9DcbtVSI",
-     "title": "How white friends can help black friends",
-     "published": "2026-11-16T14:59:35+00:00",
-     "short": true
     }
    ]
   },
@@ -4151,6 +4151,12 @@
    "title": "Michelle Wolf",
    "videos": [
     {
+     "id": "zelkamefbiU",
+     "title": "I’m here for the accomplishments!",
+     "published": "2026-12-08T22:50:29+00:00",
+     "short": true
+    },
+    {
      "id": "879ovAhJivY",
      "title": "He’s a sharer #comedy #news #chips #cheatmeal",
      "published": "2026-12-04T20:15:24+00:00",
@@ -4232,12 +4238,6 @@
      "id": "T9uQieCzZaE",
      "title": "My new special \"For Linda\" is available now on my channel!",
      "published": "2026-11-06T22:37:01+00:00",
-     "short": true
-    },
-    {
-     "id": "k-DB4-H498o",
-     "title": "Was last night called a blunami or blue-nami? Want to make sure I get it right 💙",
-     "published": "2026-11-04T16:20:12+00:00",
      "short": true
     }
    ]
@@ -4679,6 +4679,12 @@
    "title": "NPR Music",
    "videos": [
     {
+     "id": "zuNNm2pxAH0",
+     "title": "The art of patience ✨️⁠",
+     "published": "2026-12-08T23:00:27+00:00",
+     "short": true
+    },
+    {
      "id": "kucLcpuwcY4",
      "title": "Erykah Badu & The Alchemist: Tiny Desk Concert",
      "published": "2026-12-07T10:00:36+00:00",
@@ -4760,12 +4766,6 @@
      "id": "3E3QSmMqKaQ",
      "title": "What sets these nominations for the Latin Grammys apart from previous years?",
      "published": "2026-11-13T21:03:52+00:00",
-     "short": true
-    },
-    {
-     "id": "O_6MOksn9Pg",
-     "title": "Video essayists like Vic Mensa, Deanté Kyle and F.D Signifier are worth watching.⁠",
-     "published": "2026-11-13T18:31:20+00:00",
      "short": true
     }
    ]
@@ -4979,6 +4979,12 @@
    "title": "StarTalk",
    "videos": [
     {
+     "id": "ejuC3R4LAsE",
+     "title": "America Is Already Metric (You Just Didn’t Notice)",
+     "published": "2026-12-08T23:04:10+00:00",
+     "short": false
+    },
+    {
      "id": "gC9FTicGS3k",
      "title": "The Dawn of Synthetic Cells, with Kate Adamala",
      "published": "2026-12-06T19:43:53+00:00",
@@ -5061,12 +5067,6 @@
      "title": "Black Holes, In Theory… with Janna Levin",
      "published": "2026-11-19T19:13:49+00:00",
      "short": false
-    },
-    {
-     "id": "ss-znttnHY4",
-     "title": "Are Parents Getting in the Way of Science?",
-     "published": "2026-11-18T18:05:58+00:00",
-     "short": true
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "inyZ8a61FRs",
+     "title": "Did Chuck Schumer just discover the concept of “retirement?” #DailyShow #ChuckSchumer #JonStewart",
+     "published": "2026-12-08T22:30:10+00:00",
+     "short": true
+    },
+    {
      "id": "G_6kiOa8db8",
      "title": "Jon Stewart gives the AI race the “Oppenheimer” treatment #DailyShow",
      "published": "2026-12-08T19:03:21+00:00",
@@ -5348,12 +5354,6 @@
      "id": "_tcNgo12Luk",
      "title": "To be a successful employee at Nvidia, just follow these simple rules #DailyShow #Nvidia #DesiLydic",
      "published": "2026-12-04T22:30:09+00:00",
-     "short": true
-    },
-    {
-     "id": "IzrIQQKHmEc",
-     "title": "Jensen Huang doesn’t have a computer in his office? Yeah, that’s because it’s in evidence #DailyShow",
-     "published": "2026-12-04T19:00:24+00:00",
      "short": true
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "CKETAT3JZUY",
+     "title": "Banning Words Instead of Guns? 😳",
+     "published": "2026-12-09T00:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "EEzByXm2JxY",
      "title": "When Your Situation Limits Your Potential",
      "published": "2026-12-08T20:00:32+00:00",
@@ -5924,12 +5930,6 @@
      "id": "9l3cndyNWtA",
      "title": "Roasting Politicians is Like a Caricature Drawing 🎨",
      "published": "2026-12-03T00:00:13+00:00",
-     "short": true
-    },
-    {
-     "id": "WOPPUv7-lFk",
-     "title": "John Cena Stopped Saying \"I Deserve\"",
-     "published": "2026-12-02T20:00:21+00:00",
      "short": true
     }
    ]
@@ -6035,6 +6035,12 @@
    "title": "Wu-Tang Clan",
    "videos": [
     {
+     "id": "UlK2amXlpI8",
+     "title": "Wu-Tang Clan Station",
+     "published": "2026-12-09T00:55:34+00:00",
+     "short": false
+    },
+    {
      "id": "omsTQCuwxC8",
      "title": "Bet you didn’t know Wu had a holiday song 👐",
      "published": "2026-12-07T18:36:21+00:00",
@@ -6116,12 +6122,6 @@
      "id": "61Mh6UlgZ1w",
      "title": "@rza1235’s got your wisdom 👐 Tune in on @siriusxm Channel 43 with @rza1235.",
      "published": "2026-11-11T20:21:18+00:00",
-     "short": true
-    },
-    {
-     "id": "Jk5TKnfhb6Q",
-     "title": "Live from Climate Pledge Arena and to your home 🏀",
-     "published": "2026-11-11T18:44:59+00:00",
      "short": true
     }
    ]
