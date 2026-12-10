@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:24:14+00:00",
+ "updated": "2026-12-10T01:52:07+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "t-IHuw_tZRM",
+     "title": "\"The wind\"....👀",
+     "published": "2026-12-09T23:00:06+00:00",
+     "short": true
+    },
+    {
      "id": "scWMrpGkocY",
      "title": "NJ showed out for SZA 😳SZA pulled up to Foot Locker at Freehold Mall to sign pairs and take photos",
      "published": "2026-12-09T21:10:01+00:00",
@@ -1431,12 +1437,6 @@
      "id": "MvxF4B1JrcI",
      "title": "Ziwe and Amelia pick share their childhood crush",
      "published": "2026-12-06T15:00:27+00:00",
-     "short": true
-    },
-    {
-     "id": "px2z56ZxeEQ",
-     "title": "Ziwe and Amelia pick the WOAT British Food",
-     "published": "2026-12-05T15:00:04+00:00",
      "short": true
     }
    ]
@@ -4056,7 +4056,7 @@
    "videos": [
     {
      "id": "tCAFR3EWVjI",
-     "title": "Trump ruined irony. #comedyshorts #donaldtrump #trump #trumpadministration",
+     "title": "Trump ruined irony. From my 2017 @fallontonight appearance. #donaldtrump #trump",
      "published": "2026-12-09T21:41:36+00:00",
      "short": true
     },
@@ -4980,7 +4980,7 @@
    "videos": [
     {
      "id": "ejuC3R4LAsE",
-     "title": "America Is Already Metric (You Just Didn’t Notice)",
+     "title": "The Metric System Won, America Just Hasn’t Admitted It",
      "published": "2026-12-08T23:04:10+00:00",
      "short": false
     },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "gQTzNywnjrE",
+     "title": "When Paul Anka heard Trump botch his song, he looked like someone put their hand on his prostate",
+     "published": "2026-12-09T22:30:20+00:00",
+     "short": true
+    },
+    {
      "id": "gfpJ01YobKM",
      "title": "Five years ago today, the War on Christmas claimed yet another victim: Fox News",
      "published": "2026-12-09T19:02:25+00:00",
@@ -5348,12 +5354,6 @@
      "id": "B2v3v_sGF9s",
      "title": "Forget Bond’s signature watch, Michael Kosta is banking on creating the next iconic Bond girl",
      "published": "2026-12-07T16:02:14+00:00",
-     "short": true
-    },
-    {
-     "id": "9m26R0GLZQ4",
-     "title": "Rachel Maddow on how residents of Social Circle, GA, fought against Trump’s detention center and won",
-     "published": "2026-12-06T19:00:17+00:00",
      "short": true
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "maPk6UAbilc",
+     "title": "How Barack Obama Exits Air Force One",
+     "published": "2026-12-10T00:00:16+00:00",
+     "short": true
+    },
+    {
      "id": "CKETAT3JZUY",
      "title": "Banning Words Instead of Guns? 😳",
      "published": "2026-12-09T00:00:00+00:00",
@@ -5925,12 +5931,6 @@
      "title": "Angela Duckworth: True Grit Means Knowing When to Quit",
      "published": "2026-12-03T15:00:09+00:00",
      "short": false
-    },
-    {
-     "id": "9l3cndyNWtA",
-     "title": "Roasting Politicians is Like a Caricature Drawing 🎨",
-     "published": "2026-12-03T00:00:13+00:00",
-     "short": true
     }
    ]
   },
@@ -6042,7 +6042,7 @@
     },
     {
      "id": "3iNeSYVmNr8",
-     "title": "Method Man: Congrats, rock 'n' roll Hall of Famers #wutangclan #lookmawemadeit",
+     "title": "Congrats, rock 'n' roll Hall of Famers #wutangclan #lookmawemadeit",
      "published": "2026-12-09T02:44:43+00:00",
      "short": true
     },
