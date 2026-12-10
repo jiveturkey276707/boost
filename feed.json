@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:39:49+00:00",
+ "updated": "2026-12-10T22:26:16+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,18 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "WKDyZRWdgqU",
+     "title": "GTA Turned Into Office Life 🏢 & Tony Baker Will Give Up The Launch Codes For a Tank Top 😂",
+     "published": "2026-12-10T21:39:38+00:00",
+     "short": false
+    },
+    {
+     "id": "RKk886o_BJo",
+     "title": "Tony ranks Tupac albums",
+     "published": "2026-12-10T20:00:19+00:00",
+     "short": true
+    },
+    {
      "id": "BK2Ai29WboI",
      "title": "Non- intimidating drinks",
      "published": "2026-12-10T17:00:18+00:00",
@@ -466,18 +478,6 @@
      "title": "KevOnStage & Shawn Stockman Rank Their Top Shootout Movies: Heat, Desperado, Matrix & MORE 🔫",
      "published": "2026-12-03T21:32:54+00:00",
      "short": false
-    },
-    {
-     "id": "aMQzYEBxe-U",
-     "title": "Hotel Standards",
-     "published": "2026-12-03T20:00:08+00:00",
-     "short": true
-    },
-    {
-     "id": "bn9D9fv0RJw",
-     "title": "Shawn Wick",
-     "published": "2026-12-03T17:00:16+00:00",
-     "short": true
     }
    ]
   },
@@ -1655,6 +1655,12 @@
    "title": "Dr Joe Dispenza",
    "videos": [
     {
+     "id": "hRIpWzxvl0Y",
+     "title": "Holding The Vision | Dr Joe Dispenza",
+     "published": "2026-12-10T22:06:41+00:00",
+     "short": true
+    },
+    {
      "id": "VA3lbYlcHoc",
      "title": "He Felt a Shift of Love – And Changed",
      "published": "2026-12-10T15:00:25+00:00",
@@ -1736,12 +1742,6 @@
      "id": "A8Zna3juoVQ",
      "title": "What Does It Mean to Live From Gratitude?",
      "published": "2026-11-17T17:30:20+00:00",
-     "short": false
-    },
-    {
-     "id": "Ap6-5rG7qYo",
-     "title": "Finding Commitment Through Uncertainty",
-     "published": "2026-11-15T15:00:23+00:00",
      "short": false
     }
    ]
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "dhG7BeQiUw8",
+     "title": "Important first date question.",
+     "published": "2026-12-10T21:28:10+00:00",
+     "short": true
+    },
+    {
      "id": "UBaLofluPI0",
      "title": "Philosophy 101",
      "published": "2026-12-09T05:02:26+00:00",
@@ -2216,12 +2222,6 @@
      "id": "R_aLRGoTU5E",
      "title": "Got 'em on lock",
      "published": "2026-11-26T17:09:34+00:00",
-     "short": true
-    },
-    {
-     "id": "4MvZbCZ9FM4",
-     "title": "Whiteclaw Sponsor me?",
-     "published": "2026-11-25T17:12:22+00:00",
      "short": true
     }
    ]
@@ -3996,7 +3996,7 @@
     },
     {
      "id": "I0c4rifoZ1I",
-     "title": "United Airlines Business Class on a Secret Route | A Blast from the Past (Full Review)",
+     "title": "Flying United Airlines Business Class on a Secret Route | A Blast from the Past (Full Review)",
      "published": "2026-10-24T08:00:28+00:00",
      "short": false
     },
@@ -4151,6 +4151,12 @@
    "title": "Michelle Wolf",
    "videos": [
     {
+     "id": "OSBxfwHD2zs",
+     "title": "Ho Ho Ho 🎤 Michelle Wolf: Joke Show premiered 7 years ago today on Netflix",
+     "published": "2026-12-10T21:06:47+00:00",
+     "short": true
+    },
+    {
      "id": "o1oc8dXP3-E",
      "title": "Manners are simple #comedy #theivy #lobster #hilton",
      "published": "2026-12-09T18:29:27+00:00",
@@ -4232,12 +4238,6 @@
      "id": "c2G3D5UzauQ",
      "title": "Working mom horrors. Check out my special now on my channel!",
      "published": "2026-11-11T19:52:31+00:00",
-     "short": true
-    },
-    {
-     "id": "G9WI-moqTfA",
-     "title": "Watch all of my roast jokes on \"For Linda\", up now on my channel!",
-     "published": "2026-11-10T20:59:42+00:00",
      "short": true
     }
    ]
@@ -4902,7 +4902,7 @@
     },
     {
      "id": "Dk8XpD9UBZA",
-     "title": "Most Ridiculous Christmas Sandwich Battle",
+     "title": "Most Ridiculous Christmas Sandwiches",
      "published": "2026-12-06T17:00:02+00:00",
      "short": false
     },
@@ -4978,6 +4978,12 @@
    "id": "UCqoAEDirJPjEUFcF2FklnBA",
    "title": "StarTalk",
    "videos": [
+    {
+     "id": "zBNrl4y71cc",
+     "title": "The wait is over… the official StarTalk Store is HERE! 🚀",
+     "published": "2026-12-10T21:30:50+00:00",
+     "short": true
+    },
     {
      "id": "ejuC3R4LAsE",
      "title": "The Metric System Won, America Just Hasn’t Admitted It",
@@ -5061,12 +5067,6 @@
      "title": "Could Black Holes Hold the Key to Reality? @jannalevinastro tells us more",
      "published": "2026-11-19T19:24:53+00:00",
      "short": true
-    },
-    {
-     "id": "kRR6O5X3KsM",
-     "title": "Black Holes, In Theory… with Janna Levin",
-     "published": "2026-11-19T19:13:49+00:00",
-     "short": false
     }
    ]
   },
@@ -5556,7 +5556,7 @@
    "videos": [
     {
      "id": "_p-RYX4BK5I",
-     "title": "CHINESE CARS ARE HERE! 2027 Geely E5",
+     "title": "BANNED in USA but not CANADA! 2027 Geely E5",
      "published": "2026-12-10T14:00:28+00:00",
      "short": false
     },
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "ZAv8-dhj0WY",
+     "title": "Sushi, Airport Tips and Comets With Johnny Harris",
+     "published": "2026-12-10T20:00:22+00:00",
+     "short": true
+    },
+    {
      "id": "APjIt7ig9QU",
      "title": "Johnny Harris: Why I Walked Away From YouTube Explainers",
      "published": "2026-12-10T15:00:07+00:00",
@@ -5924,12 +5930,6 @@
      "id": "5DkHbncrQYc",
      "title": "Grit Is the Fuel. Situation Is the Foundation 💡",
      "published": "2026-12-04T02:30:15+00:00",
-     "short": true
-    },
-    {
-     "id": "Izd5fFW6TH4",
-     "title": "Angela Duckworth on Grit, Goals and a Porsche 😂",
-     "published": "2026-12-03T20:00:34+00:00",
      "short": true
     }
    ]
