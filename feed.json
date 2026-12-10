@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:52:07+00:00",
+ "updated": "2026-12-10T04:59:05+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2135,12 +2135,6 @@
    "title": "Nimesh Patel",
    "videos": [
     {
-     "id": "26a1h5bw0XM",
-     "title": "Is your wife Indian?",
-     "published": "2026-12-09T18:00:25+00:00",
-     "short": true
-    },
-    {
      "id": "UBaLofluPI0",
      "title": "Philosophy 101",
      "published": "2026-12-09T05:02:26+00:00",
@@ -2222,6 +2216,12 @@
      "id": "R_aLRGoTU5E",
      "title": "Got 'em on lock",
      "published": "2026-11-26T17:09:34+00:00",
+     "short": true
+    },
+    {
+     "id": "4MvZbCZ9FM4",
+     "title": "Whiteclaw Sponsor me?",
+     "published": "2026-11-25T17:12:22+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "z0Tf3Hrc9Xc",
+     "title": "Sunset in Brooklyn not bad at all. 🌅",
+     "published": "2026-12-10T03:51:22+00:00",
+     "short": true
+    },
+    {
      "id": "Mg1TQR54okY",
      "title": "Kevonstage is Haitian?!",
      "published": "2026-12-09T21:50:37+00:00",
@@ -3560,12 +3566,6 @@
      "id": "Ai7zjmCI2mQ",
      "title": "Yall be having sex on Christmas Day and Easter?!",
      "published": "2026-12-08T02:51:35+00:00",
-     "short": true
-    },
-    {
-     "id": "MptOtc9_-io",
-     "title": "Detroit is one of the most influential and important cities in the United States.",
-     "published": "2026-12-07T23:09:53+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,18 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "-txeHOqo4_Y",
+     "title": "The Michael Jordan of Math Terence Tao on AI, Encryption & Letting Kids Fail | The Daily Show",
+     "published": "2026-12-10T04:29:46+00:00",
+     "short": false
+    },
+    {
+     "id": "lcw8erRv3U4",
+     "title": "A Bathroomless Ballroom, Rising Interest Rates & Random S**t Called “John Wayne” | The Daily Show",
+     "published": "2026-12-10T03:00:28+00:00",
+     "short": false
+    },
+    {
      "id": "gQTzNywnjrE",
      "title": "When Paul Anka heard Trump botch his song, he looked like someone put their hand on his prostate",
      "published": "2026-12-09T22:30:20+00:00",
@@ -5342,18 +5354,6 @@
      "id": "xKNA1Qt7x00",
      "title": "MAGA’s Anthony Constantino is pushing gays to vote Republican, and Troy has a follow-up question",
      "published": "2026-12-07T22:31:27+00:00",
-     "short": true
-    },
-    {
-     "id": "-tRy99u2fjM",
-     "title": "Author Robert Greene on guiding men away from the manosphere with a push to better themselves",
-     "published": "2026-12-07T19:01:06+00:00",
-     "short": true
-    },
-    {
-     "id": "B2v3v_sGF9s",
-     "title": "Forget Bond’s signature watch, Michael Kosta is banking on creating the next iconic Bond girl",
-     "published": "2026-12-07T16:02:14+00:00",
      "short": true
     }
    ]
@@ -5849,6 +5849,12 @@
      "short": true
     },
     {
+     "id": "APjIt7ig9QU",
+     "title": "Johnny Harris: Why I Walked Away From YouTube Explainers",
+     "published": "2026-12-09T13:57:41+00:00",
+     "short": false
+    },
+    {
      "id": "CKETAT3JZUY",
      "title": "Banning Words Instead of Guns? 😳",
      "published": "2026-12-09T00:00:00+00:00",
@@ -5925,12 +5931,6 @@
      "title": "Angela Duckworth on Grit, Goals and a Porsche 😂",
      "published": "2026-12-03T20:00:34+00:00",
      "short": true
-    },
-    {
-     "id": "L6a26Xi2_Ow",
-     "title": "Angela Duckworth: True Grit Means Knowing When to Quit",
-     "published": "2026-12-03T15:00:09+00:00",
-     "short": false
     }
    ]
   },
