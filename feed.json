@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:53:01+00:00",
+ "updated": "2026-12-10T13:59:35+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -582,6 +582,18 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "MsevKvM5XCU",
+     "title": "Found Mantis!",
+     "published": "2026-12-10T13:36:22+00:00",
+     "short": true
+    },
+    {
+     "id": "aYMIfRbpC04",
+     "title": "Throwback Egg Collections (I Miss This)",
+     "published": "2026-12-10T12:29:07+00:00",
+     "short": false
+    },
+    {
      "id": "UaIrnuJX4Dk",
      "title": "On the Dell family and Trump Accounts (via @pullupspastaandpolitics)",
      "published": "2026-12-09T14:48:50+00:00",
@@ -658,18 +670,6 @@
      "title": "Throwback: Warm Weather Egg Collections!",
      "published": "2026-12-02T10:44:33+00:00",
      "short": false
-    },
-    {
-     "id": "ziLnGZNwR6k",
-     "title": "Delegate delegate delegate",
-     "published": "2026-12-01T17:45:47+00:00",
-     "short": true
-    },
-    {
-     "id": "ERB7ZvwjF-U",
-     "title": "Tis the season for mutual aid!",
-     "published": "2026-12-01T15:02:52+00:00",
-     "short": true
     }
    ]
   },
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "E-6wbHgT61Y",
+     "title": "1,000hp Ferrari vs 1,000hp BMW! 😱",
+     "published": "2026-12-10T13:34:04+00:00",
+     "short": true
+    },
+    {
      "id": "LbYMsqbAyJo",
      "title": "EXCLUSIVE: Aston Martin Valen REVS! 🔥",
      "published": "2026-12-09T19:04:15+00:00",
@@ -1048,12 +1054,6 @@
      "title": "Dacia Bigster: it’s HUGE and CHEAP! But there’s a problem…",
      "published": "2026-11-30T12:08:45+00:00",
      "short": false
-    },
-    {
-     "id": "ZURR2F0IO5Y",
-     "title": "Porsche 911 Turbo S vs Lamborghini Revuelto! 🔥",
-     "published": "2026-11-29T19:04:31+00:00",
-     "short": true
     }
    ]
   },
@@ -2519,6 +2519,12 @@
    "title": "Good Mythical Morning",
    "videos": [
     {
+     "id": "T1-HxUDc6fM",
+     "title": "Inside Out Foods Taste Test",
+     "published": "2026-12-10T11:00:24+00:00",
+     "short": false
+    },
+    {
      "id": "WdbSf9FuZL8",
      "title": "Another one!",
      "published": "2026-12-09T18:00:08+00:00",
@@ -2601,12 +2607,6 @@
      "title": "Frozen vs. Fast vs. Fancy Food Taste Test (ft. Colin Farrell)",
      "published": "2026-11-30T11:00:02+00:00",
      "short": false
-    },
-    {
-     "id": "42LeJIW8NkU",
-     "title": "How the sausage gets made, like actually...",
-     "published": "2026-11-29T18:00:34+00:00",
-     "short": true
     }
    ]
   },
@@ -2711,6 +2711,12 @@
    "title": "Hasan Minhaj",
    "videos": [
     {
+     "id": "kI5syT8vtyE",
+     "title": "“Light treason is a key part of Nvidia’s business model”",
+     "published": "2026-12-10T13:21:40+00:00",
+     "short": true
+    },
+    {
      "id": "8njqOwZ7oug",
      "title": "THAT ONE WORD respectable economists aren’t supposed to say.",
      "published": "2026-12-09T15:35:15+00:00",
@@ -2793,12 +2799,6 @@
      "title": "Project 2027: What Dems Can Do Now - with Heather Cox Richardson",
      "published": "2026-12-02T13:30:04+00:00",
      "short": false
-    },
-    {
-     "id": "tvCsNFh-M2M",
-     "title": "Wouldn’t Jesus love immigrants?",
-     "published": "2026-11-30T17:55:49+00:00",
-     "short": true
     }
    ]
   },
@@ -2999,6 +2999,12 @@
    "title": "jimgaffigan",
    "videos": [
     {
+     "id": "1CJwuiheaI0",
+     "title": "Every Stage of Parenting Is a New Nightmare | Jim Gaffigan",
+     "published": "2026-12-10T13:00:07+00:00",
+     "short": false
+    },
+    {
      "id": "eUXQmml5xnY",
      "title": "Marriage, Murder, and Other Normal Things | Jim Gaffigan",
      "published": "2026-12-09T00:07:31+00:00",
@@ -3081,12 +3087,6 @@
      "title": "Toddler parents, you’ve been warned. See me live on tour. All new material. Tix at JimGaffigan.com",
      "published": "2026-11-19T17:49:32+00:00",
      "short": true
-    },
-    {
-     "id": "NyjoiUVw_M4",
-     "title": "The Strange Things We Trust People To Do | Jim Gaffigan",
-     "published": "2026-11-15T20:02:06+00:00",
-     "short": false
     }
    ]
   },
@@ -4884,7 +4884,7 @@
    "videos": [
     {
      "id": "ymGgHpghGfs",
-     "title": "Which Supermarket Christmas Foods Are Actually Worth It? | Sorted Food",
+     "title": "Which Supermarket Christmas Foods Does a Chef Buy? | Sorted Food",
      "published": "2026-12-09T17:00:16+00:00",
      "short": false
     },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "QiG675JihkI",
+     "title": "Luxury Advent Calendars & Illiterate AI Toys? Lewis Black on Crappy Holiday Gifts | The Daily Show",
+     "published": "2026-12-10T12:24:05+00:00",
+     "short": false
+    },
+    {
      "id": "-txeHOqo4_Y",
      "title": "The Michael Jordan of Math Terence Tao on AI, Encryption & Letting Kids Fail | The Daily Show",
      "published": "2026-12-10T04:29:46+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Desi Lydic & Grace Kuhlenschmidt Celebrate 30 F**king Years of TDS in the Field | The Daily Show",
      "published": "2026-12-08T02:00:50+00:00",
      "short": false
-    },
-    {
-     "id": "xKNA1Qt7x00",
-     "title": "MAGA’s Anthony Constantino is pushing gays to vote Republican, and Troy has a follow-up question",
-     "published": "2026-12-07T22:31:27+00:00",
-     "short": true
     }
    ]
   },
