@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:51:52+00:00",
+ "updated": "2026-12-11T16:42:30+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "XcOg_vVmHWg",
+     "title": "Amy Shehab on Her Viral Bags, Dealing With Copycats, and Bella Hadid | The Complex Style Pod",
+     "published": "2026-12-11T15:00:06+00:00",
+     "short": false
+    },
+    {
      "id": "ylDeGIECtcA",
      "title": "Be honest, did y’all think they were triplets?😭",
      "published": "2026-12-10T23:00:23+00:00",
@@ -1432,12 +1438,6 @@
      "title": "The cast was shook 😭😂😂Noah Centineo jumped on top of the ‘STREET FIGHTER’ car at ComplexCon",
      "published": "2026-12-07T20:00:22+00:00",
      "short": true
-    },
-    {
-     "id": "r6Maw8sc-z4",
-     "title": "JLP delivered more gifts to Ronaldo’s number one fan 😂🔥",
-     "published": "2026-12-07T18:00:26+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "hkjBB3Egyyc",
+     "title": "Audi Leaving America? Rivian Takes On Tesla FSD! Ferrari Admits Luce Mistake! THIS CAR POD! EP141",
+     "published": "2026-12-11T14:55:21+00:00",
+     "short": false
+    },
     {
      "id": "X9U6qEcGIMM",
      "title": "The Mercedes-Benz 190E Evo II Is a Crazy $400,000 Super Sedan",
@@ -1545,12 +1551,6 @@
      "title": "The New 2027 BMW i7 Is The Future Of Luxury Sedans",
      "published": "2026-12-01T19:00:32+00:00",
      "short": true
-    },
-    {
-     "id": "5KUKWp-shBc",
-     "title": "The New 2027 BMW i7 Is the Future of Luxury Sedans",
-     "published": "2026-12-01T16:55:19+00:00",
-     "short": false
     }
    ]
   },
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "z3TmPxdbs00",
+     "title": "Why Now Is the Best Time to Start Creating Content",
+     "published": "2026-12-11T16:03:15+00:00",
+     "short": false
+    },
+    {
      "id": "GfKQcUqJVbI",
      "title": "How to Deal With a Bossy Coworker Without Starting a Fight",
      "published": "2026-12-11T02:00:26+00:00",
@@ -2504,12 +2510,6 @@
      "id": "vEy5Df1oyQQ",
      "title": "If you're under 50, it's not too late",
      "published": "2026-12-05T15:16:19+00:00",
-     "short": true
-    },
-    {
-     "id": "wDWV2h4Qals",
-     "title": "Brand is the ULTIMATE moat in the AI era",
-     "published": "2026-12-04T17:34:50+00:00",
      "short": true
     }
    ]
@@ -2711,6 +2711,12 @@
    "title": "Hasan Minhaj",
    "videos": [
     {
+     "id": "x8UyOvksUmI",
+     "title": "Paul Krugman ❤️ Mark Carney",
+     "published": "2026-12-11T13:47:51+00:00",
+     "short": true
+    },
+    {
      "id": "kI5syT8vtyE",
      "title": "“Light treason is a key part of Nvidia’s business model”",
      "published": "2026-12-10T13:21:40+00:00",
@@ -2793,12 +2799,6 @@
      "title": "How to overturn Citizens United",
      "published": "2026-12-02T14:52:36+00:00",
      "short": true
-    },
-    {
-     "id": "72yfkRK84io",
-     "title": "Project 2027: What Dems Can Do Now - with Heather Cox Richardson",
-     "published": "2026-12-02T13:30:04+00:00",
-     "short": false
     }
    ]
   },
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "KQhtaHGCOVY",
+     "title": "Xscape’s audition tape proves how close Gospel and R&B were connected.",
+     "published": "2026-12-11T14:18:06+00:00",
+     "short": true
+    },
+    {
      "id": "L5pH7dJY8mY",
      "title": "60 seconds in NYC doing press for “The Airport”",
      "published": "2026-12-11T06:04:55+00:00",
@@ -3561,12 +3567,6 @@
      "title": "Alabama needs to get this locked up for the next 10 years.",
      "published": "2026-12-09T02:16:46+00:00",
      "short": true
-    },
-    {
-     "id": "OZ7UqkWx8Is",
-     "title": "KevOnDrums",
-     "published": "2026-12-08T20:09:15+00:00",
-     "short": true
     }
    ]
   },
@@ -3574,6 +3574,12 @@
    "id": "UC_VyMH33jngaVysIivLKTlw",
    "title": "KevOnStage Studios",
    "videos": [
+    {
+     "id": "yua5wfwDrE0",
+     "title": "What Podcast Would You Wanna Do? | Random Questions",
+     "published": "2026-12-11T14:00:27+00:00",
+     "short": false
+    },
     {
      "id": "TodGXqm_lxg",
      "title": "Being The Funniest Comedian DONT MATTER | Random Questions",
@@ -3656,12 +3662,6 @@
      "id": "WpZaKJximJw",
      "title": "Thank You Black Women!! | Random Questions",
      "published": "2026-11-09T14:00:08+00:00",
-     "short": false
-    },
-    {
-     "id": "naphd8tOp6M",
-     "title": "What's your Favorite Bacon | Random Questions",
-     "published": "2026-11-06T14:00:04+00:00",
      "short": false
     }
    ]
@@ -4391,6 +4391,12 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "xw5Y1lQEgKg",
+     "title": "Fred Armisen on SNL's \"Best Friends from Growing Up\"",
+     "published": "2026-12-11T16:00:21+00:00",
+     "short": true
+    },
+    {
      "id": "nusXcjrRWBA",
      "title": "Blake Griffin: I Wish I Knew",
      "published": "2026-12-10T16:00:24+00:00",
@@ -4473,12 +4479,6 @@
      "title": "Pete Holmes: I Wish I Knew",
      "published": "2026-11-26T16:00:11+00:00",
      "short": false
-    },
-    {
-     "id": "y9cYjFNFNbE",
-     "title": "Boston is Boston",
-     "published": "2026-11-26T15:45:36+00:00",
-     "short": true
     }
    ]
   },
@@ -4486,6 +4486,18 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "LGIRR2uiCUc",
+     "title": "a real team player #RickyGervais",
+     "published": "2026-12-11T16:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "GD_oe0WmH-Y",
+     "title": "Good ol’ fashioned tri-state resentment #ThePeteDavidsonShow",
+     "published": "2026-12-11T14:00:00+00:00",
+     "short": true
+    },
     {
      "id": "O5JwYM68KcE",
      "title": "30 years. 40 countries. 10 specials. 1 Fluffy. #GabrielIglesias #LoneStarFluffy",
@@ -4562,18 +4574,6 @@
      "id": "YoiLc5uNcog",
      "title": "Welcome to Tech City #StavrosHalkias",
      "published": "2026-12-05T15:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "WEIkI3Gfi_Q",
-     "title": "Jingle All The Way is peak Christmas movie #ThePeteDavidsonShow",
-     "published": "2026-12-05T14:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "Zd3BFIkkYqY",
-     "title": "The coolest way to drive #NateBargatze #GoodForNathan",
-     "published": "2026-12-04T18:00:00+00:00",
      "short": true
     }
    ]
@@ -4884,7 +4884,7 @@
    "videos": [
     {
      "id": "VdL89C6k-xI",
-     "title": "Find The Festive Food Pairing... LIVE!",
+     "title": "Food Pairing Face Off... LIVE!",
      "published": "2026-12-10T18:09:01+00:00",
      "short": false
     },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "s-oLSI6PHP4",
+     "title": "Michael Kosta provides special emergency coverage of Lobster-ghazi-gate-mageddon-gate #dailyshow",
+     "published": "2026-12-11T16:03:35+00:00",
+     "short": true
+    },
+    {
      "id": "kmfaMnN2hiI",
      "title": "Closed Strait, Open Hearts: This Christmas, Give Your Family the Gift of Luxury | The Daily Show",
      "published": "2026-12-11T12:21:25+00:00",
@@ -5348,12 +5354,6 @@
      "id": "Xs3HaWTtw3c",
      "title": "Stephen Root Finds the Fun in Florida from GTA VI to “It’s Florida, Man.” | The Daily Show",
      "published": "2026-12-09T04:30:04+00:00",
-     "short": false
-    },
-    {
-     "id": "_Z7bidue5QM",
-     "title": "AOC Wants a Senate Seat, Trump Wants a Nobel & Paul Anka Wants His Song Title Back | The Daily Show",
-     "published": "2026-12-09T02:59:45+00:00",
      "short": false
     }
    ]
