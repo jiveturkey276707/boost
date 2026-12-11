@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:36:54+00:00",
+ "updated": "2026-12-11T22:17:00+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "DDUcfleNYeQ",
+     "title": "Bugs Bunny & Daffy Duck Debate the Best Jordans Ever in This GOAT Talk Short",
+     "published": "2026-12-11T20:09:53+00:00",
+     "short": false
+    },
+    {
      "id": "dC6yC4bnp1I",
      "title": "Ye x Kai linked up and spoke about the VIVET boots at ComplexCon🔥🔥🔥",
      "published": "2026-12-11T18:00:12+00:00",
@@ -1432,12 +1438,6 @@
      "title": "Shop North West’s fit at her Complex LA Pop Up to celebrate her newest EP “N0rth4evr”",
      "published": "2026-12-08T16:00:36+00:00",
      "short": true
-    },
-    {
-     "id": "o6yQQbdSvWY",
-     "title": "Caitlin lacing up Taylor Swift in this pair was mandatory❤️🔥",
-     "published": "2026-12-07T22:00:00+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "f6thdQ6oJDE",
+     "title": "Whistlin Diesel Is My Hero",
+     "published": "2026-12-11T22:00:35+00:00",
+     "short": true
+    },
     {
      "id": "hkjBB3Egyyc",
      "title": "Audi Leaving America? Rivian Takes On Tesla FSD! Ferrari Admits Luce Mistake! THIS CAR POD! EP141",
@@ -1544,12 +1550,6 @@
      "id": "DaZfYGgXjn0",
      "title": "The Challenge Stradale is BACK",
      "published": "2026-12-02T19:00:29+00:00",
-     "short": true
-    },
-    {
-     "id": "WrsdpbZW1D8",
-     "title": "The New 2027 BMW i7 Is The Future Of Luxury Sedans",
-     "published": "2026-12-01T19:00:32+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,18 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "rQaJ0BQoecY",
+     "title": "How to Use ChatGPT to Spot Social Media Trends",
+     "published": "2026-12-11T21:30:27+00:00",
+     "short": true
+    },
+    {
+     "id": "djzgncjYaBE",
+     "title": "Why You’re Afraid to Post on Social Media",
+     "published": "2026-12-11T20:19:18+00:00",
+     "short": true
+    },
+    {
      "id": "z3TmPxdbs00",
      "title": "Why Now Is the Best Time to Start Creating Content",
      "published": "2026-12-11T16:03:15+00:00",
@@ -2498,18 +2510,6 @@
      "id": "DJuJvbaUOmw",
      "title": "A live shopping idea for hair salons",
      "published": "2026-12-05T23:15:11+00:00",
-     "short": true
-    },
-    {
-     "id": "5vAUnqauHU0",
-     "title": "Why creators and brands are scared to post...",
-     "published": "2026-12-05T18:00:23+00:00",
-     "short": true
-    },
-    {
-     "id": "vEy5Df1oyQQ",
-     "title": "If you're under 50, it's not too late",
-     "published": "2026-12-05T15:16:19+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "kYUnQ_QhhwI",
+     "title": "How come New Yorkers can’t give you an address for an official bacon egg cheese?!",
+     "published": "2026-12-11T21:11:01+00:00",
+     "short": true
+    },
+    {
+     "id": "A3ocZ3ZrPi8",
+     "title": "The Sopranos was WILDLY RACIST",
+     "published": "2026-12-11T21:08:45+00:00",
+     "short": true
+    },
+    {
      "id": "KQhtaHGCOVY",
      "title": "Xscape’s audition tape proves how close Gospel and R&B were connected.",
      "published": "2026-12-11T14:18:06+00:00",
@@ -3554,18 +3566,6 @@
      "id": "Y4fRoKwPSBM",
      "title": "I watched Juju Watkins play basketball tonight. Kanye did too.",
      "published": "2026-12-09T06:40:32+00:00",
-     "short": true
-    },
-    {
-     "id": "Fzp8I2QZgPc",
-     "title": "That’s entirely TOO MUCH GREASE!!",
-     "published": "2026-12-09T03:41:53+00:00",
-     "short": true
-    },
-    {
-     "id": "tQaMZQmApgE",
-     "title": "Alabama needs to get this locked up for the next 10 years.",
-     "published": "2026-12-09T02:16:46+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,18 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "GBLH3IjM4os",
+     "title": "Oobah Butler confesses to creating a fake restaurant in London 🤭",
+     "published": "2026-12-11T20:04:14+00:00",
+     "short": true
+    },
+    {
+     "id": "DIweNl0u19s",
+     "title": "Ryan Fitzpatrick and Vince Wilfork recount Tom Hanks' reaction to Vince's wedding guest attire 🎩",
+     "published": "2026-12-11T19:36:36+00:00",
+     "short": true
+    },
+    {
      "id": "4l6gE1UOXbo",
      "title": "Colin Farrell on Taylor Swift letting him use her music in \"The Slightest Touch\"",
      "published": "2026-12-11T19:09:08+00:00",
@@ -3746,18 +3758,6 @@
      "id": "jeNgt1lfjMs",
      "title": "Seth takes #ACloserLook at Trump using TikTok settlement money to fund his vanity projects",
      "published": "2026-12-09T20:56:36+00:00",
-     "short": true
-    },
-    {
-     "id": "eV5lk2JKQhI",
-     "title": "Danny Boyle reveals how his parents reacted when he decided to pursue a career in film 🎬",
-     "published": "2026-12-09T20:36:08+00:00",
-     "short": true
-    },
-    {
-     "id": "6XdlHEMiP3M",
-     "title": "Melissa McCarthy shares she disguised herself to surprise Mariska Hargitay on “Law & Order”",
-     "published": "2026-12-09T19:37:18+00:00",
      "short": true
     }
    ]
@@ -3863,6 +3863,12 @@
    "title": "Lofi Girl",
    "videos": [
     {
+     "id": "yyNKXvOTKFI",
+     "title": "maybe it's a bug? 🥹 #cat #catlife",
+     "published": "2026-12-11T19:33:17+00:00",
+     "short": true
+    },
+    {
      "id": "_EDnCQiv9Dc",
      "title": "a very busy day #dog #goldenretriever",
      "published": "2026-12-09T21:47:18+00:00",
@@ -3944,12 +3950,6 @@
      "id": "hCqTWYeahV8",
      "title": "(the same people who say they failed a test but actually get a great grade.)",
      "published": "2026-11-12T20:17:06+00:00",
-     "short": true
-    },
-    {
-     "id": "TSfKPBQYJ8I",
-     "title": "good luck with the exam, cya 👋 #studytube #examseason #studywithme",
-     "published": "2026-11-10T20:00:03+00:00",
      "short": true
     }
    ]
@@ -4885,7 +4885,7 @@
     {
      "id": "VdL89C6k-xI",
      "title": "Food Pairing Face Off... LIVE!",
-     "published": "2026-12-10T18:09:01+00:00",
+     "published": "2026-12-11T21:00:48+00:00",
      "short": false
     },
     {
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "MUYCQffMWvI",
+     "title": "Why Sinking Islands Aren't As Sad As They Seem",
+     "published": "2026-12-11T20:00:04+00:00",
+     "short": true
+    },
+    {
      "id": "6RCMIjlsFGc",
      "title": "Why the World is Scared of America 😳",
      "published": "2026-12-11T00:00:10+00:00",
@@ -5924,12 +5930,6 @@
      "id": "Km6XUEHJ7cU",
      "title": "The Worst Magic Show Ever 🎩",
      "published": "2026-12-05T00:00:13+00:00",
-     "short": true
-    },
-    {
-     "id": "bvp6sDwgul4",
-     "title": "Stubborn at the Top, Flexible at the Bottom 💡",
-     "published": "2026-12-04T20:00:26+00:00",
      "short": true
     }
    ]
