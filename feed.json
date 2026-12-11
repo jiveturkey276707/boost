@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:52:08+00:00",
+ "updated": "2026-12-11T04:49:29+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,12 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "Fk9eaoat7cc",
+     "title": "KevOnStage Got a WHOLE Crush On GTA’s Lucia After She Saved Jason 😭🎮",
+     "published": "2026-12-11T02:12:27+00:00",
+     "short": false
+    },
+    {
      "id": "9Y4kDxisqxU",
      "title": "Tony's top 10 Tupac songs",
      "published": "2026-12-10T23:00:20+00:00",
@@ -471,12 +477,6 @@
      "id": "iP5Q95Bl8-0",
      "title": "Shawn Stockman Breaks Down John Wick 2's 128 Kill Count 💀 Bald Brothers Go FULL Movie Nerd",
      "published": "2026-12-04T22:09:10+00:00",
-     "short": false
-    },
-    {
-     "id": "GaQwYS-Tyww",
-     "title": "KevOnStage & Tony Baker PROVE John Wick is Immortal 💀 Club Scene Logic is Sending Us",
-     "published": "2026-12-04T03:21:08+00:00",
      "short": false
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "GfKQcUqJVbI",
+     "title": "How to Deal With a Bossy Coworker Without Starting a Fight",
+     "published": "2026-12-11T02:00:26+00:00",
+     "short": true
+    },
+    {
      "id": "zQndVhDQnc8",
      "title": "When to Reinvest Profits in Your Small Business",
      "published": "2026-12-10T18:38:00+00:00",
@@ -2505,12 +2511,6 @@
      "title": "Brand is the ULTIMATE moat in the AI era",
      "published": "2026-12-04T17:34:50+00:00",
      "short": true
-    },
-    {
-     "id": "Tw4lcW3oNLQ",
-     "title": "The NEXT Wave of Making Money Online",
-     "published": "2026-12-04T15:02:53+00:00",
-     "short": false
     }
    ]
   },
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "YtlTei-HjN8",
+     "title": "Italian Court Fines Netflix for Joke Mocking the Penis Size of Michelangelo's David",
+     "published": "2026-12-11T02:00:02+00:00",
+     "short": false
+    },
+    {
      "id": "d80p_Q3wHx8",
      "title": "Seth looks looks back on the evolution of Starbucks cups #BackInMyDay",
      "published": "2026-12-11T01:36:02+00:00",
@@ -3752,12 +3758,6 @@
      "id": "HpycQrFqms4",
      "title": "Melissa McCarthy opens up about starring in the drama miniseries, \"The Murder of JonBenét Ramsey\"",
      "published": "2026-12-09T01:26:51+00:00",
-     "short": true
-    },
-    {
-     "id": "xbIKId3Vyig",
-     "title": "Jensen Huang's brilliant mind in action #ACloserLook",
-     "published": "2026-12-08T21:23:41+00:00",
      "short": true
     }
    ]
@@ -4055,6 +4055,12 @@
    "title": "Marc Maron",
    "videos": [
     {
+     "id": "cm_uXonU40c",
+     "title": "Ian McKellen Gets Personal: Fame, Love & Finding Freedom | WTF with Marc Maron",
+     "published": "2026-12-11T02:00:34+00:00",
+     "short": false
+    },
+    {
      "id": "tCAFR3EWVjI",
      "title": "Trump ruined irony. From my 2017 @fallontonight appearance. #donaldtrump #trump",
      "published": "2026-12-09T21:41:36+00:00",
@@ -4136,12 +4142,6 @@
      "id": "4h_2lTDCjBE",
      "title": "The most dangerous movie ever made was released on this day in 1981. #movies #filmreview #bigcats",
      "published": "2026-10-30T18:15:59+00:00",
-     "short": true
-    },
-    {
-     "id": "zl81xsthERE",
-     "title": "The man who created Donald Trump. Great read! #books #trump #nonfiction #booktube",
-     "published": "2026-10-28T20:17:03+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,18 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "0itufpE3FXg",
+     "title": "Jim Morrison on Defying Death to Process Grief in “Everest: The Other Side” | The Daily Show",
+     "published": "2026-12-11T04:30:01+00:00",
+     "short": false
+    },
+    {
+     "id": "8xRXalELMMc",
+     "title": "Honorary FBI Agent Trump Hosts a Hanukkah Party & Kosta Tackles Lobster Salad-Gate | The Daily Show",
+     "published": "2026-12-11T02:59:30+00:00",
+     "short": false
+    },
+    {
      "id": "k4L9RWMQHuc",
      "title": "Liberals took away John Wayne’s airport, but Trump just promoted him to king of the forest",
      "published": "2026-12-10T22:32:08+00:00",
@@ -5342,18 +5354,6 @@
      "id": "inyZ8a61FRs",
      "title": "Did Chuck Schumer just discover the concept of “retirement?” #DailyShow #ChuckSchumer #JonStewart",
      "published": "2026-12-08T22:30:10+00:00",
-     "short": true
-    },
-    {
-     "id": "G_6kiOa8db8",
-     "title": "Jon Stewart gives the AI race the “Oppenheimer” treatment #DailyShow",
-     "published": "2026-12-08T19:03:21+00:00",
-     "short": true
-    },
-    {
-     "id": "c9SgigRXtwg",
-     "title": "These senators should’ve cut Jensen Huang some slack. It’s only like his 30th year at the company!",
-     "published": "2026-12-08T16:05:47+00:00",
      "short": true
     }
    ]
