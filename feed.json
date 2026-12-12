@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:17:00+00:00",
+ "updated": "2026-12-12T01:49:06+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,12 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "ZL5KUkbJ48I",
+     "title": "Andre 3000 Predicted It: How the Source Awards Sparked the South's Takeover 🎤👀",
+     "published": "2026-12-11T23:14:16+00:00",
+     "short": false
+    },
+    {
      "id": "Fk9eaoat7cc",
      "title": "KevOnStage Got a WHOLE Crush On GTA’s Lucia After She Saved Jason 😭🎮",
      "published": "2026-12-11T02:12:27+00:00",
@@ -471,12 +477,6 @@
      "id": "BLa7xXLxuA0",
      "title": "The Help Review & Top 10 Movies About Race That Made Us Mad | Bald Brothers",
      "published": "2026-12-08T14:00:20+00:00",
-     "short": false
-    },
-    {
-     "id": "iP5Q95Bl8-0",
-     "title": "Shawn Stockman Breaks Down John Wick 2's 128 Kill Count 💀 Bald Brothers Go FULL Movie Nerd",
-     "published": "2026-12-04T22:09:10+00:00",
      "short": false
     }
    ]
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "doPOjRnzzYA",
+     "title": "@mommadrac out here feeding a baby dragon…",
+     "published": "2026-12-11T23:04:21+00:00",
+     "short": true
+    },
+    {
      "id": "FQPYEhEu0Y8",
      "title": "First they came for the bonnets…",
      "published": "2026-12-10T15:23:15+00:00",
@@ -664,12 +670,6 @@
      "title": "The Road to Hell and Noble Savage Mythology",
      "published": "2026-12-03T16:12:41+00:00",
      "short": false
-    },
-    {
-     "id": "xlp_BVs-syg",
-     "title": "She got powers 😳",
-     "published": "2026-12-02T14:14:23+00:00",
-     "short": true
     }
    ]
   },
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "iZpJ0ehA4Ks",
+     "title": "The one thing you should do every morning on TikTok",
+     "published": "2026-12-11T23:30:33+00:00",
+     "short": true
+    },
+    {
      "id": "rQaJ0BQoecY",
      "title": "How to Use ChatGPT to Spot Social Media Trends",
      "published": "2026-12-11T21:30:27+00:00",
@@ -2504,12 +2510,6 @@
      "id": "4JyIlNDzIEg",
      "title": "Hire for character. Train for skill",
      "published": "2026-12-06T12:08:24+00:00",
-     "short": true
-    },
-    {
-     "id": "DJuJvbaUOmw",
-     "title": "A live shopping idea for hair salons",
-     "published": "2026-12-05T23:15:11+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "eJi4d7nJSOk",
+     "title": "This holiday season, give your family the gift of luxury: a full tank of gas #DailyShow #Christmas",
+     "published": "2026-12-11T22:30:32+00:00",
+     "short": true
+    },
+    {
      "id": "EZP1OperVmI",
      "title": "John Wayne, aka Michael Kosta, explains the importance of renaming everything after John Wayne",
      "published": "2026-12-11T19:00:32+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Conservative media’s reaction to AOC’s Senate bid ranges from “disappointed Karen” to boner-iffic",
      "published": "2026-12-09T16:01:32+00:00",
      "short": true
-    },
-    {
-     "id": "c3D3imklqdQ",
-     "title": "Government Watchlist: Grace Kuhlenschmidt Reviews Team Trump’s Must-See TV | The Daily Show",
-     "published": "2026-12-09T12:23:29+00:00",
-     "short": false
     }
    ]
   },
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "Eh-zQdGcPtQ",
+     "title": "Riding a Street Sweeper to The Daily Show!",
+     "published": "2026-12-12T00:00:17+00:00",
+     "short": true
+    },
+    {
      "id": "MUYCQffMWvI",
      "title": "Why Sinking Islands Aren't As Sad As They Seem",
      "published": "2026-12-11T20:00:04+00:00",
@@ -5924,12 +5930,6 @@
      "id": "oAXX7N-NolE",
      "title": "Your Why Is an Act of Creation 💡",
      "published": "2026-12-05T20:00:34+00:00",
-     "short": true
-    },
-    {
-     "id": "Km6XUEHJ7cU",
-     "title": "The Worst Magic Show Ever 🎩",
-     "published": "2026-12-05T00:00:13+00:00",
      "short": true
     }
    ]
