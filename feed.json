@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T13:30:08+00:00",
+ "updated": "2026-12-12T16:20:15+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -198,6 +198,12 @@
    "title": "Alton Brown",
    "videos": [
     {
+     "id": "AqAx3aZdQlA",
+     "title": "Alton Brown Cooks Food | Holiday Episode 2!",
+     "published": "2026-12-12T14:00:17+00:00",
+     "short": false
+    },
+    {
      "id": "uDCSlLSfS8o",
      "title": "Alton Brown Cooks Food | Holiday Bonus Episode!",
      "published": "2026-12-05T14:00:03+00:00",
@@ -279,12 +285,6 @@
      "id": "yC11-UGlMho",
      "title": "Alton Brown Cooks Food | Episode 35: Fry Some Air",
      "published": "2026-08-01T13:00:27+00:00",
-     "short": false
-    },
-    {
-     "id": "_9blI4QBSjs",
-     "title": "Alton Brown Cooks Food | Episode 34: Everyone Romaine Calm",
-     "published": "2026-07-25T13:00:36+00:00",
      "short": false
     }
    ]
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "HrL8IyzUonQ",
+     "title": "Air Carti 🔥COMPLEXCON",
+     "published": "2026-12-12T15:00:02+00:00",
+     "short": true
+    },
+    {
      "id": "DDUcfleNYeQ",
      "title": "Bugs Bunny & Daffy Duck Debate the Best Jordans Ever in This GOAT Talk Short",
      "published": "2026-12-11T20:09:53+00:00",
@@ -1431,12 +1437,6 @@
      "id": "wk-RbmcGBtM",
      "title": "A classic Jaden Smith curve on the red carpet.",
      "published": "2026-12-08T19:00:32+00:00",
-     "short": true
-    },
-    {
-     "id": "oVWIGEIB534",
-     "title": "Shop North West’s fit at her Complex LA Pop Up to celebrate her newest EP “N0rth4evr”",
-     "published": "2026-12-08T16:00:36+00:00",
      "short": true
     }
    ]
@@ -2615,6 +2615,12 @@
    "title": "Jeb Brooks",
    "videos": [
     {
+     "id": "ijPdh-KjR8E",
+     "title": "FIRST CLASS Trains to Europe’s Most MAGICAL Christmas Markets",
+     "published": "2026-12-12T16:00:01+00:00",
+     "short": false
+    },
+    {
      "id": "gA5IVd1QmFo",
      "title": "I Tried United’s BRAND NEW Plane (Brutally Honest Review)",
      "published": "2026-12-05T16:00:32+00:00",
@@ -2696,12 +2702,6 @@
      "id": "qspGhlb2ylU",
      "title": "The TRUTH About the NEW Southwest Airlines in 2026",
      "published": "2026-05-30T15:00:09+00:00",
-     "short": false
-    },
-    {
-     "id": "y97JHlx4oGg",
-     "title": "OVERNIGHT on America’s WEIRDEST Sleeper Train",
-     "published": "2026-05-09T15:01:44+00:00",
      "short": false
     }
    ]
@@ -4391,6 +4391,12 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "BfYwPknHHAg",
+     "title": "Blake Griffin: What All Star Weekend Is Actually Like",
+     "published": "2026-12-12T16:00:23+00:00",
+     "short": false
+    },
+    {
      "id": "xw5Y1lQEgKg",
      "title": "Fred Armisen on SNL's \"Best Friends from Growing Up\"",
      "published": "2026-12-11T16:00:21+00:00",
@@ -4473,12 +4479,6 @@
      "title": "How Pete Holmes Manages ADHD",
      "published": "2026-11-28T16:00:30+00:00",
      "short": false
-    },
-    {
-     "id": "C3DDsZ8teNA",
-     "title": "Pete Holmes: I Wish I Knew",
-     "published": "2026-11-26T16:00:11+00:00",
-     "short": false
     }
    ]
   },
@@ -4486,6 +4486,18 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "vWeuAcH_W-k",
+     "title": "like babies #RonnyChieng",
+     "published": "2026-12-12T16:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "CKMj9-vmToo",
+     "title": "Steven Spielberg was an uncredited Second Unit Director on The Goonies #ThePeteDavidsonShow",
+     "published": "2026-12-12T14:00:00+00:00",
+     "short": true
+    },
     {
      "id": "LGIRR2uiCUc",
      "title": "a real team player #RickyGervais",
@@ -4562,18 +4574,6 @@
      "id": "A-5RfpqSiVs",
      "title": "Arnold tricked Jesse Ventura on who had bigger biceps #ThePeteDavidsonShow",
      "published": "2026-12-06T14:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "PQc5bV3UcFw",
-     "title": "Robin Williams pretended to be Russian when he met Jay Leno (and it worked) #MarthaStewart",
-     "published": "2026-12-05T16:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "YoiLc5uNcog",
-     "title": "Welcome to Tech City #StavrosHalkias",
-     "published": "2026-12-05T15:00:00+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,18 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "Je3wY8xoqN4",
+     "title": "Jensen Huang is just a simple guy, making simple, deadly AI computers #DailyShow #JensenHuang",
+     "published": "2026-12-12T16:00:23+00:00",
+     "short": true
+    },
+    {
+     "id": "P-Ku8dZ9vpY",
+     "title": "Jon Stewart and The News Team on AOC's Senate Run, Lobster Salad-Gate & the AI Race | The Daily Show",
+     "published": "2026-12-12T14:00:35+00:00",
+     "short": false
+    },
+    {
      "id": "eJi4d7nJSOk",
      "title": "This holiday season, give your family the gift of luxury: a full tank of gas #DailyShow #Christmas",
      "published": "2026-12-11T22:30:32+00:00",
@@ -5342,18 +5354,6 @@
      "id": "gQTzNywnjrE",
      "title": "When Paul Anka heard Trump botch his song, he looked like someone put their hand on his prostate",
      "published": "2026-12-09T22:30:20+00:00",
-     "short": true
-    },
-    {
-     "id": "gfpJ01YobKM",
-     "title": "Five years ago today, the War on Christmas claimed yet another victim: Fox News",
-     "published": "2026-12-09T19:02:25+00:00",
-     "short": true
-    },
-    {
-     "id": "-tYqtRWcG5M",
-     "title": "Conservative media’s reaction to AOC’s Senate bid ranges from “disappointed Karen” to boner-iffic",
-     "published": "2026-12-09T16:01:32+00:00",
      "short": true
     }
    ]
@@ -5556,7 +5556,7 @@
    "videos": [
     {
      "id": "_p-RYX4BK5I",
-     "title": "What is the 2027 Geely E5?",
+     "title": "BANNED in USA but not CANADA! 2027 Geely E5",
      "published": "2026-12-10T14:00:28+00:00",
      "short": false
     },
