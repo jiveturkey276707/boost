@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:30:41+00:00",
+ "updated": "2026-12-12T13:30:08+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "YAQxN1S5g4Q",
+     "title": "Every Corvette vs 1,270hp Hybrid C8!",
+     "published": "2026-12-12T11:04:04+00:00",
+     "short": false
+    },
+    {
      "id": "2Kg_N1inoZ4",
      "title": "The Jeep's on its way back to America 🇺🇸🤣",
      "published": "2026-12-11T18:04:27+00:00",
@@ -1048,12 +1054,6 @@
      "title": "Lamborghini Huracán Perf v Porsche 911 Turbo S DRAG RACE",
      "published": "2026-12-01T11:30:36+00:00",
      "short": false
-    },
-    {
-     "id": "BJ5zybFXL9Y",
-     "title": "New 911 GTS = 0 turbo lag! 😮",
-     "published": "2026-11-30T19:04:14+00:00",
-     "short": true
     }
    ]
   },
