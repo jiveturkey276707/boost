@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:36:26+00:00",
+ "updated": "2026-12-13T16:16:58+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "Gj7_TAaIeoA",
+     "title": "Buy local, but remember: no farm is exempt from global supply chains",
+     "published": "2026-12-13T15:20:15+00:00",
+     "short": true
+    },
+    {
      "id": "iN79douob70",
      "title": "You can’t spell slaughter without laughter￼",
      "published": "2026-12-12T20:44:22+00:00",
@@ -663,12 +669,6 @@
      "id": "IushZ1lcSZ0",
      "title": "Knife skills final boss…",
      "published": "2026-12-04T14:48:16+00:00",
-     "short": true
-    },
-    {
-     "id": "_HBwTPS8Cos",
-     "title": "I suspect the fragile one is the guy having a meltdown in a strangers comments 😅",
-     "published": "2026-12-03T20:41:56+00:00",
      "short": true
     }
    ]
@@ -1062,6 +1062,12 @@
    "title": "Cecilia Blomdahl",
    "videos": [
     {
+     "id": "WH98_npHAVc",
+     "title": "How We're Doing & the Darkest Days of Polar Night (A Snowstorm Arrives)",
+     "published": "2026-12-13T15:00:30+00:00",
+     "short": false
+    },
+    {
      "id": "CUl2VlXDSoA",
      "title": "Christmas Shopping in Longyearbyen & Getting Our Cabin Ready for the Holidays",
      "published": "2026-12-06T15:00:33+00:00",
@@ -1143,12 +1149,6 @@
      "id": "rUS16awOnf8",
      "title": "The Most Haunted Places in Longyearbyen",
      "published": "2026-10-25T15:00:16+00:00",
-     "short": false
-    },
-    {
-     "id": "tpDM75ph75A",
-     "title": "2 Weeks Until Polar Night on Svalbard",
-     "published": "2026-10-18T14:00:06+00:00",
      "short": false
     }
    ]
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "cHaFAf_gMDk",
+     "title": "The dad swag is forever 🔥Rocky’s AWGE show featured male models pushing strollers...",
+     "published": "2026-12-13T15:00:24+00:00",
+     "short": true
+    },
+    {
      "id": "fIMKmMxH4n4",
      "title": "North West signs Yeezy slide at her Complex LA Pop-Up",
      "published": "2026-12-12T18:00:29+00:00",
@@ -1431,12 +1437,6 @@
      "id": "rxxNFmvGuDQ",
      "title": "@IShowSpeed marks the end of an era on Sneaker Shopping 🥹",
      "published": "2026-12-08T23:49:55+00:00",
-     "short": true
-    },
-    {
-     "id": "CsDBN4RhQtw",
-     "title": "Frank Miller on Neal Adams' Influence and Legacy",
-     "published": "2026-12-08T21:35:49+00:00",
      "short": true
     }
    ]
@@ -1655,6 +1655,12 @@
    "title": "Dr Joe Dispenza",
    "videos": [
     {
+     "id": "ivooUsMvvhs",
+     "title": "Despite a High-Risk Diagnosis, She Chose Gratitude",
+     "published": "2026-12-13T15:00:01+00:00",
+     "short": false
+    },
+    {
      "id": "hRIpWzxvl0Y",
      "title": "Holding The Vision | Dr Joe Dispenza",
      "published": "2026-12-10T22:06:41+00:00",
@@ -1737,12 +1743,6 @@
      "title": "What Does It Mean to Become Entangled With Your Future? | Dr Joe Dispenza",
      "published": "2026-11-17T18:51:38+00:00",
      "short": true
-    },
-    {
-     "id": "A8Zna3juoVQ",
-     "title": "What Does It Mean to Live From Gratitude?",
-     "published": "2026-11-17T17:30:20+00:00",
-     "short": false
     }
    ]
   },
@@ -3191,6 +3191,12 @@
    "title": "Jordan TV",
    "videos": [
     {
+     "id": "31uOTSEgM0E",
+     "title": "Space Jam: Beyond the Jam, Episode 5: Actors 'N Stuff",
+     "published": "2026-12-13T15:00:07+00:00",
+     "short": false
+    },
+    {
      "id": "FwwJaWWzgwE",
      "title": "Space Jam: Beyond the Jam, Episode 4: Tales From The Dome",
      "published": "2026-12-06T15:00:28+00:00",
@@ -3273,12 +3279,6 @@
      "title": "Azzi Fudd in Shadow Work",
      "published": "2026-10-19T14:00:57+00:00",
      "short": false
-    },
-    {
-     "id": "fMMDymZrEiE",
-     "title": "Go ahead. Let 'em talk. Lock in to Lift Off in the Tatum 5.",
-     "published": "2026-10-15T15:16:21+00:00",
-     "short": true
     }
    ]
   },
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "4tUxHWjhmJE",
+     "title": "BOY WHAT IS YOU DOING?!",
+     "published": "2026-12-13T15:54:56+00:00",
+     "short": true
+    },
+    {
+     "id": "n9KUQY9cOrg",
+     "title": "You can never miss your exit in Texas.",
+     "published": "2026-12-13T13:33:22+00:00",
+     "short": true
+    },
+    {
      "id": "CB43VUeH2KI",
      "title": "I always wanted to know how this teleprompter worked!!!",
      "published": "2026-12-13T05:38:38+00:00",
@@ -3554,18 +3566,6 @@
      "id": "eyqGJMpo5lU",
      "title": "The 90s were the best decade on Earth.",
      "published": "2026-12-10T16:00:28+00:00",
-     "short": true
-    },
-    {
-     "id": "8DTYEpyNaSY",
-     "title": "Essence is in Atlanta how we feeling yall?",
-     "published": "2026-12-10T14:54:51+00:00",
-     "short": true
-    },
-    {
-     "id": "Cy8-1Nur5j4",
-     "title": "We had a tarrying service for Joshy.",
-     "published": "2026-12-10T14:42:11+00:00",
      "short": true
     }
    ]
@@ -4391,8 +4391,14 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "3xP3m4AZ8VY",
+     "title": "Andy Richter finally loves himself ❤️",
+     "published": "2026-12-13T16:00:28+00:00",
+     "short": true
+    },
+    {
      "id": "BfYwPknHHAg",
-     "title": "Blake Griffin: What All Star Weekend Is Actually Like",
+     "title": "Blake Griffin: The Truth About NBA All-Star Weekend",
      "published": "2026-12-12T16:00:23+00:00",
      "short": false
     },
@@ -4473,12 +4479,6 @@
      "title": "Pete Holmes’s MDMA Realization",
      "published": "2026-11-30T16:00:26+00:00",
      "short": false
-    },
-    {
-     "id": "FUyrifrti-s",
-     "title": "How Pete Holmes Manages ADHD",
-     "published": "2026-11-28T16:00:30+00:00",
-     "short": false
     }
    ]
   },
@@ -4486,6 +4486,12 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "BqnRJyCisd8",
+     "title": "“I’m really in the business of shit” - Joe Pantoliano #PeteDavidsonShow",
+     "published": "2026-12-13T14:00:00+00:00",
+     "short": true
+    },
     {
      "id": "vWeuAcH_W-k",
      "title": "like babies #RonnyChieng",
@@ -4568,12 +4574,6 @@
      "id": "Xd8s51Xr_EY",
      "title": "“Funniest Thing I’ve Ever Seen” #JeffFoxworthy",
      "published": "2026-12-06T15:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "A-5RfpqSiVs",
-     "title": "Arnold tricked Jesse Ventura on who had bigger biceps #ThePeteDavidsonShow",
-     "published": "2026-12-06T14:00:00+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "bnhZ0s9LZ2c",
+     "title": "This war is so won #DailyShow #IranWar #Trump",
+     "published": "2026-12-13T16:00:18+00:00",
+     "short": true
+    },
+    {
      "id": "PUzQIKHAYFw",
      "title": "Forgotten superheroes and sharp knives near children’s hands? RFK Jr.’s cooking show has everything!",
      "published": "2026-12-12T19:00:09+00:00",
@@ -5348,12 +5354,6 @@
      "id": "-txeHOqo4_Y",
      "title": "The Michael Jordan of Math Terence Tao on AI, Encryption & Letting Kids Fail | The Daily Show",
      "published": "2026-12-10T04:29:46+00:00",
-     "short": false
-    },
-    {
-     "id": "lcw8erRv3U4",
-     "title": "A Bathroomless Ballroom, Rising Interest Rates & Random S**t Called “John Wayne” | The Daily Show",
-     "published": "2026-12-10T03:00:28+00:00",
      "short": false
     }
    ]
