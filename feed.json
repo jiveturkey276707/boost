@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:23:24+00:00",
+ "updated": "2026-12-13T22:21:21+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -4500,7 +4500,7 @@
     },
     {
      "id": "BqnRJyCisd8",
-     "title": "“I’m really in the business of shit” - Joe Pantoliano #PeteDavidsonShow",
+     "title": "“I’m really in the business of shit” - Joe Pantoliano #ThePeteDavidsonShow",
      "published": "2026-12-13T14:00:00+00:00",
      "short": true
     },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "Gc5e6AN8bLM",
+     "title": "Emmy Award-winning actor Stephen Root on why “Grand Theft Auto VI” is such a global phenomenon",
+     "published": "2026-12-13T19:00:29+00:00",
+     "short": true
+    },
+    {
      "id": "bnhZ0s9LZ2c",
      "title": "This war is so won #DailyShow #IranWar #Trump",
      "published": "2026-12-13T16:00:18+00:00",
@@ -5348,12 +5354,6 @@
      "id": "QiG675JihkI",
      "title": "Luxury Advent Calendars & Illiterate AI Toys? Lewis Black on Crappy Holiday Gifts | The Daily Show",
      "published": "2026-12-10T12:24:05+00:00",
-     "short": false
-    },
-    {
-     "id": "-txeHOqo4_Y",
-     "title": "The Michael Jordan of Math Terence Tao on AI, Encryption & Letting Kids Fail | The Daily Show",
-     "published": "2026-12-10T04:29:46+00:00",
      "short": false
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "tQJWo6j6PyE",
+     "title": "The Overton Window Is Always Shifting",
+     "published": "2026-12-13T20:00:23+00:00",
+     "short": true
+    },
+    {
      "id": "9iCmWBSlSOY",
      "title": "Why the World Doesn't Understand South Africa | Trevor Noah",
      "published": "2026-12-13T16:00:20+00:00",
@@ -5924,12 +5930,6 @@
      "id": "WEyXNXiam5c",
      "title": "How Dinosaurs REALLY Went Extinct 🦖",
      "published": "2026-12-07T00:00:03+00:00",
-     "short": true
-    },
-    {
-     "id": "q3gPYYzMtTo",
-     "title": "Some Children Get to Sample More 💡",
-     "published": "2026-12-06T20:00:09+00:00",
      "short": true
     }
    ]
