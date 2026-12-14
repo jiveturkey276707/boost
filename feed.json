@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:58:10+00:00",
+ "updated": "2026-12-14T08:34:34+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2039,6 +2039,18 @@
    "title": "etthehiphoppreacher",
    "videos": [
     {
+     "id": "7U_HXJv3JuQ",
+     "title": "90% OF YOUR COMPETITION WON'T FINISH! | Eric Thomas",
+     "published": "2026-12-14T08:00:39+00:00",
+     "short": true
+    },
+    {
+     "id": "0GocQkfX0pc",
+     "title": "Your Feelings Are Keeping You From Success | Eric Thomas Most Powerful Speech Yet",
+     "published": "2026-12-14T08:00:26+00:00",
+     "short": false
+    },
+    {
      "id": "ld2yCzftX8U",
      "title": "STOP PRACTICING TO PARTICIPATE. PRACTICE TO FINISH! | Eric Thomas",
      "published": "2026-12-13T08:00:21+00:00",
@@ -2114,18 +2126,6 @@
      "id": "4nA3El9DugA",
      "title": "Your Worst Self Has Been in Control for Too Long | ERIC THOMAS",
      "published": "2026-11-30T08:00:24+00:00",
-     "short": false
-    },
-    {
-     "id": "bj-CMgvTCXo",
-     "title": "WHEN YOUR IDENTITY IS IN GOD, YOU DON'T FEAR LOSING EVERYTHING | Eric Thomas",
-     "published": "2026-11-30T07:45:31+00:00",
-     "short": true
-    },
-    {
-     "id": "kIvqxzk3EZw",
-     "title": "The Next Version Of You Requires The Death Of The Old You | Eric Thomas",
-     "published": "2026-11-23T08:00:02+00:00",
      "short": false
     }
    ]
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "7lb0SLKPoNU",
+     "title": "Ava DuVernay gave me a pretty nice compliment.",
+     "published": "2026-12-14T04:56:46+00:00",
+     "short": true
+    },
+    {
      "id": "4tUxHWjhmJE",
      "title": "BOY WHAT IS YOU DOING?!",
      "published": "2026-12-13T15:54:56+00:00",
@@ -3560,12 +3566,6 @@
      "id": "8s_ukDcLLCQ",
      "title": "Had an amazing time shooting Angie Martinez’s podcast.  Episode out next week!! @angiemartinezirl",
      "published": "2026-12-11T00:16:26+00:00",
-     "short": true
-    },
-    {
-     "id": "eyqGJMpo5lU",
-     "title": "The 90s were the best decade on Earth.",
-     "published": "2026-12-10T16:00:28+00:00",
      "short": true
     }
    ]
@@ -5363,6 +5363,12 @@
    "title": "The Diary Of A CEO",
    "videos": [
     {
+     "id": "12IVOM1pccw",
+     "title": "No.1 Christianity Expert: I Can Prove That Jesus Is Coming Back! | Dr Jeremiah Johnston",
+     "published": "2026-12-14T08:00:28+00:00",
+     "short": false
+    },
+    {
      "id": "oGv_Taypfro",
      "title": "AJ AND FURY FOUGHT FOR A ROLEX?!",
      "published": "2026-12-10T17:00:35+00:00",
@@ -5445,12 +5451,6 @@
      "title": "YOUR CHARGER IS SPYING ON YOU",
      "published": "2026-11-27T19:45:32+00:00",
      "short": true
-    },
-    {
-     "id": "LVja1L8W7WM",
-     "title": "THERE'S A 90% CHANCE THIS KILLS EVERYBODY",
-     "published": "2026-11-26T20:58:36+00:00",
-     "short": true
     }
    ]
   },
@@ -5458,6 +5458,18 @@
    "id": "UClEwNmkntT7j4aNTBHBLNug",
    "title": "The Romesh Ranganathan Show",
    "videos": [
+    {
+     "id": "UU47Vl_oqtk",
+     "title": "Jimmy Carr: How To Be Funny, Last One Laughing Revenge & Flirting With Romesh’s Mum",
+     "published": "2026-12-14T08:00:24+00:00",
+     "short": false
+    },
+    {
+     "id": "YToXSW6kY0E",
+     "title": "The Last One Laughing glory hole sabotage is finally addressed with Jimmy Carr 👀",
+     "published": "2026-12-14T08:00:19+00:00",
+     "short": true
+    },
     {
      "id": "DD-nGYzGx_o",
      "title": "Romesh offers advice to a listener about dealing with grief at Christmas time...",
@@ -5534,18 +5546,6 @@
      "id": "eJucVEkzhXU",
      "title": "Netflix expect to hear from Saoirse-Monica Jackson's grandfather shortly over the barnet debacle.",
      "published": "2026-12-04T17:00:15+00:00",
-     "short": true
-    },
-    {
-     "id": "N2xgni3WbqA",
-     "title": "Tis the season for family games 🎁 Team Romesh or Team Shanthi? @SkyTV #AD",
-     "published": "2026-12-03T17:00:25+00:00",
-     "short": true
-    },
-    {
-     "id": "WXbdCW9hO5s",
-     "title": "Ear we go again 🎄😂",
-     "published": "2026-12-03T08:00:12+00:00",
      "short": true
     }
    ]
@@ -5651,6 +5651,12 @@
    "title": "Tony Baker",
    "videos": [
     {
+     "id": "kyppACd7mVo",
+     "title": "Tony Is Playing COD",
+     "published": "2026-12-14T06:56:23+00:00",
+     "short": false
+    },
+    {
      "id": "W47v5KC4L9Y",
      "title": "Tony Is Playing UFC 5",
      "published": "2026-12-13T10:45:48+00:00",
@@ -5732,12 +5738,6 @@
      "id": "Rn_OsaaA7Lg",
      "title": "Tony Is Playing CALL OF DUTY",
      "published": "2026-11-16T10:38:19+00:00",
-     "short": false
-    },
-    {
-     "id": "V-o92tow8y8",
-     "title": "Tony Is Playing CALL OF DUTY",
-     "published": "2026-11-15T09:52:48+00:00",
      "short": false
     }
    ]
