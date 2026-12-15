@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:48:19+00:00",
+ "updated": "2026-12-15T08:06:56+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -3671,6 +3671,30 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "_MG5nnBS6CU",
+     "title": "Kash Patel names Trump an honorary FBI special agent #ACloserLook",
+     "published": "2026-12-15T03:11:59+00:00",
+     "short": true
+    },
+    {
+     "id": "m4NyeRXLBEA",
+     "title": "Jim Gaffigan on his excitement for joining the cast of \"The Gilded Age\"",
+     "published": "2026-12-15T02:34:59+00:00",
+     "short": true
+    },
+    {
+     "id": "dktWFywQD9c",
+     "title": "Zendaya reveals she and Tom Holland debate over who wears tougher costumes for their movie roles 😅",
+     "published": "2026-12-15T02:06:53+00:00",
+     "short": true
+    },
+    {
+     "id": "s6A75ODkKnk",
+     "title": "Trump & G20 Allies Clash Over Putin, Trump Insults Switzerland, Floats Melania for UN: A Closer Look",
+     "published": "2026-12-15T02:00:15+00:00",
+     "short": false
+    },
+    {
      "id": "HnwWtqCui9k",
      "title": "Taylor Swift shares her inspiration behind dancing at award shows 💃",
      "published": "2026-12-13T18:34:45+00:00",
@@ -3735,30 +3759,6 @@
      "title": "NBC 100 Years of Corrections",
      "published": "2026-12-11T05:30:08+00:00",
      "short": false
-    },
-    {
-     "id": "YtlTei-HjN8",
-     "title": "Italian Court Fines Netflix for Joke Mocking the Penis Size of Michelangelo's David",
-     "published": "2026-12-11T02:00:02+00:00",
-     "short": false
-    },
-    {
-     "id": "d80p_Q3wHx8",
-     "title": "Seth looks looks back on the evolution of Starbucks cups #BackInMyDay",
-     "published": "2026-12-11T01:36:02+00:00",
-     "short": true
-    },
-    {
-     "id": "0ojMjq92B3c",
-     "title": "Oobah Butler breaks down how he investigated scams in his new series, \"Scams For A Better Tomorrow”",
-     "published": "2026-12-11T01:09:06+00:00",
-     "short": true
-    },
-    {
-     "id": "1fACIAPNjDQ",
-     "title": "Ryan Fitzpatrick & Vince Wilfork give an inside look on tackling food challenges in \"Men v. Food\" 🍔",
-     "published": "2026-12-11T00:36:10+00:00",
-     "short": true
     }
    ]
   },
@@ -5651,6 +5651,12 @@
    "title": "Tony Baker",
    "videos": [
     {
+     "id": "Bdl7Gl9SRJc",
+     "title": "Tony Is Playing GTV VI",
+     "published": "2026-12-15T07:07:26+00:00",
+     "short": false
+    },
+    {
      "id": "kyppACd7mVo",
      "title": "Tony Is Playing UFC 5",
      "published": "2026-12-14T11:38:25+00:00",
@@ -5732,12 +5738,6 @@
      "id": "LTcKGXKEUBI",
      "title": "Tony Is Playing CALL OF DUTY",
      "published": "2026-11-17T11:08:50+00:00",
-     "short": false
-    },
-    {
-     "id": "Rn_OsaaA7Lg",
-     "title": "Tony Is Playing CALL OF DUTY",
-     "published": "2026-11-16T10:38:19+00:00",
      "short": false
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "uQUzKvTuApw",
+     "title": "Everest and the Sherpa Brand: Johnny Harris",
+     "published": "2026-12-15T05:00:35+00:00",
+     "short": true
+    },
+    {
      "id": "9V2z06pwwXg",
      "title": "The Most Powerful Word in English Language? 🤯",
      "published": "2026-12-15T00:00:38+00:00",
@@ -5924,12 +5930,6 @@
      "id": "CKETAT3JZUY",
      "title": "Banning Words Instead of Guns? 😳",
      "published": "2026-12-09T00:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "EEzByXm2JxY",
-     "title": "When Your Situation Limits Your Potential",
-     "published": "2026-12-08T20:00:32+00:00",
      "short": true
     }
    ]
