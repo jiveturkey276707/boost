@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:06:56+00:00",
+ "updated": "2026-12-15T10:55:01+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2039,6 +2039,12 @@
    "title": "etthehiphoppreacher",
    "videos": [
     {
+     "id": "8CVlfjc1mac",
+     "title": "WOMEN, YOU DON'T HAVE TO DO EVERYTHING TO BE VALUABLE! | Eric Thomas",
+     "published": "2026-12-15T08:00:26+00:00",
+     "short": true
+    },
+    {
      "id": "7U_HXJv3JuQ",
      "title": "90% OF YOUR COMPETITION WON'T FINISH! | Eric Thomas",
      "published": "2026-12-14T08:00:39+00:00",
@@ -2121,12 +2127,6 @@
      "title": "YOU CAN'T HAVE THE PROMISE WITHOUT PAYING THE PRICE | Eric Thomas",
      "published": "2026-12-01T08:00:33+00:00",
      "short": true
-    },
-    {
-     "id": "4nA3El9DugA",
-     "title": "Your Worst Self Has Been in Control for Too Long | ERIC THOMAS",
-     "published": "2026-11-30T08:00:24+00:00",
-     "short": false
     }
    ]
   },
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "H91ENYPs9nU",
+     "title": "Trump Says U.S. and China Will Extend Trade Agreement",
+     "published": "2026-12-15T10:00:40+00:00",
+     "short": false
+    },
+    {
      "id": "_MG5nnBS6CU",
      "title": "Kash Patel names Trump an honorary FBI special agent #ACloserLook",
      "published": "2026-12-15T03:11:59+00:00",
@@ -3752,12 +3758,6 @@
      "id": "XDzddqG_GI8",
      "title": "Back in My Day: Spotify Audio Twin, $2,000 iPhone Duo",
      "published": "2026-12-11T10:00:26+00:00",
-     "short": false
-    },
-    {
-     "id": "vWYsnwgCLY8",
-     "title": "NBC 100 Years of Corrections",
-     "published": "2026-12-11T05:30:08+00:00",
      "short": false
     }
    ]
@@ -4890,7 +4890,7 @@
     },
     {
      "id": "TT61nWUXNhw",
-     "title": "Classic Christmas Kitchen Gadgets: Genius or Junk? | Sorted Food",
+     "title": "Classic Christmas Kitchen Gadgets: Genius or Junk?",
      "published": "2026-12-14T17:00:27+00:00",
      "short": false
     },
@@ -5459,6 +5459,12 @@
    "title": "The Romesh Ranganathan Show",
    "videos": [
     {
+     "id": "mdkFcSYxq_4",
+     "title": "🗣️ 'I think the universe is a device for creating God' Jimmy Carr",
+     "published": "2026-12-15T08:00:26+00:00",
+     "short": true
+    },
+    {
      "id": "UU47Vl_oqtk",
      "title": "Jimmy Carr: How To Be Funny, Last One Laughing Revenge & Flirting With Romesh’s Mum",
      "published": "2026-12-14T08:00:24+00:00",
@@ -5540,12 +5546,6 @@
      "id": "kSngkPvSyOA",
      "title": "Rom gifts Saoirse-Monica Jackson a festive classic: a good sweaty little snack. 👀",
      "published": "2026-12-05T09:00:28+00:00",
-     "short": true
-    },
-    {
-     "id": "eJucVEkzhXU",
-     "title": "Netflix expect to hear from Saoirse-Monica Jackson's grandfather shortly over the barnet debacle.",
-     "published": "2026-12-04T17:00:15+00:00",
      "short": true
     }
    ]
@@ -5652,8 +5652,8 @@
    "videos": [
     {
      "id": "Bdl7Gl9SRJc",
-     "title": "Tony Is Playing GTV VI",
-     "published": "2026-12-15T07:07:26+00:00",
+     "title": "Tony Is Playing UFC 5",
+     "published": "2026-12-15T10:40:47+00:00",
      "short": false
     },
     {
