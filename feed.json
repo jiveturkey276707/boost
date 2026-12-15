@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:20:49+00:00",
+ "updated": "2026-12-15T01:51:27+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "mdzBxaBlBQk",
+     "title": "Where the Native American food?",
+     "published": "2026-12-14T22:55:49+00:00",
+     "short": true
+    },
+    {
      "id": "exVjRUEKhYQ",
      "title": "I keep forgetting to tell people about the whole 🍑 business I run 😂",
      "published": "2026-12-14T15:25:02+00:00",
@@ -663,12 +669,6 @@
      "id": "737U0BBIm0U",
      "title": "You need to activate your Trump account right now.",
      "published": "2026-12-07T02:38:18+00:00",
-     "short": true
-    },
-    {
-     "id": "i6SDt7Mj7Ig",
-     "title": "Liam, heavy cream, and my $300 a day habit",
-     "published": "2026-12-06T15:20:03+00:00",
      "short": true
     }
    ]
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "Tyjr2amEt78",
+     "title": "Zendaya made sure to give Robert Pattinson his flowers 💐 👏 Zendaya at premiere of 'Dune: Part Three'",
+     "published": "2026-12-14T23:00:02+00:00",
+     "short": true
+    },
+    {
      "id": "bV1ZA4VZKgE",
      "title": "How well do the Kalogeras Sisters REALLY know each other? 👀",
      "published": "2026-12-14T21:00:25+00:00",
@@ -1431,12 +1437,6 @@
      "id": "ylDeGIECtcA",
      "title": "Be honest, did y’all think they were triplets?😭",
      "published": "2026-12-10T23:00:23+00:00",
-     "short": true
-    },
-    {
-     "id": "hfh4_AnyfJg",
-     "title": "Every hit record has an origin story. Victoria Monét joins Complex’s Jordan Rose on Re-Rank",
-     "published": "2026-12-10T19:32:50+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "br8lBd9x3hE",
+     "title": "Should You Keep Giving Money to Your Adult Kids?",
+     "published": "2026-12-15T00:00:01+00:00",
+     "short": true
+    },
+    {
      "id": "rTzA5N3L7f8",
      "title": "How to Start Live Selling From Your Store",
      "published": "2026-12-14T19:45:01+00:00",
@@ -2504,12 +2510,6 @@
      "id": "-IttH4WxYMQ",
      "title": "How to Find Local Influencers on Instagram for Your Small Business",
      "published": "2026-12-08T18:14:03+00:00",
-     "short": true
-    },
-    {
-     "id": "ojOk7NOm8bo",
-     "title": "Don't blame the algorithm",
-     "published": "2026-12-07T22:15:27+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "j19pW_vHYg4",
+     "title": "Did Jesus have a loctician or was he freeform?",
+     "published": "2026-12-14T23:04:05+00:00",
+     "short": true
+    },
+    {
+     "id": "5TzKs_a9iE0",
+     "title": "Big shout outs and congratulations to Lex P & Drea Nicole for signing with CAA this is huge!",
+     "published": "2026-12-14T23:01:33+00:00",
+     "short": true
+    },
+    {
      "id": "gf0OA77qKME",
      "title": "It’s 2003 and you’re trying to pretend these are your real eyes. 😂😂😂@thatchickangel",
      "published": "2026-12-14T21:07:19+00:00",
@@ -3554,18 +3566,6 @@
      "id": "5lx8sr9gE5I",
      "title": "I got an address for an official New York bacon egg and cheese. I walked 3 miles to get it.",
      "published": "2026-12-12T16:11:32+00:00",
-     "short": true
-    },
-    {
-     "id": "kYUnQ_QhhwI",
-     "title": "How come New Yorkers can’t give you an address for an official bacon egg cheese?!",
-     "published": "2026-12-11T21:11:01+00:00",
-     "short": true
-    },
-    {
-     "id": "A3ocZ3ZrPi8",
-     "title": "The Sopranos was WILDLY RACIST",
-     "published": "2026-12-11T21:08:45+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "hTTggLum6zU",
+     "title": "The Best F**king News Team Pieces Together Whatever the F**k 2026 Was | The Daily Show",
+     "published": "2026-12-14T22:30:13+00:00",
+     "short": false
+    },
+    {
      "id": "NaMYGrDR6fo",
      "title": "“We have reached a point in our politics where there is no humanity.” Michael Lewis on Project 2025",
      "published": "2026-12-14T19:02:38+00:00",
@@ -5348,12 +5354,6 @@
      "id": "k4L9RWMQHuc",
      "title": "Liberals took away John Wayne’s airport, but Trump just promoted him to king of the forest",
      "published": "2026-12-10T22:32:08+00:00",
-     "short": true
-    },
-    {
-     "id": "xsg55fLIM_U",
-     "title": "Nvidia’s chips are propping up the stock market, so of course Trump is propping up Jensen Huang",
-     "published": "2026-12-10T19:02:17+00:00",
      "short": true
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "9V2z06pwwXg",
+     "title": "The Most Powerful Word in English Language? 🤯",
+     "published": "2026-12-15T00:00:38+00:00",
+     "short": true
+    },
+    {
      "id": "Pc9zfv8NjWQ",
      "title": "How Big Is a Shooting Star?",
      "published": "2026-12-14T20:00:34+00:00",
@@ -5924,12 +5930,6 @@
      "id": "EEzByXm2JxY",
      "title": "When Your Situation Limits Your Potential",
      "published": "2026-12-08T20:00:32+00:00",
-     "short": true
-    },
-    {
-     "id": "fPFVewOH0eI",
-     "title": "Is Trump Unfiltered on Facebook?",
-     "published": "2026-12-08T00:00:23+00:00",
      "short": true
     }
    ]
