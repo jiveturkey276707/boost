@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:50:19+00:00",
+ "updated": "2026-12-16T18:54:09+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "ODqupL5ZyIM",
+     "title": "Complex Ranks the 10 Best Movies of 2026",
+     "published": "2026-12-16T17:00:20+00:00",
+     "short": false
+    },
+    {
      "id": "6ZgI6zqRH4c",
      "title": "Naomi Osaka in @robertwun  for the 2026 Met Gala",
      "published": "2026-12-15T21:00:39+00:00",
@@ -1432,12 +1438,6 @@
      "title": "Air Carti 🔥COMPLEXCON",
      "published": "2026-12-12T15:00:02+00:00",
      "short": true
-    },
-    {
-     "id": "DDUcfleNYeQ",
-     "title": "Bugs Bunny & Daffy Duck Debate the Best Jordans Ever in This GOAT Talk Short",
-     "published": "2026-12-11T20:09:53+00:00",
-     "short": false
     }
    ]
   },
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "bjuusDuSlaQ",
+     "title": "Lady thinks I'm Hasan Minhaj.",
+     "published": "2026-12-16T18:02:40+00:00",
+     "short": true
+    },
+    {
      "id": "rDFENXLvkdQ",
      "title": "Happy tripping.",
      "published": "2026-12-15T18:00:12+00:00",
@@ -2216,12 +2222,6 @@
      "id": "RL4ooVe45hc",
      "title": "Uhntss Uhntss",
      "published": "2026-12-01T17:11:22+00:00",
-     "short": true
-    },
-    {
-     "id": "_53Ef9LFqZI",
-     "title": "Breakfast of Champions",
-     "published": "2026-11-30T17:10:14+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "PEF9Nol2hhU",
+     "title": "This is how I \"lost\" $500 Million",
+     "published": "2026-12-16T18:34:44+00:00",
+     "short": true
+    },
+    {
      "id": "dD2niulhfwI",
      "title": "How to Promote a New Podcast on Social Media",
      "published": "2026-12-15T20:45:19+00:00",
@@ -2505,12 +2511,6 @@
      "title": "9-to-5 vs. Entrepreneurship: What You Give Up as a Founder",
      "published": "2026-12-09T17:02:30+00:00",
      "short": true
-    },
-    {
-     "id": "0MbWesjsR4o",
-     "title": "What to Do When You’re Not Getting Promoted at Work",
-     "published": "2026-12-09T00:30:31+00:00",
-     "short": true
     }
    ]
   },
@@ -2518,6 +2518,12 @@
    "id": "UC4PooiX37Pld1T8J5SYT-SQ",
    "title": "Good Mythical Morning",
    "videos": [
+    {
+     "id": "-059efnWgfk",
+     "title": "New Jersey, we are not sorry",
+     "published": "2026-12-16T18:00:37+00:00",
+     "short": true
+    },
     {
      "id": "IGim6y9alqc",
      "title": "What’s the Spiciest Buffalo Wild Wings Hot Sauce?",
@@ -2601,12 +2607,6 @@
      "title": "Making Nightmare Restaurant Orders",
      "published": "2026-12-07T11:00:10+00:00",
      "short": false
-    },
-    {
-     "id": "fVDRxZtPyx0",
-     "title": "Beware of metal fan blades! 👨‍🦲",
-     "published": "2026-12-05T17:00:03+00:00",
-     "short": true
     }
    ]
   },
@@ -2711,6 +2711,18 @@
    "title": "Hasan Minhaj",
    "videos": [
     {
+     "id": "6vrEiLMP_XQ",
+     "title": "How would AI kill us?",
+     "published": "2026-12-16T16:54:10+00:00",
+     "short": true
+    },
+    {
+     "id": "4kPagi2XZVY",
+     "title": "The AI robots are coming",
+     "published": "2026-12-16T16:35:00+00:00",
+     "short": true
+    },
+    {
      "id": "WuAo8WSKcGI",
      "title": "The AI Doomsday Scenario - with Nate Soares",
      "published": "2026-12-16T13:30:18+00:00",
@@ -2786,18 +2798,6 @@
      "id": "pTU7AU38Wgc",
      "title": "“You can either GIVE up or SHOW up”",
      "published": "2026-12-04T20:01:52+00:00",
-     "short": true
-    },
-    {
-     "id": "yJ3rsu4JM8Q",
-     "title": "The origins of “grassroots politics”",
-     "published": "2026-12-04T17:54:22+00:00",
-     "short": true
-    },
-    {
-     "id": "MsmpWvGn4qc",
-     "title": "Oligarchs vs. everyone else?",
-     "published": "2026-12-04T13:24:55+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "VpX_z2BXEmo",
+     "title": "Toni Braxton was straight up DISRESPECTFUL on “He Wasn’t Man Enough”.",
+     "published": "2026-12-16T16:24:21+00:00",
+     "short": true
+    },
+    {
      "id": "JMCIwYv2cAs",
      "title": "Popeyes staff vs Waffle House staff who you got?!",
      "published": "2026-12-16T02:19:54+00:00",
@@ -3560,12 +3566,6 @@
      "id": "5D7HjsJnq0w",
      "title": "Kids really don’t GAF.",
      "published": "2026-12-13T00:35:52+00:00",
-     "short": true
-    },
-    {
-     "id": "N4l7P_QQq_s",
-     "title": "When you say “Good Morning” to a stranger in New York.",
-     "published": "2026-12-12T19:57:22+00:00",
      "short": true
     }
    ]
@@ -4055,6 +4055,12 @@
    "title": "Marc Maron",
    "videos": [
     {
+     "id": "FK_AxWz5oto",
+     "title": "Will Ferrell on SNL, Anchorman, Old School & The Art of Being Funny | WTF with Marc Maron",
+     "published": "2026-12-16T16:00:07+00:00",
+     "short": false
+    },
+    {
      "id": "DPXksVFN1jE",
      "title": "Ian McKellen talks Gandalf... from his full WTF ep out now on YouTube",
      "published": "2026-12-12T17:00:29+00:00",
@@ -4136,12 +4142,6 @@
      "id": "Dtna_8pySzc",
      "title": "Don’t prepare. From Thinky Pain (2013). #standupcomedy #preparation  #comedyshorts",
      "published": "2026-11-17T22:46:17+00:00",
-     "short": true
-    },
-    {
-     "id": "Lj_cH-iuR10",
-     "title": "Trump is a true narcissist. @TheAdamFriedlandShow #trump #donaldtrump",
-     "published": "2026-11-15T20:04:35+00:00",
      "short": true
     }
    ]
@@ -4391,6 +4391,12 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "ipJyvd5p_fE",
+     "title": "Blake Griffin on Kobe, Kevin Love, and NBA Film Study",
+     "published": "2026-12-16T16:00:28+00:00",
+     "short": false
+    },
+    {
      "id": "j1O9SXAVs0I",
      "title": "Blake Griffin: NBA Coaches Have It Worse Than Players",
      "published": "2026-12-15T16:00:17+00:00",
@@ -4473,12 +4479,6 @@
      "title": "How Pete Holmes Handled a Youtube Heckler",
      "published": "2026-12-03T16:00:13+00:00",
      "short": false
-    },
-    {
-     "id": "l8zCIQ2UYEg",
-     "title": "Pete Holmes: \"My Life was a Cold Plunge\"",
-     "published": "2026-12-03T15:45:12+00:00",
-     "short": true
     }
    ]
   },
@@ -4486,6 +4486,12 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "NV0adi94crg",
+     "title": "Nobody’s better than Snoop #GabrielIglesias",
+     "published": "2026-12-16T16:00:00+00:00",
+     "short": true
+    },
     {
      "id": "o2FO4g9LimQ",
      "title": "Sign me up, fam #ChelseaHandler",
@@ -4569,12 +4575,6 @@
      "title": "Ho Ho Ho #MichelleWolf",
      "published": "2026-12-10T14:00:00+00:00",
      "short": true
-    },
-    {
-     "id": "J3kkk2xI-2g",
-     "title": "Stop driving so fast #JimmyCarr",
-     "published": "2026-12-09T17:00:00+00:00",
-     "short": true
     }
    ]
   },
@@ -4582,6 +4582,12 @@
    "id": "UCUFgkRb0ZHc4Rpq15VRCICA",
    "title": "Nike",
    "videos": [
+    {
+     "id": "5EnJLeyYi64",
+     "title": "All Diana Flores wants for Christmas is EVERYTHING.",
+     "published": "2026-12-16T18:04:52+00:00",
+     "short": true
+    },
     {
      "id": "UQyzlGi4vIY",
      "title": "Season of giving? Never been his thing. Jayden Daniels is here to take.",
@@ -4664,12 +4670,6 @@
      "id": "6M27kGgxnkg",
      "title": "A new chapter begins in Philly with open arms and a simple declaration.",
      "published": "2026-10-22T23:25:02+00:00",
-     "short": true
-    },
-    {
-     "id": "5Hp1oHf0UBw",
-     "title": "Rise and shine. Ja Morant.",
-     "published": "2026-10-22T17:01:26+00:00",
      "short": true
     }
    ]
@@ -4883,6 +4883,12 @@
    "title": "Sorted Food",
    "videos": [
     {
+     "id": "rR3LUWG-pFQ",
+     "title": "Which Christmas Sides Are Worth Making From Scratch? | Sorted Food",
+     "published": "2026-12-16T17:00:36+00:00",
+     "short": false
+    },
+    {
      "id": "N4_b7JgO0G0",
      "title": "Did you know Ben and Jamie are Naked Angels?",
      "published": "2026-12-16T15:00:06+00:00",
@@ -4965,12 +4971,6 @@
      "title": "Make a dish combining 3 IMPOSSIBLE tin cans | Tin Can Roulette",
      "published": "2026-11-29T17:00:14+00:00",
      "short": false
-    },
-    {
-     "id": "xPy14vp6MC4",
-     "title": "Have you ever heard Barry apologise so much in 1 minute??",
-     "published": "2026-11-28T15:00:07+00:00",
-     "short": true
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "rRx4V-cJGSY",
+     "title": "Grammy-winning artist Tom Morello on creating “a world of unity” when he performs each night",
+     "published": "2026-12-16T16:02:07+00:00",
+     "short": true
+    },
+    {
      "id": "zDj2S5p1Zdg",
      "title": "The Best of Ronny Chieng at the Desk in 2026 | The Daily Show",
      "published": "2026-12-16T14:00:06+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Michael Kosta provides special emergency coverage of Lobster-ghazi-gate-mageddon-gate #dailyshow",
      "published": "2026-12-11T16:03:35+00:00",
      "short": true
-    },
-    {
-     "id": "kmfaMnN2hiI",
-     "title": "Closed Strait, Open Hearts: This Christmas, Give Your Family the Gift of Luxury | The Daily Show",
-     "published": "2026-12-11T12:21:25+00:00",
-     "short": false
     }
    ]
   },
@@ -6035,6 +6035,12 @@
    "title": "Wu-Tang Clan",
    "videos": [
     {
+     "id": "sPfPb36fO2s",
+     "title": "25 years strong 👐",
+     "published": "2026-12-16T18:19:36+00:00",
+     "short": true
+    },
+    {
      "id": "jMyyjRinPDk",
      "title": "So bring it on 👐 Wu Wednesdays on @siriusxm Channel 43 @RockTheBellsTV with @rza1235",
      "published": "2026-12-09T19:33:05+00:00",
@@ -6116,12 +6122,6 @@
      "id": "U3sH-KOuGAU",
      "title": "Thank you to the @rockhall team and all of the fans who have stuck around for all the music 👐",
      "published": "2026-11-17T02:57:21+00:00",
-     "short": true
-    },
-    {
-     "id": "0sf1TOd_Hek",
-     "title": "Celebrating the life and legacy of Ol’ Dirty Bastard today 👐 Happy bornday to the one man army.",
-     "published": "2026-11-15T16:00:45+00:00",
      "short": true
     }
    ]
