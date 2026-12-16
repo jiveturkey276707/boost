@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:27:23+00:00",
+ "updated": "2026-12-16T01:23:59+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,18 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "PvTQ--wwj80",
+     "title": "\"Females\"",
+     "published": "2026-12-16T01:00:34+00:00",
+     "short": true
+    },
+    {
+     "id": "FtgthJTXKqA",
+     "title": "Looks vs  personality",
+     "published": "2026-12-15T23:00:37+00:00",
+     "short": true
+    },
+    {
      "id": "1UiEvB0kaJw",
      "title": "Capri Sun, Chocolate Milk, or Martini... What Should a Villain Drink Before THE KILL? 😂🔪",
      "published": "2026-12-15T22:06:56+00:00",
@@ -466,18 +478,6 @@
      "title": "Tupac Tapes, Biggie & Hip-Hop Fan Bias | Bald Brothers",
      "published": "2026-12-10T14:00:13+00:00",
      "short": false
-    },
-    {
-     "id": "R-K51B3Z8x4",
-     "title": "KevOnStage & Tony Break Down The Help's Pie Revenge, Viola Davis' Walk & What REAL Allyship Costs 👀🥧",
-     "published": "2026-12-09T02:28:19+00:00",
-     "short": false
-    },
-    {
-     "id": "QQSea5KQkAg",
-     "title": "Nobody walks like Viola Davis",
-     "published": "2026-12-08T23:00:09+00:00",
-     "short": true
     }
    ]
   },
@@ -582,6 +582,18 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "v-ioROozMTQ",
+     "title": "My $1,500/day habit",
+     "published": "2026-12-16T00:27:45+00:00",
+     "short": true
+    },
+    {
+     "id": "AnJhNlgbXgQ",
+     "title": "I’m over it. Are you? 😂",
+     "published": "2026-12-15T23:01:57+00:00",
+     "short": true
+    },
+    {
      "id": "lUdrCP902Vg",
      "title": "Dudes ruin everything",
      "published": "2026-12-15T15:46:51+00:00",
@@ -657,18 +669,6 @@
      "id": "OuqHRPZEDJA",
      "title": "What money laundering ain’t,",
      "published": "2026-12-07T23:04:28+00:00",
-     "short": true
-    },
-    {
-     "id": "qh_8ZXBHh8Y",
-     "title": "Elon doesn’t have a tax problem or a stock price problem. He has a political problem.",
-     "published": "2026-12-07T19:07:07+00:00",
-     "short": true
-    },
-    {
-     "id": "D4YDxuME794",
-     "title": "This is a level of hubris I could only ever dream of aspiring to 😂",
-     "published": "2026-12-07T14:42:27+00:00",
      "short": true
     }
    ]
@@ -1463,6 +1463,12 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "gapNcZfa4m0",
+     "title": "This Is My FAVORITE Instagram Page",
+     "published": "2026-12-16T00:00:17+00:00",
+     "short": true
+    },
+    {
      "id": "eYttIVTc5Qs",
      "title": "2027 Lexus TZ: New 3-Row EV For Luxury Families",
      "published": "2026-12-15T17:00:12+00:00",
@@ -1544,12 +1550,6 @@
      "id": "QpuZKj1Bu-E",
      "title": "Is He Right About The New Challenge Stradale?",
      "published": "2026-12-06T19:00:38+00:00",
-     "short": true
-    },
-    {
-     "id": "HvL-BCAaqVM",
-     "title": "How Long Does It Take To Bond With A Car?",
-     "published": "2026-12-05T19:00:05+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,24 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "W8JvlLf4j4M",
+     "title": "Gary Gulman details how he chose the title for his comedy special, \"Grandiloquent\"",
+     "published": "2026-12-16T00:56:54+00:00",
+     "short": true
+    },
+    {
+     "id": "pVezPT94diM",
+     "title": "Busy Philipps opens up about her new drama series “Cupertino” and what it taught her about AI",
+     "published": "2026-12-16T00:27:02+00:00",
+     "short": true
+    },
+    {
+     "id": "ZSetojZGX5E",
+     "title": "Tracy Morgan shares an update on his love life 🤭",
+     "published": "2026-12-16T00:04:50+00:00",
+     "short": true
+    },
+    {
      "id": "v4FcYt5TZD0",
      "title": "Trump keeps it all in the family #ACloserLook",
      "published": "2026-12-15T20:33:35+00:00",
@@ -3740,24 +3758,6 @@
      "id": "johMN80Gwkw",
      "title": "Slayyyter reflects on making her album \"WOR$T GIRL IN AMERICA\"",
      "published": "2026-12-12T22:02:57+00:00",
-     "short": true
-    },
-    {
-     "id": "GBLH3IjM4os",
-     "title": "Oobah Butler confesses to creating a fake restaurant in London 🤭",
-     "published": "2026-12-11T20:04:14+00:00",
-     "short": true
-    },
-    {
-     "id": "DIweNl0u19s",
-     "title": "Ryan Fitzpatrick and Vince Wilfork recount Tom Hanks' reaction to Vince's wedding guest attire 🎩",
-     "published": "2026-12-11T19:36:36+00:00",
-     "short": true
-    },
-    {
-     "id": "4l6gE1UOXbo",
-     "title": "Colin Farrell on Taylor Swift letting him use her music in \"The Slightest Touch\"",
-     "published": "2026-12-11T19:09:08+00:00",
      "short": true
     }
    ]
@@ -4679,6 +4679,12 @@
    "title": "NPR Music",
    "videos": [
     {
+     "id": "5_uSRVYHIyo",
+     "title": "Larry June Tiny Desk Merch Capsule",
+     "published": "2026-12-15T23:00:22+00:00",
+     "short": true
+    },
+    {
      "id": "TRj-gVvuTrQ",
      "title": "Erykah Badu and The Alchemist talk creative freedom and more.",
      "published": "2026-12-14T20:00:33+00:00",
@@ -4761,12 +4767,6 @@
      "title": "David Eugene Edwards’ voice offers gravitas to the heavy metal genre.",
      "published": "2026-11-21T18:00:49+00:00",
      "short": true
-    },
-    {
-     "id": "r5W4W6aWw_M",
-     "title": "Mike D: Tiny Desk Concert",
-     "published": "2026-11-20T10:00:06+00:00",
-     "short": false
     }
    ]
   },
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "L4ztnz3kTJM",
+     "title": "Falling Off Stage: How Much Does It Hurt?",
+     "published": "2026-12-16T00:00:24+00:00",
+     "short": true
+    },
+    {
      "id": "mWsBNgHIN-I",
      "title": "All-You-Can-Eat Sushi With a $4 Penalty",
      "published": "2026-12-15T20:00:11+00:00",
@@ -5925,12 +5931,6 @@
      "title": "Johnny Harris: Why I Walked Away From YouTube Explainers",
      "published": "2026-12-10T15:00:07+00:00",
      "short": false
-    },
-    {
-     "id": "maPk6UAbilc",
-     "title": "How Barack Obama Exits Air Force One",
-     "published": "2026-12-10T00:00:16+00:00",
-     "short": true
     }
    ]
   },
