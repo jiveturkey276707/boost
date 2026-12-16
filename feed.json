@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T03:52:10+00:00",
+ "updated": "2026-12-16T07:06:45+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "zfCLq7DB_LY",
+     "title": "Michael Jackson is still alive. Gematria said so #JordanKlepper #DailyShow",
+     "published": "2026-12-16T04:02:36+00:00",
+     "short": true
+    },
+    {
      "id": "KxF693AgMlA",
      "title": "Acclaimed documentary filmmaker Bao Nguyen on being a fly on the wall while making “BTS: The Return”",
      "published": "2026-12-15T19:02:00+00:00",
@@ -5348,12 +5354,6 @@
      "id": "0itufpE3FXg",
      "title": "Jim Morrison on Defying Death to Process Grief in “Everest: The Other Side” | The Daily Show",
      "published": "2026-12-11T04:30:01+00:00",
-     "short": false
-    },
-    {
-     "id": "8xRXalELMMc",
-     "title": "Honorary FBI Agent Trump Hosts a Hanukkah Party & Kosta Tackles Lobster Salad-Gate | The Daily Show",
-     "published": "2026-12-11T02:59:30+00:00",
      "short": false
     }
    ]
