@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:56:03+00:00",
+ "updated": "2026-12-17T13:00:07+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2519,6 +2519,12 @@
    "title": "Good Mythical Morning",
    "videos": [
     {
+     "id": "HWAOLszx9x0",
+     "title": "Does Link Eat Like A 5 Year Old?",
+     "published": "2026-12-17T11:00:39+00:00",
+     "short": false
+    },
+    {
      "id": "-059efnWgfk",
      "title": "New Jersey, we are not sorry",
      "published": "2026-12-16T18:00:37+00:00",
@@ -2600,12 +2606,6 @@
      "id": "0pECIR69bQM",
      "title": "We Rank Every U.S. State",
      "published": "2026-12-08T11:00:07+00:00",
-     "short": false
-    },
-    {
-     "id": "8KjpGbcv-ZU",
-     "title": "Making Nightmare Restaurant Orders",
-     "published": "2026-12-07T11:00:10+00:00",
      "short": false
     }
    ]
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "W8MNBvMw-tQ",
+     "title": "Only in Atlanta can you get baptized down at the Juicy Crab!",
+     "published": "2026-12-17T09:47:38+00:00",
+     "short": true
+    },
+    {
      "id": "3K2oR8v6O40",
      "title": "My dog be doing this and it DRIVES ME CRAZY!!",
      "published": "2026-12-17T02:09:19+00:00",
@@ -3560,12 +3566,6 @@
      "id": "7lb0SLKPoNU",
      "title": "Ava DuVernay gave me a pretty nice compliment.",
      "published": "2026-12-14T04:56:46+00:00",
-     "short": true
-    },
-    {
-     "id": "4tUxHWjhmJE",
-     "title": "BOY WHAT IS YOU DOING?!",
-     "published": "2026-12-13T15:54:56+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,24 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "kxCAMF3pA3w",
+     "title": "Justine Lupe Shares Her Yoga Teacher's Succession Mix-Up and Her Family's Niche Nicknames",
+     "published": "2026-12-17T12:00:11+00:00",
+     "short": false
+    },
+    {
+     "id": "OeiTFLfpvW8",
+     "title": "Andrew Garfield Laughs Off His Fear for the Future of AI, Talks Artificial and Wild Things",
+     "published": "2026-12-17T11:00:06+00:00",
+     "short": false
+    },
+    {
+     "id": "H9Ji5X-e3_s",
+     "title": "Trump Says Iran Wants to Make a Deal to End the War",
+     "published": "2026-12-17T10:00:04+00:00",
+     "short": false
+    },
+    {
      "id": "LJpOUHhJGKk",
      "title": "A golden statue of Trump greets world leaders at the G20 Summit #ACloserLook",
      "published": "2026-12-17T02:20:32+00:00",
@@ -3741,24 +3759,6 @@
      "title": "Trump Says It Was an Honor to Host the \"Greatest World Leaders in the World\"",
      "published": "2026-12-16T02:00:17+00:00",
      "short": false
-    },
-    {
-     "id": "W8JvlLf4j4M",
-     "title": "Gary Gulman details how he chose the title for his comedy special, \"Grandiloquent\"",
-     "published": "2026-12-16T00:56:54+00:00",
-     "short": true
-    },
-    {
-     "id": "pVezPT94diM",
-     "title": "Busy Philipps opens up about her new drama series “Cupertino” and what it taught her about AI",
-     "published": "2026-12-16T00:27:02+00:00",
-     "short": true
-    },
-    {
-     "id": "ZSetojZGX5E",
-     "title": "Tracy Morgan shares an update on his love life 🤭",
-     "published": "2026-12-16T00:04:50+00:00",
-     "short": true
     }
    ]
   },
