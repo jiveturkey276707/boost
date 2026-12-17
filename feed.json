@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:08:50+00:00",
+ "updated": "2026-12-17T09:56:03+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -5363,6 +5363,12 @@
    "title": "The Diary Of A CEO",
    "videos": [
     {
+     "id": "mdYvVIWqg_8",
+     "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson",
+     "published": "2026-12-17T08:00:09+00:00",
+     "short": false
+    },
+    {
      "id": "12IVOM1pccw",
      "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
      "published": "2026-12-14T08:00:28+00:00",
@@ -5445,12 +5451,6 @@
      "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
      "published": "2026-11-30T08:00:29+00:00",
      "short": false
-    },
-    {
-     "id": "BN_Jcb_zF8w",
-     "title": "YOUR CHARGER IS SPYING ON YOU",
-     "published": "2026-11-27T19:45:32+00:00",
-     "short": true
     }
    ]
   },
@@ -5458,6 +5458,18 @@
    "id": "UClEwNmkntT7j4aNTBHBLNug",
    "title": "The Romesh Ranganathan Show",
    "videos": [
+    {
+     "id": "ocjxRKg13BQ",
+     "title": "The Ranganathan Christmas Special",
+     "published": "2026-12-17T08:00:38+00:00",
+     "short": false
+    },
+    {
+     "id": "PtgBqZ9QN8o",
+     "title": "That's not the Christmas advice we were expecting...🎅",
+     "published": "2026-12-17T08:00:10+00:00",
+     "short": true
+    },
     {
      "id": "2WKoJW4N-Hk",
      "title": "Romesh's worst segway into Jimmy flirting with Shanthi...👀",
@@ -5535,18 +5547,6 @@
      "title": "Lee Mack: Not Going Out, Would I Lie to You & The 1% Club",
      "published": "2026-12-07T08:00:09+00:00",
      "short": false
-    },
-    {
-     "id": "0F6yzs1gL2g",
-     "title": "Lee Mack's first kiss was NOT a smooth one 😬",
-     "published": "2026-12-07T00:00:27+00:00",
-     "short": true
-    },
-    {
-     "id": "RjRKrZ34s90",
-     "title": "Saoirse-Monica Jackson is related to WHO? 😂",
-     "published": "2026-12-06T08:00:01+00:00",
-     "short": true
     }
    ]
   },
