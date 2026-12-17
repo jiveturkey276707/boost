@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:54:05+00:00",
+ "updated": "2026-12-17T21:47:21+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -102,6 +102,12 @@
    "title": "Ali Siddiq",
    "videos": [
     {
+     "id": "Uav6FGo2WJU",
+     "title": "Fighting My Son | Ali Siddiq Stand Up Comedy",
+     "published": "2026-12-17T19:00:13+00:00",
+     "short": false
+    },
+    {
      "id": "QUibJGf0kLg",
      "title": "Dog Surgery is $$$$$ | Ali Siddiq: The Dog | Stand Up Comedy",
      "published": "2026-12-15T19:00:32+00:00",
@@ -184,12 +190,6 @@
      "title": "I can't believe they actually tried to do this... 🤯 | Ali Siddiq Stand Up Comedy",
      "published": "2026-11-26T16:00:11+00:00",
      "short": true
-    },
-    {
-     "id": "utJopbL6AKk",
-     "title": "The Quincy Altercations | Ali Siddiq Stand Up Comedy",
-     "published": "2026-11-24T23:30:37+00:00",
-     "short": false
     }
    ]
   },
@@ -390,6 +390,18 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "hr1Lvm3-lnU",
+     "title": "MobLand's Frankie Fell for EVERY Trick & Comment Section Tough Guys Get Exposed 😭",
+     "published": "2026-12-17T21:08:29+00:00",
+     "short": false
+    },
+    {
+     "id": "I5bO3rHvDeo",
+     "title": "Evolving after high school",
+     "published": "2026-12-17T20:00:03+00:00",
+     "short": true
+    },
+    {
      "id": "692k5mIV7y0",
      "title": "I got andropause y'all",
      "published": "2026-12-17T17:02:35+00:00",
@@ -465,18 +477,6 @@
      "id": "fTynkf3GFes",
      "title": "Tony Baker Ready to DIE for Kev… But Doesn’t Know His Aunt’s Name 💀 Bald Brothers Talk Loyalty",
      "published": "2026-12-15T15:56:56+00:00",
-     "short": false
-    },
-    {
-     "id": "KjO0l2H2HZ8",
-     "title": "Tony Baker & Kev Ranks Tupac’s Albums and Favorite Songs | Bald Brothers",
-     "published": "2026-12-15T14:00:27+00:00",
-     "short": false
-    },
-    {
-     "id": "ZL5KUkbJ48I",
-     "title": "Andre 3000 Predicted It: How the Source Awards Sparked the South's Takeover 🎤👀",
-     "published": "2026-12-11T23:14:16+00:00",
      "short": false
     }
    ]
@@ -967,7 +967,7 @@
    "videos": [
     {
      "id": "vX8BUxl7VsI",
-     "title": "BYD v Land Rover: just a cheap copy?",
+     "title": "New BYD Ti 7: Why Land Rover is in trouble…",
      "published": "2026-12-17T18:12:21+00:00",
      "short": false
     },
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "XL9IHXIc0ck",
+     "title": "Only the best find their way into Maleah Joi Moon’s vocal Mount Rushmore.",
+     "published": "2026-12-17T19:00:04+00:00",
+     "short": true
+    },
+    {
      "id": "MqbbNJrglZI",
      "title": "Maleah Joi Moon Ranks the 15 Best Holiday R&B Songs of All Time | Re-Rank",
      "published": "2026-12-17T18:00:20+00:00",
@@ -1432,12 +1438,6 @@
      "title": "Yeah, that tracks 🥕Think he got it right? Tap for the full #GOATTALK Short 🐐",
      "published": "2026-12-14T18:10:02+00:00",
      "short": true
-    },
-    {
-     "id": "S5AelSiY5m8",
-     "title": "Fat Joe and Azzy’s father-daughter dynamic is unmatched 😂",
-     "published": "2026-12-14T17:15:59+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "pEm3Cgt5mk0",
+     "title": "The GMA T.50 Is an $8 Million Dream Car",
+     "published": "2026-12-17T19:00:09+00:00",
+     "short": true
+    },
     {
      "id": "HnrU5S1NXT4",
      "title": "The GMA T.50 Is an $8 Million Dream Car",
@@ -1545,12 +1551,6 @@
      "title": "The Pagani Utopia Is a $3.5 Million Hypercar Beauty",
      "published": "2026-12-08T19:00:31+00:00",
      "short": true
-    },
-    {
-     "id": "4zS6_2UoWdY",
-     "title": "Pagani Utopia Review: $3.5 Million Hypercar Beauty",
-     "published": "2026-12-08T16:55:12+00:00",
-     "short": false
     }
    ]
   },
@@ -2519,6 +2519,12 @@
    "title": "Good Mythical Morning",
    "videos": [
     {
+     "id": "TVfs0F9RoOo",
+     "title": "#ad Dr. Rick helps Rhett & Link un-become their parents, one schooner at a time #DrRick #Progressive",
+     "published": "2026-12-17T20:00:34+00:00",
+     "short": true
+    },
+    {
      "id": "HWAOLszx9x0",
      "title": "Does Link Eat Like A 5 Year Old?",
      "published": "2026-12-17T11:00:39+00:00",
@@ -2601,12 +2607,6 @@
      "title": "Link must be Scottish",
      "published": "2026-12-08T18:00:30+00:00",
      "short": true
-    },
-    {
-     "id": "0pECIR69bQM",
-     "title": "We Rank Every U.S. State",
-     "published": "2026-12-08T11:00:07+00:00",
-     "short": false
     }
    ]
   },
@@ -3671,6 +3671,24 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "Q43Lbg1Jyvs",
+     "title": "Trump roasts world leaders at the G20 Summit #ACloserLook",
+     "published": "2026-12-17T21:11:29+00:00",
+     "short": true
+    },
+    {
+     "id": "t-yJ29D170Y",
+     "title": "Justine Lupe on her mom’s preferred grandma nicknames 👵",
+     "published": "2026-12-17T20:34:57+00:00",
+     "short": true
+    },
+    {
+     "id": "v8et3wYPFt8",
+     "title": "Andrew Garfield opens up about his AI usage after working on “Artificial”",
+     "published": "2026-12-17T19:59:20+00:00",
+     "short": true
+    },
+    {
      "id": "kxCAMF3pA3w",
      "title": "Justine Lupe Shares Her Yoga Teacher's Succession Mix-Up and Her Family's Niche Nicknames",
      "published": "2026-12-17T12:00:11+00:00",
@@ -3740,24 +3758,6 @@
      "id": "pkGA3XbAVm0",
      "title": "Tracy Morgan Reveals He's in Love and Shares What He's Not Willing to Do for It",
      "published": "2026-12-16T11:00:26+00:00",
-     "short": false
-    },
-    {
-     "id": "w85AITeV-n8",
-     "title": "Busy Philipps Landed Her Cupertino Role the Same Day She Got Her Brain Tumor Diagnosis",
-     "published": "2026-12-16T11:00:10+00:00",
-     "short": false
-    },
-    {
-     "id": "2vphMJOifoo",
-     "title": "Lutz Gifts Seth a Santa Schwarzenegger Gift Card (in Partnership with Amazon)",
-     "published": "2026-12-16T10:00:21+00:00",
-     "short": false
-    },
-    {
-     "id": "uNKAv_OXw3E",
-     "title": "Trump Says It Was an Honor to Host the \"Greatest World Leaders in the World\"",
-     "published": "2026-12-16T02:00:17+00:00",
      "short": false
     }
    ]
@@ -3863,6 +3863,12 @@
    "title": "Lofi Girl",
    "videos": [
     {
+     "id": "DVFl0xzj8sY",
+     "title": "You better start studying now. 😉",
+     "published": "2026-12-17T20:47:22+00:00",
+     "short": true
+    },
+    {
      "id": "iQEhQF56FwY",
      "title": "CAUGHT YOU! 🫵 #exam #examseason #studytube",
      "published": "2026-12-16T20:52:56+00:00",
@@ -3944,12 +3950,6 @@
      "id": "W5FeihU43oc",
      "title": "oh no... not the flu... i'm devastated... *cough cough* #gta6 #gtavi #lifehack",
      "published": "2026-11-18T17:30:33+00:00",
-     "short": true
-    },
-    {
-     "id": "zOmPF_Z8ZS8",
-     "title": "peak hibernation season #sleep #procrastination #studytube",
-     "published": "2026-11-16T19:51:51+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "wexWoXa1Fjw",
+     "title": "There is nothing heartwarming about kids showing up to c**k-block their parents",
+     "published": "2026-12-17T20:02:25+00:00",
+     "short": true
+    },
+    {
      "id": "tgKWXBvvx3M",
      "title": "Dr. Oz’s PSA is what happens when you do a Jennifer Hudson spirit tunnel with only white people",
      "published": "2026-12-17T18:02:30+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Jon Stewart and The News Team on AOC's Senate Run, Lobster Salad-Gate & the AI Race | The Daily Show",
      "published": "2026-12-12T14:00:35+00:00",
      "short": false
-    },
-    {
-     "id": "eJi4d7nJSOk",
-     "title": "This holiday season, give your family the gift of luxury: a full tank of gas #DailyShow #Christmas",
-     "published": "2026-12-11T22:30:32+00:00",
-     "short": true
     }
    ]
   },
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "zvIk3YNNNME",
+     "title": "Trevor Noah Learns to Say Mohammed | Abdul El-Sayed",
+     "published": "2026-12-17T20:00:01+00:00",
+     "short": true
+    },
+    {
      "id": "PFlvJ90mCko",
      "title": "Abdul El-Sayed: Giving You a Fair Life",
      "published": "2026-12-17T15:00:09+00:00",
@@ -5924,12 +5930,6 @@
      "id": "Eh-zQdGcPtQ",
      "title": "Riding a Street Sweeper to The Daily Show!",
      "published": "2026-12-12T00:00:17+00:00",
-     "short": true
-    },
-    {
-     "id": "MUYCQffMWvI",
-     "title": "Why Sinking Islands Aren't As Sad As They Seem",
-     "published": "2026-12-11T20:00:04+00:00",
      "short": true
     }
    ]
