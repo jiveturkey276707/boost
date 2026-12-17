@@ -1,10 +1,16 @@
 {
- "updated": "2026-12-17T15:49:18+00:00",
+ "updated": "2026-12-17T18:54:05+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
    "title": "Abraham-Hicks Publications",
    "videos": [
+    {
+     "id": "McNusRTVH5c",
+     "title": "Every day is like a new year with possibilities for new joyful attraction! #AbrahamHicks #joyful",
+     "published": "2026-12-17T17:33:09+00:00",
+     "short": true
+    },
     {
      "id": "52SdSnPOjcU",
      "title": "\"Tell the stories about what you want to come to you.\" - Abraham NOW Online Broadcast, Aug. 19, 2026",
@@ -87,12 +93,6 @@
      "id": "BhyLEfpJjis",
      "title": "Abraham NOW excerpt from November 28, 2020",
      "published": "2020-12-03T14:32:39+00:00",
-     "short": false
-    },
-    {
-     "id": "1Fu4dMZ2szk",
-     "title": "Abraham NOW excerpt from October 31, 2020 regarding US election",
-     "published": "2020-10-31T22:15:17+00:00",
      "short": false
     }
    ]
@@ -390,6 +390,18 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "692k5mIV7y0",
+     "title": "I got andropause y'all",
+     "published": "2026-12-17T17:02:35+00:00",
+     "short": true
+    },
+    {
+     "id": "7InjZY5lOIk",
+     "title": "KevOnStage & Tony Baker Prove Sports Fans Are The REAL Nerds 😭 + MobLand Nudity Debate Gets Wild",
+     "published": "2026-12-17T16:42:18+00:00",
+     "short": false
+    },
+    {
      "id": "uiOyXHq08A4",
      "title": "MobLand Season 2 Finale Review: Harry, Eddie & Maeve | Bald Brothers",
      "published": "2026-12-17T14:00:14+00:00",
@@ -466,18 +478,6 @@
      "title": "Andre 3000 Predicted It: How the Source Awards Sparked the South's Takeover 🎤👀",
      "published": "2026-12-11T23:14:16+00:00",
      "short": false
-    },
-    {
-     "id": "Fk9eaoat7cc",
-     "title": "KevOnStage Got a WHOLE Crush On GTA’s Lucia After She Saved Jason 😭🎮",
-     "published": "2026-12-11T02:12:27+00:00",
-     "short": false
-    },
-    {
-     "id": "9Y4kDxisqxU",
-     "title": "Tony's top 10 Tupac songs",
-     "published": "2026-12-10T23:00:20+00:00",
-     "short": true
     }
    ]
   },
@@ -584,7 +584,7 @@
     {
      "id": "B6xRM0YtmD4",
      "title": "Packing Pet Treats and Soap",
-     "published": "2026-12-17T15:14:58+00:00",
+     "published": "2026-12-17T17:38:46+00:00",
      "short": false
     },
     {
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "vX8BUxl7VsI",
+     "title": "BYD v Land Rover: just a cheap copy?",
+     "published": "2026-12-17T18:12:21+00:00",
+     "short": false
+    },
+    {
      "id": "-Bhm690j2tk",
      "title": "920hp Lamborghini Temerario vs 1,604hp Denza Z!",
      "published": "2026-12-16T19:04:13+00:00",
@@ -1048,12 +1054,6 @@
      "title": "Hellcat Redeye v Tuned Corvette & Camaro DRAG RACE",
      "published": "2026-12-05T09:04:38+00:00",
      "short": false
-    },
-    {
-     "id": "nFhu1lkfkso",
-     "title": "Is it game over for legacy manufacturers?",
-     "published": "2026-12-04T19:04:16+00:00",
-     "short": true
     }
    ]
   },
@@ -1350,6 +1350,24 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "MqbbNJrglZI",
+     "title": "Maleah Joi Moon Ranks the 15 Best Holiday R&B Songs of All Time | Re-Rank",
+     "published": "2026-12-17T18:00:20+00:00",
+     "short": false
+    },
+    {
+     "id": "nxzBxelhfDA",
+     "title": "Tyrese brought out the Double R 🏎️🔥 Tank VERZUZ Tyrese",
+     "published": "2026-12-17T17:30:00+00:00",
+     "short": true
+    },
+    {
+     "id": "dACsxu7j-Y0",
+     "title": "Huda Takes a Second to Break Down Her Look",
+     "published": "2026-12-17T16:32:37+00:00",
+     "short": true
+    },
+    {
      "id": "NJanm9TX7AI",
      "title": "Liv and Dom left in a golf cart after Liv put B2A 😭",
      "published": "2026-12-16T21:00:41+00:00",
@@ -1420,24 +1438,6 @@
      "title": "Fat Joe and Azzy’s father-daughter dynamic is unmatched 😂",
      "published": "2026-12-14T17:15:59+00:00",
      "short": true
-    },
-    {
-     "id": "Kl_FY6WHwTo",
-     "title": "Fat Joe And Azzy Milan Go Sneaker Shopping With Complex",
-     "published": "2026-12-14T15:00:27+00:00",
-     "short": false
-    },
-    {
-     "id": "oYOM79i7ndY",
-     "title": "Such a special moment 🥹",
-     "published": "2026-12-13T17:00:18+00:00",
-     "short": true
-    },
-    {
-     "id": "cHaFAf_gMDk",
-     "title": "The dad swag is forever 🔥Rocky’s AWGE show featured male models pushing strollers...",
-     "published": "2026-12-13T15:00:24+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "HnrU5S1NXT4",
+     "title": "The GMA T.50 Is an $8 Million Dream Car",
+     "published": "2026-12-17T16:55:30+00:00",
+     "short": false
+    },
     {
      "id": "ewpg_osXQZ8",
      "title": "Rivian is Coming After Tesla's FSD",
@@ -1545,12 +1551,6 @@
      "title": "Pagani Utopia Review: $3.5 Million Hypercar Beauty",
      "published": "2026-12-08T16:55:12+00:00",
      "short": false
-    },
-    {
-     "id": "Tt0uYX8dlhU",
-     "title": "McLaren is SUING Gordon Murray!",
-     "published": "2026-12-07T19:05:01+00:00",
-     "short": true
     }
    ]
   },
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "m52HdLB3nqY",
+     "title": "I'm offended.",
+     "published": "2026-12-17T18:04:31+00:00",
+     "short": true
+    },
+    {
      "id": "bjuusDuSlaQ",
      "title": "Lady thinks I'm Hasan Minhaj.",
      "published": "2026-12-16T18:02:40+00:00",
@@ -2216,12 +2222,6 @@
      "id": "B9E9JU4fbKo",
      "title": "Some of my favorite people are religious",
      "published": "2026-12-02T21:19:52+00:00",
-     "short": true
-    },
-    {
-     "id": "RL4ooVe45hc",
-     "title": "Uhntss Uhntss",
-     "published": "2026-12-01T17:11:22+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "LfKMpYLy2lg",
+     "title": "What to Do When Your Content Gets Low Views",
+     "published": "2026-12-17T18:15:49+00:00",
+     "short": true
+    },
+    {
      "id": "O_PHcRgBa28",
      "title": "This Is the Easiest Era to Build a Business and You're Wasting It",
      "published": "2026-12-17T15:13:43+00:00",
@@ -2504,12 +2510,6 @@
      "id": "GfKQcUqJVbI",
      "title": "How to Deal With a Bossy Coworker Without Starting a Fight",
      "published": "2026-12-11T02:00:26+00:00",
-     "short": true
-    },
-    {
-     "id": "zQndVhDQnc8",
-     "title": "When to Reinvest Profits in Your Small Business",
-     "published": "2026-12-10T18:38:00+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "ic9ccydJdpg",
+     "title": "Kev On Real Estate",
+     "published": "2026-12-17T18:06:51+00:00",
+     "short": true
+    },
+    {
      "id": "W8MNBvMw-tQ",
      "title": "Only in Atlanta can you get baptized down at the Juicy Crab!",
      "published": "2026-12-17T09:47:38+00:00",
@@ -3560,12 +3566,6 @@
      "id": "7mbdqvstYFY",
      "title": "You packed all these suitcases for a day trip?!Watch “The Airport” 🆓 on Tubi.",
      "published": "2026-12-14T16:53:56+00:00",
-     "short": true
-    },
-    {
-     "id": "7lb0SLKPoNU",
-     "title": "Ava DuVernay gave me a pretty nice compliment.",
-     "published": "2026-12-14T04:56:46+00:00",
      "short": true
     }
    ]
@@ -4055,6 +4055,12 @@
    "title": "Marc Maron",
    "videos": [
     {
+     "id": "h9Ezdh8JFNU",
+     "title": "Will Ferrell is the funniest person alive. AND he's on my pod, full ep on YouTube now!",
+     "published": "2026-12-17T16:00:38+00:00",
+     "short": true
+    },
+    {
      "id": "FK_AxWz5oto",
      "title": "Will Ferrell on SNL, Anchorman, Old School & The Art of Being Funny | WTF with Marc Maron",
      "published": "2026-12-16T16:00:07+00:00",
@@ -4136,12 +4142,6 @@
      "id": "_V11ItjnUvs",
      "title": "Not cut out for kids. @HarlandHighwayPodcast #kids #nokids #podcastclips",
      "published": "2026-11-21T19:51:12+00:00",
-     "short": true
-    },
-    {
-     "id": "Dtna_8pySzc",
-     "title": "Don’t prepare. From Thinky Pain (2013). #standupcomedy #preparation  #comedyshorts",
-     "published": "2026-11-17T22:46:17+00:00",
      "short": true
     }
    ]
@@ -4391,6 +4391,18 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "dttCuG4TJ5Q",
+     "title": "Ryan Hamilton: I Wish I Knew",
+     "published": "2026-12-17T16:00:13+00:00",
+     "short": false
+    },
+    {
+     "id": "44cb6SK2To8",
+     "title": "What should a person do with their life? 😂",
+     "published": "2026-12-17T15:45:13+00:00",
+     "short": true
+    },
+    {
      "id": "ipJyvd5p_fE",
      "title": "Blake Griffin's 2012 Team USA & Kobe Story",
      "published": "2026-12-16T16:00:28+00:00",
@@ -4467,18 +4479,6 @@
      "title": "Bobby Lee's Comedy Police",
      "published": "2026-12-06T16:00:00+00:00",
      "short": true
-    },
-    {
-     "id": "dfnL0QdRtOY",
-     "title": "Judd Apatow on Larry David",
-     "published": "2026-12-04T16:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "NvphU9v737E",
-     "title": "How Pete Holmes Handled a Youtube Heckler",
-     "published": "2026-12-03T16:00:13+00:00",
-     "short": false
     }
    ]
   },
@@ -4486,6 +4486,18 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "vpVbD0sB_h4",
+     "title": "Get your story straight Jana #JohnEarly",
+     "published": "2026-12-17T18:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "LkyYy9Vj-Pg",
+     "title": "All new season, all new body, same old Bert. #FreeBert",
+     "published": "2026-12-17T16:00:00+00:00",
+     "short": true
+    },
     {
      "id": "hWOivi6ZJZY",
      "title": "but for real, back it up #NaomiEkperigin",
@@ -4562,18 +4574,6 @@
      "id": "LGIRR2uiCUc",
      "title": "a real team player #RickyGervais",
      "published": "2026-12-11T16:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "GD_oe0WmH-Y",
-     "title": "Good ol’ fashioned tri-state resentment #ThePeteDavidsonShow",
-     "published": "2026-12-11T14:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "O5JwYM68KcE",
-     "title": "30 years. 40 countries. 10 specials. 1 Fluffy. #GabrielIglesias #LoneStarFluffy",
-     "published": "2026-12-10T16:00:00+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "tgKWXBvvx3M",
+     "title": "Dr. Oz’s PSA is what happens when you do a Jennifer Hudson spirit tunnel with only white people",
+     "published": "2026-12-17T18:02:30+00:00",
+     "short": true
+    },
+    {
      "id": "mG_j87kTPM0",
      "title": "First AI actress Tilly Norwood gets her own film, now she’s banging WALL-E?",
      "published": "2026-12-16T20:00:31+00:00",
@@ -5349,12 +5355,6 @@
      "title": "This holiday season, give your family the gift of luxury: a full tank of gas #DailyShow #Christmas",
      "published": "2026-12-11T22:30:32+00:00",
      "short": true
-    },
-    {
-     "id": "EZP1OperVmI",
-     "title": "John Wayne, aka Michael Kosta, explains the importance of renaming everything after John Wayne",
-     "published": "2026-12-11T19:00:32+00:00",
-     "short": true
     }
    ]
   },
@@ -5362,6 +5362,12 @@
    "id": "UCGq-a57w-aPwyi3pW7XLiHw",
    "title": "The Diary Of A CEO",
    "videos": [
+    {
+     "id": "S6FEHq0L6a0",
+     "title": "DON'T MAKE THE SAME MISTAKES NEXT YEAR!",
+     "published": "2026-12-17T17:00:37+00:00",
+     "short": true
+    },
     {
      "id": "mdYvVIWqg_8",
      "title": "This 1 Hidden Part Of Your Brain Is The Reason You'll FAIL Your New Year's Goals! | Joe Hudson",
@@ -5445,12 +5451,6 @@
      "title": "WE HAVE 18 MONTHS LEFT...",
      "published": "2026-12-01T15:00:15+00:00",
      "short": true
-    },
-    {
-     "id": "RYn8d5hmKgw",
-     "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
-     "published": "2026-11-30T08:00:29+00:00",
-     "short": false
     }
    ]
   },
