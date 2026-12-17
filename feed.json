@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:00:07+00:00",
+ "updated": "2026-12-17T15:49:18+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,12 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "uiOyXHq08A4",
+     "title": "MobLand Season 2 Finale Review: Harry, Eddie & Maeve | Bald Brothers",
+     "published": "2026-12-17T14:00:14+00:00",
+     "short": false
+    },
+    {
      "id": "Ow1uPXiWx-o",
      "title": "KevOnStage & Tony Baker Break Down Why Chappelle's Rick James & Prince Sketches Are PERFECT 🏀😂",
      "published": "2026-12-17T02:17:07+00:00",
@@ -472,12 +478,6 @@
      "title": "Tony's top 10 Tupac songs",
      "published": "2026-12-10T23:00:20+00:00",
      "short": true
-    },
-    {
-     "id": "WKDyZRWdgqU",
-     "title": "GTA Turned Into Office Life 🏢 & Tony Baker Will Give Up The Launch Codes For a Tank Top 😂",
-     "published": "2026-12-10T21:39:38+00:00",
-     "short": false
     }
    ]
   },
@@ -582,6 +582,18 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "B6xRM0YtmD4",
+     "title": "Packing Pet Treats and Soap",
+     "published": "2026-12-17T15:14:58+00:00",
+     "short": false
+    },
+    {
+     "id": "2EtJe2irFTg",
+     "title": "My first video that ever went truly viral…",
+     "published": "2026-12-17T13:27:12+00:00",
+     "short": true
+    },
+    {
      "id": "Ohp8pLLFVfo",
      "title": "Why your chicken is green and gross",
      "published": "2026-12-17T00:52:54+00:00",
@@ -658,18 +670,6 @@
      "title": "Throwback Egg Collections (I Miss This)",
      "published": "2026-12-10T12:29:07+00:00",
      "short": false
-    },
-    {
-     "id": "UaIrnuJX4Dk",
-     "title": "On the Dell family and Trump Accounts (via @pullupspastaandpolitics)",
-     "published": "2026-12-09T14:48:50+00:00",
-     "short": true
-    },
-    {
-     "id": "O7rrV7zMrJ8",
-     "title": "This is the wildest story I’ve heard in a minute 😂",
-     "published": "2026-12-08T14:03:33+00:00",
-     "short": true
     }
    ]
   },
@@ -1062,6 +1062,12 @@
    "title": "Cecilia Blomdahl",
    "videos": [
     {
+     "id": "a0vqLorg8R0",
+     "title": "Living in total darkness on Svalbard",
+     "published": "2026-12-17T15:19:48+00:00",
+     "short": true
+    },
+    {
      "id": "WH98_npHAVc",
      "title": "How We're Doing & the Darkest Days of Polar Night (A Snowstorm Arrives)",
      "published": "2026-12-13T15:00:30+00:00",
@@ -1144,12 +1150,6 @@
      "title": "Strange things have been happening in this old building…",
      "published": "2026-10-31T16:32:27+00:00",
      "short": true
-    },
-    {
-     "id": "rUS16awOnf8",
-     "title": "The Most Haunted Places in Longyearbyen",
-     "published": "2026-10-25T15:00:16+00:00",
-     "short": false
     }
    ]
   },
@@ -1655,8 +1655,14 @@
    "title": "Dr Joe Dispenza",
    "videos": [
     {
+     "id": "mQh2uW00dv8",
+     "title": "She Created Space – and Experienced the Unexpected",
+     "published": "2026-12-17T15:00:36+00:00",
+     "short": false
+    },
+    {
      "id": "-pGobinBpy4",
-     "title": "Exploring the Eight Energy Centers of the Body — Dr Joe Dispenza",
+     "title": "How to Create Coherence in Your Energy Centers — Dr Joe Dispenza",
      "published": "2026-12-15T18:22:39+00:00",
      "short": false
     },
@@ -1737,12 +1743,6 @@
      "title": "Cultivating a Grateful Inner State | Dr Joe Dispenza",
      "published": "2026-11-22T12:24:39+00:00",
      "short": true
-    },
-    {
-     "id": "Uabij5tLurs",
-     "title": "Discovering His Ability to Change",
-     "published": "2026-11-19T15:00:27+00:00",
-     "short": false
     }
    ]
   },
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "O_PHcRgBa28",
+     "title": "This Is the Easiest Era to Build a Business and You're Wasting It",
+     "published": "2026-12-17T15:13:43+00:00",
+     "short": false
+    },
+    {
      "id": "b8rP-sldZ3Q",
      "title": "How often do you actually post content?",
      "published": "2026-12-16T23:00:02+00:00",
@@ -2504,12 +2510,6 @@
      "id": "zQndVhDQnc8",
      "title": "When to Reinvest Profits in Your Small Business",
      "published": "2026-12-10T18:38:00+00:00",
-     "short": true
-    },
-    {
-     "id": "Y1076L_amL8",
-     "title": "Where to Post Content Beyond Instagram and TikTok",
-     "published": "2026-12-09T21:30:18+00:00",
      "short": true
     }
    ]
@@ -2711,6 +2711,12 @@
    "title": "Hasan Minhaj",
    "videos": [
     {
+     "id": "kWfcLcbc5VM",
+     "title": "Why the Hugging Face hack was such a big deal",
+     "published": "2026-12-17T13:23:51+00:00",
+     "short": true
+    },
+    {
      "id": "6vrEiLMP_XQ",
      "title": "How would AI kill us?",
      "published": "2026-12-16T16:54:10+00:00",
@@ -2792,12 +2798,6 @@
      "id": "sIE0JzhCTGY",
      "title": "How evangelicals took over the GOP",
      "published": "2026-12-05T18:46:25+00:00",
-     "short": true
-    },
-    {
-     "id": "pTU7AU38Wgc",
-     "title": "“You can either GIVE up or SHOW up”",
-     "published": "2026-12-04T20:01:52+00:00",
      "short": true
     }
    ]
@@ -4487,6 +4487,12 @@
    "title": "Netflix Is A Joke",
    "videos": [
     {
+     "id": "hWOivi6ZJZY",
+     "title": "but for real, back it up #NaomiEkperigin",
+     "published": "2026-12-17T14:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "NV0adi94crg",
      "title": "Nobody’s better than Snoop #GabrielIglesias",
      "published": "2026-12-16T16:00:00+00:00",
@@ -4568,12 +4574,6 @@
      "id": "O5JwYM68KcE",
      "title": "30 years. 40 countries. 10 specials. 1 Fluffy. #GabrielIglesias #LoneStarFluffy",
      "published": "2026-12-10T16:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "vwnQoSMdHIY",
-     "title": "Ho Ho Ho #MichelleWolf",
-     "published": "2026-12-10T14:00:00+00:00",
      "short": true
     }
    ]
@@ -5075,6 +5075,12 @@
    "title": "Supercar Blondie",
    "videos": [
     {
+     "id": "czH_WKItVoo",
+     "title": "❄️Snow plowing machinery",
+     "published": "2026-12-17T14:07:47+00:00",
+     "short": true
+    },
+    {
      "id": "iz-pFwRTaJM",
      "title": "Please be careful what you wish for this Christmas! 😅",
      "published": "2026-12-15T17:01:03+00:00",
@@ -5156,12 +5162,6 @@
      "id": "srJXQyim-tQ",
      "title": "This or a Jet ski? 😂",
      "published": "2026-11-22T10:00:30+00:00",
-     "short": true
-    },
-    {
-     "id": "DdButavmnhM",
-     "title": "Would You Try This Homemade Cable Cart?! 😳",
-     "published": "2026-11-21T17:00:24+00:00",
      "short": true
     }
    ]
@@ -5843,16 +5843,16 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "PFlvJ90mCko",
+     "title": "Abdul El-Sayed: Giving You a Fair Life",
+     "published": "2026-12-17T15:00:09+00:00",
+     "short": false
+    },
+    {
      "id": "Bwzt7ZphSqQ",
      "title": "The Scottish Trap of \"A Wee Little Drink\" 🍻",
      "published": "2026-12-17T00:00:04+00:00",
      "short": true
-    },
-    {
-     "id": "PFlvJ90mCko",
-     "title": "Abdul El-Sayed: Giving You a Fair Life",
-     "published": "2026-12-16T21:25:22+00:00",
-     "short": false
     },
     {
      "id": "zX5iGP4Dkdc",
