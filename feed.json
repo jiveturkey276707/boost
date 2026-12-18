@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:46:45+00:00",
+ "updated": "2026-12-18T18:56:55+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -870,6 +870,12 @@
    "title": "Calm",
    "videos": [
     {
+     "id": "PW3nT-OJzRU",
+     "title": "In case your brain is loud today, listen to this.",
+     "published": "2026-12-18T18:00:01+00:00",
+     "short": true
+    },
+    {
      "id": "S0whoTCnhFY",
      "title": "My favorite show right now is a fire and nothing else.",
      "published": "2026-12-15T18:00:02+00:00",
@@ -951,12 +957,6 @@
      "id": "dJDeQOc6fRI",
      "title": "Crisp air, cozy plans and one deep breath 🍎",
      "published": "2026-11-12T18:00:01+00:00",
-     "short": true
-    },
-    {
-     "id": "qkWJT-rzIs8",
-     "title": "Adding “take a passeggiata” to my calendar.",
-     "published": "2026-11-07T18:00:00+00:00",
      "short": true
     }
    ]
@@ -1350,6 +1350,18 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "HTshHzfUWnw",
+     "title": "Why 'The Odyssey' is one of the Best Movies of 2026",
+     "published": "2026-12-18T17:00:30+00:00",
+     "short": true
+    },
+    {
+     "id": "qidXuyVafVs",
+     "title": "Why 'Spider-Man: Brand New Day' is one of the Best Movies of 2026",
+     "published": "2026-12-18T16:00:08+00:00",
+     "short": true
+    },
+    {
      "id": "XL9IHXIc0ck",
      "title": "Only the best find their way into Maleah Joi Moon’s vocal Mount Rushmore.",
      "published": "2026-12-17T19:00:04+00:00",
@@ -1425,18 +1437,6 @@
      "id": "bV1ZA4VZKgE",
      "title": "How well do the Kalogeras Sisters REALLY know each other? 👀",
      "published": "2026-12-14T21:00:25+00:00",
-     "short": true
-    },
-    {
-     "id": "NMBn3dpRkEo",
-     "title": "Azzy tried to roast him, but @FatJoe ended up giving a masterclass in Louis Vuitton 😂🔥",
-     "published": "2026-12-14T19:00:31+00:00",
-     "short": true
-    },
-    {
-     "id": "gr3jSp1WYPs",
-     "title": "Yeah, that tracks 🥕Think he got it right? Tap for the full #GOATTALK Short 🐐",
-     "published": "2026-12-14T18:10:02+00:00",
      "short": true
     }
    ]
@@ -1753,7 +1753,7 @@
     {
      "id": "jO7ehXAyX0U",
      "title": "Let's Chat Cruising! - Emma Cruises",
-     "published": "2026-12-18T15:09:19+00:00",
+     "published": "2026-12-18T18:03:48+00:00",
      "short": false
     },
     {
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "_Iut03JIHaw",
+     "title": "Trump supporters.",
+     "published": "2026-12-18T18:15:52+00:00",
+     "short": true
+    },
+    {
      "id": "m52HdLB3nqY",
      "title": "I'm offended.",
      "published": "2026-12-17T18:04:31+00:00",
@@ -2216,12 +2222,6 @@
      "id": "kKNImFr5XOk",
      "title": "Lead is good for you",
      "published": "2026-12-02T21:27:48+00:00",
-     "short": true
-    },
-    {
-     "id": "B9E9JU4fbKo",
-     "title": "Some of my favorite people are religious",
-     "published": "2026-12-02T21:19:52+00:00",
      "short": true
     }
    ]
@@ -2711,6 +2711,12 @@
    "title": "Hasan Minhaj",
    "videos": [
     {
+     "id": "WH-MDl4y5J0",
+     "title": "Will AI stay on the leash?",
+     "published": "2026-12-18T15:53:00+00:00",
+     "short": true
+    },
+    {
      "id": "mCF_7KBWqRM",
      "title": "Why is a hyperbolic trend in AI so dangerous?",
      "published": "2026-12-18T13:40:19+00:00",
@@ -2792,12 +2798,6 @@
      "id": "5qWK4JVZi3I",
      "title": "What Democrats can do now",
      "published": "2026-12-08T14:06:05+00:00",
-     "short": true
-    },
-    {
-     "id": "XbBCE-wWDEQ",
-     "title": "The Republicans used to be TO THE LEFT of today’s Democrats",
-     "published": "2026-12-07T14:34:23+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,24 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "taWdwz4n2UE",
+     "title": "A Workplace Comedy, Real Comedians Challenge Show, and What’s Good? Are ALL NOW STREAMING 🆓 ON TUBI.",
+     "published": "2026-12-18T16:20:47+00:00",
+     "short": true
+    },
+    {
+     "id": "BP4yWn02mdM",
+     "title": "Nobody should be eating alone.",
+     "published": "2026-12-18T15:49:35+00:00",
+     "short": true
+    },
+    {
+     "id": "t54Z5pUffQc",
+     "title": "You can’t just let people say you look like Liberty Biberty",
+     "published": "2026-12-18T15:45:44+00:00",
+     "short": true
+    },
+    {
      "id": "Q5ZXjvqSP2I",
      "title": "Does KevOnStage start his shows on time?",
      "published": "2026-12-18T03:46:39+00:00",
@@ -3548,24 +3566,6 @@
      "id": "RSeHdHbVD88",
      "title": "If my wife don’t do nothing else gone mess the name of a TV show up. 😂😂😂",
      "published": "2026-12-16T02:18:30+00:00",
-     "short": true
-    },
-    {
-     "id": "G9K3IMzJGj4",
-     "title": "Who remembers the Kevonstage theme song? 😂😂😂",
-     "published": "2026-12-15T15:44:34+00:00",
-     "short": true
-    },
-    {
-     "id": "j19pW_vHYg4",
-     "title": "Did Jesus have a loctician or was he freeform?",
-     "published": "2026-12-14T23:04:05+00:00",
-     "short": true
-    },
-    {
-     "id": "5TzKs_a9iE0",
-     "title": "Big shout outs and congratulations to Lex P & Drea Nicole for signing with CAA this is huge!",
-     "published": "2026-12-14T23:01:33+00:00",
      "short": true
     }
    ]
@@ -4055,6 +4055,12 @@
    "title": "Marc Maron",
    "videos": [
     {
+     "id": "NmVGrE21PdY",
+     "title": "Will Ferrell on Steve Martin, from his ep of WTF out now on YouTube",
+     "published": "2026-12-18T16:00:17+00:00",
+     "short": true
+    },
+    {
      "id": "h9Ezdh8JFNU",
      "title": "Will Ferrell is the funniest person alive. AND he's on my pod, full ep on YouTube now!",
      "published": "2026-12-17T16:00:38+00:00",
@@ -4137,12 +4143,6 @@
      "title": "All Gene Wilder. @TheAdamFriedlandShow #samkinison #genewilder #youngfrankenstein",
      "published": "2026-11-24T20:29:40+00:00",
      "short": true
-    },
-    {
-     "id": "_V11ItjnUvs",
-     "title": "Not cut out for kids. @HarlandHighwayPodcast #kids #nokids #podcastclips",
-     "published": "2026-11-21T19:51:12+00:00",
-     "short": true
     }
    ]
   },
@@ -4150,6 +4150,12 @@
    "id": "UCAgD0g88yjBGT9R-GRBglHA",
    "title": "Michelle Wolf",
    "videos": [
+    {
+     "id": "HrZJttojJAE",
+     "title": "Only a dad would have time for this. And this shirt is not clean.  #comedy #mom #jensen #spy",
+     "published": "2026-12-18T17:04:26+00:00",
+     "short": true
+    },
     {
      "id": "TYKA6sU_zHI",
      "title": "Couple quick jokes about some of the silly stuff. We’re here to have fun.",
@@ -4232,12 +4238,6 @@
      "id": "E5PiMJvEh1A",
      "title": "Just a few Kim Kardashian roast jokes. My new special is up now on my channel, go give it a watch!",
      "published": "2026-11-17T18:02:15+00:00",
-     "short": true
-    },
-    {
-     "id": "ZbZfE5MyfBs",
-     "title": "Paper straws are worse than climate change #michellewolf #standup #comedy",
-     "published": "2026-11-16T21:41:06+00:00",
      "short": true
     }
    ]
@@ -4391,6 +4391,12 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "Ve9tocAmbUk",
+     "title": "Seth Meyers on SNL commercial parodies",
+     "published": "2026-12-18T16:00:27+00:00",
+     "short": true
+    },
+    {
      "id": "dttCuG4TJ5Q",
      "title": "Ryan Hamilton: I Wish I Knew",
      "published": "2026-12-17T16:00:13+00:00",
@@ -4473,12 +4479,6 @@
      "title": "Pete Holmes on Fawning",
      "published": "2026-12-07T16:00:01+00:00",
      "short": false
-    },
-    {
-     "id": "fFrIzerYrA8",
-     "title": "Bobby Lee's Comedy Police",
-     "published": "2026-12-06T16:00:00+00:00",
-     "short": true
     }
    ]
   },
@@ -4486,6 +4486,12 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "G5gbDNt-vfE",
+     "title": "maybe next year #JerrySeinfeld",
+     "published": "2026-12-18T16:00:00+00:00",
+     "short": true
+    },
     {
      "id": "dlZpmpV9oD4",
      "title": "RZA tells Pete what Wu-Tang really means #thePeteDavidsonShow",
@@ -4568,12 +4574,6 @@
      "id": "vWeuAcH_W-k",
      "title": "like babies #RonnyChieng",
      "published": "2026-12-12T16:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "CKMj9-vmToo",
-     "title": "Steven Spielberg was an uncredited Second Unit Director on The Goonies #ThePeteDavidsonShow",
-     "published": "2026-12-12T14:00:00+00:00",
      "short": true
     }
    ]
@@ -5075,6 +5075,12 @@
    "title": "Supercar Blondie",
    "videos": [
     {
+     "id": "i9V3ypWMgYc",
+     "title": "He took 'RC CAR' way to literal! 👀",
+     "published": "2026-12-18T17:41:49+00:00",
+     "short": true
+    },
+    {
      "id": "czH_WKItVoo",
      "title": "❄️Snow plowing machinery",
      "published": "2026-12-17T14:07:47+00:00",
@@ -5156,12 +5162,6 @@
      "id": "j-s2rY1D3gE",
      "title": "Gas Powered Kids Car! 👀",
      "published": "2026-11-22T17:00:40+00:00",
-     "short": true
-    },
-    {
-     "id": "srJXQyim-tQ",
-     "title": "This or a Jet ski? 😂",
-     "published": "2026-11-22T10:00:30+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "txaTLLWIZLg",
+     "title": "Comedian Chloe Radcliffe on why she chooses to embrace her birthmark rather than shrink behind it",
+     "published": "2026-12-18T16:02:14+00:00",
+     "short": true
+    },
+    {
      "id": "qkhuW9Xx9fc",
      "title": "The Best of Desi Lydic at the Desk in 2026 | The Daily Show",
      "published": "2026-12-18T14:00:01+00:00",
@@ -5348,12 +5354,6 @@
      "id": "PUzQIKHAYFw",
      "title": "Forgotten superheroes and sharp knives near children’s hands? RFK Jr.’s cooking show has everything!",
      "published": "2026-12-12T19:00:09+00:00",
-     "short": true
-    },
-    {
-     "id": "Je3wY8xoqN4",
-     "title": "Jensen Huang is just a simple guy, making simple, deadly AI computers #DailyShow #JensenHuang",
-     "published": "2026-12-12T16:00:23+00:00",
      "short": true
     }
    ]
@@ -5459,6 +5459,12 @@
    "title": "The Romesh Ranganathan Show",
    "videos": [
     {
+     "id": "xhAPjhyr_R0",
+     "title": "Jimmy Carr unveils the dark origin story for most comedians.",
+     "published": "2026-12-18T17:00:07+00:00",
+     "short": true
+    },
+    {
      "id": "aFVwg8u2_y8",
      "title": "Who did Rom give detention to at school?",
      "published": "2026-12-18T08:00:24+00:00",
@@ -5540,12 +5546,6 @@
      "id": "U5eHI_fqgKo",
      "title": "Everyone Loves… Lee Mack? 🇺🇸",
      "published": "2026-12-09T08:00:14+00:00",
-     "short": true
-    },
-    {
-     "id": "Zrny4dM9vPE",
-     "title": "Bluffing, charades and comedians with absolutely no clue 🤥",
-     "published": "2026-12-08T17:00:27+00:00",
      "short": true
     }
    ]
