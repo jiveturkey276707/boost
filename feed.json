@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T03:55:10+00:00",
+ "updated": "2026-12-18T07:12:03+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -1872,7 +1872,7 @@
     },
     {
      "id": "0qMZ5dJzWys",
-     "title": "This is What $13,900,00 Gets You in Thailand",
+     "title": "This is What $13,900,000 Gets You in Thailand",
      "published": "2026-11-28T16:30:16+00:00",
      "short": false
     },
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "kesWzIFAZHY",
+     "title": "What to Look for When Hiring",
+     "published": "2026-12-18T05:46:51+00:00",
+     "short": true
+    },
+    {
      "id": "LfKMpYLy2lg",
      "title": "What to Do When Your Content Gets Low Views",
      "published": "2026-12-17T18:15:49+00:00",
@@ -2505,12 +2511,6 @@
      "title": "Why Now Is the Best Time to Start Creating Content",
      "published": "2026-12-11T16:03:15+00:00",
      "short": false
-    },
-    {
-     "id": "GfKQcUqJVbI",
-     "title": "How to Deal With a Bossy Coworker Without Starting a Fight",
-     "published": "2026-12-11T02:00:26+00:00",
-     "short": true
     }
    ]
   },
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "Q5ZXjvqSP2I",
+     "title": "Does KevOnStage start his shows on time?",
+     "published": "2026-12-18T03:46:39+00:00",
+     "short": true
+    },
+    {
      "id": "plNK0gFp8sw",
      "title": "I got to create a TV show on BET with my friends.  GOD IS GOOD. Check us out on 1/19 at 9:30 EST",
      "published": "2026-12-18T00:30:53+00:00",
@@ -3560,12 +3566,6 @@
      "id": "5TzKs_a9iE0",
      "title": "Big shout outs and congratulations to Lex P & Drea Nicole for signing with CAA this is huge!",
      "published": "2026-12-14T23:01:33+00:00",
-     "short": true
-    },
-    {
-     "id": "gf0OA77qKME",
-     "title": "It’s 2003 and you’re trying to pretend these are your real eyes. 😂😂😂@thatchickangel",
-     "published": "2026-12-14T21:07:19+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,18 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "6zkMFb65VWA",
+     "title": "CORRECTIONS Episode 188: Week of Monday, December 14",
+     "published": "2026-12-18T05:30:21+00:00",
+     "short": false
+    },
+    {
+     "id": "0CYJmVXH5tA",
+     "title": "Seth's Daughter Adelaide Meyers Sings Her Favorite Christmas Song",
+     "published": "2026-12-18T04:32:12+00:00",
+     "short": false
+    },
+    {
      "id": "CZyndOsrJ9M",
      "title": "Trump vetoes an Epstein files bill 🤯 #ACloserLook",
      "published": "2026-12-18T03:33:17+00:00",
@@ -3747,18 +3759,6 @@
      "title": "Trump Melts Down, Falls Asleep and Charges for Water at Embarrassing G20 Summit: A Closer Look",
      "published": "2026-12-17T02:00:24+00:00",
      "short": false
-    },
-    {
-     "id": "B3jN1sehBmg",
-     "title": "Justine Lupe shares how her role in \"Succession\" comes up in her everyday life 🧘‍♀️",
-     "published": "2026-12-17T01:41:25+00:00",
-     "short": true
-    },
-    {
-     "id": "Ymn8BtfqHL0",
-     "title": "Andrew Garfield discusses how “Artificial” explores the people who have shaped the development of AI",
-     "published": "2026-12-17T01:09:55+00:00",
-     "short": true
     }
    ]
   },
@@ -5651,6 +5651,12 @@
    "title": "Tony Baker",
    "videos": [
     {
+     "id": "7toW8RXty-0",
+     "title": "Tony Is Playing UFC 5",
+     "published": "2026-12-18T07:08:53+00:00",
+     "short": false
+    },
+    {
      "id": "cxHbwBqXWAg",
      "title": "Tony Baker \"Real Comedians Of Social Media\" Tour set.  2018",
      "published": "2026-12-16T20:19:38+00:00",
@@ -5732,12 +5738,6 @@
      "id": "VryDzh9a7Pw",
      "title": "Tony Is Playing GTA VI",
      "published": "2026-11-25T10:02:27+00:00",
-     "short": false
-    },
-    {
-     "id": "MQzjN5UIubE",
-     "title": "Tony Is Playing GTA VI",
-     "published": "2026-11-24T10:29:39+00:00",
      "short": false
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "QpCL-q-lReA",
+     "title": "Why Abdul El-Sayed Is Swearing In on This Quran",
+     "published": "2026-12-18T05:00:39+00:00",
+     "short": true
+    },
+    {
      "id": "zvIk3YNNNME",
      "title": "Trevor Noah Learns to Say Mohammed | Abdul El-Sayed",
      "published": "2026-12-17T20:00:01+00:00",
@@ -5924,12 +5930,6 @@
      "id": "2k7gCWHASbQ",
      "title": "Johnny Harris: How High-Control Is a Religion?",
      "published": "2026-12-12T20:00:27+00:00",
-     "short": true
-    },
-    {
-     "id": "Eh-zQdGcPtQ",
-     "title": "Riding a Street Sweeper to The Daily Show!",
-     "published": "2026-12-12T00:00:17+00:00",
      "short": true
     }
    ]
