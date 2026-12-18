@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:55:35+00:00",
+ "updated": "2026-12-18T13:01:41+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -2519,6 +2519,12 @@
    "title": "Good Mythical Morning",
    "videos": [
     {
+     "id": "JDFkGPZeWJ8",
+     "title": "How Unpopular Are Our Food Opinions?",
+     "published": "2026-12-18T11:00:15+00:00",
+     "short": false
+    },
+    {
      "id": "TVfs0F9RoOo",
      "title": "#ad Dr. Rick helps Rhett & Link un-become their parents, one schooner at a time #DrRick #Progressive",
      "published": "2026-12-17T20:00:34+00:00",
@@ -2601,12 +2607,6 @@
      "title": "Who Makes The Best Snack Cake? (Little Debbie vs Hostess)",
      "published": "2026-12-09T11:00:00+00:00",
      "short": false
-    },
-    {
-     "id": "41ZziwxSjoM",
-     "title": "Link must be Scottish",
-     "published": "2026-12-08T18:00:30+00:00",
-     "short": true
     }
    ]
   },
@@ -3671,6 +3671,30 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "UNNQcjp3N-E",
+     "title": "Hayley Atwell Dressed Up as Loki Fans to Make Tom Hiddleston Laugh in Much Ado About Nothing",
+     "published": "2026-12-18T12:00:23+00:00",
+     "short": false
+    },
+    {
+     "id": "NR29xEyolZk",
+     "title": "Jason Momoa Shows Off His Subtle Acting Skills, Talks Playing a Clone of Himself in Dune: Part Three",
+     "published": "2026-12-18T11:00:23+00:00",
+     "short": false
+    },
+    {
+     "id": "MMjbgHTffQ0",
+     "title": "Charli xcx Reveals Andy Samberg Had a Stripping Wardrobe Malfunction During SNL's \"Here I Go\" Short",
+     "published": "2026-12-18T11:00:21+00:00",
+     "short": false
+    },
+    {
+     "id": "5RtDEOrsTms",
+     "title": "GrubHub Customers Placed 600,000 Orders of Chicken Parmesan",
+     "published": "2026-12-18T10:00:16+00:00",
+     "short": false
+    },
+    {
      "id": "6zkMFb65VWA",
      "title": "CORRECTIONS Episode 188: Week of Monday, December 14",
      "published": "2026-12-18T05:30:21+00:00",
@@ -3734,30 +3758,6 @@
      "id": "kxCAMF3pA3w",
      "title": "Justine Lupe Shares Her Yoga Teacher's Succession Mix-Up and Her Family's Niche Nicknames",
      "published": "2026-12-17T12:00:11+00:00",
-     "short": false
-    },
-    {
-     "id": "OeiTFLfpvW8",
-     "title": "Andrew Garfield Laughs Off His Fear for the Future of AI, Talks Artificial and Wild Things",
-     "published": "2026-12-17T11:00:06+00:00",
-     "short": false
-    },
-    {
-     "id": "H9Ji5X-e3_s",
-     "title": "Trump Says Iran Wants to Make a Deal to End the War",
-     "published": "2026-12-17T10:00:04+00:00",
-     "short": false
-    },
-    {
-     "id": "LJpOUHhJGKk",
-     "title": "A golden statue of Trump greets world leaders at the G20 Summit #ACloserLook",
-     "published": "2026-12-17T02:20:32+00:00",
-     "short": true
-    },
-    {
-     "id": "ysPUA0JFecs",
-     "title": "Trump Melts Down, Falls Asleep and Charges for Water at Embarrassing G20 Summit: A Closer Look",
-     "published": "2026-12-17T02:00:24+00:00",
      "short": false
     }
    ]
@@ -4883,6 +4883,12 @@
    "title": "Sorted Food",
    "videos": [
     {
+     "id": "EPSxb6oaWrQ",
+     "title": "Pass It On: Fridge Raid LIVE",
+     "published": "2026-12-18T12:00:27+00:00",
+     "short": true
+    },
+    {
      "id": "rR3LUWG-pFQ",
      "title": "Which Christmas Sides Are Worth Making From Scratch? | Sorted Food",
      "published": "2026-12-16T17:00:36+00:00",
@@ -4965,12 +4971,6 @@
      "title": "Fancy a Festive Wine Tasting?",
      "published": "2026-11-30T16:27:25+00:00",
      "short": true
-    },
-    {
-     "id": "uoa1UHcoLpw",
-     "title": "Make a dish combining 3 IMPOSSIBLE tin cans | Tin Can Roulette",
-     "published": "2026-11-29T17:00:14+00:00",
-     "short": false
     }
    ]
   },
@@ -5555,6 +5555,12 @@
    "title": "TheStraightPipes",
    "videos": [
     {
+     "id": "kCrGv_-DhcY",
+     "title": "RIP BMW & MERCEDES! 2027 Audi SQ9 Review",
+     "published": "2026-12-18T13:00:20+00:00",
+     "short": false
+    },
+    {
      "id": "Fj0dmSrjJ3k",
      "title": "BEST NEW BMW! 2027 BMW M2 M xDrive Review",
      "published": "2026-12-15T13:00:20+00:00",
@@ -5637,12 +5643,6 @@
      "title": "2027 Corvette Grand Sport Review",
      "published": "2026-10-30T12:00:22+00:00",
      "short": false
-    },
-    {
-     "id": "qwJFJLSLzzk",
-     "title": "1965 Ford Mustang Review",
-     "published": "2026-10-26T12:00:05+00:00",
-     "short": false
     }
    ]
   },
@@ -5653,7 +5653,7 @@
     {
      "id": "7toW8RXty-0",
      "title": "Tony Is Playing COD",
-     "published": "2026-12-18T07:08:53+00:00",
+     "published": "2026-12-18T10:41:55+00:00",
      "short": false
     },
     {
