@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:06:25+00:00",
+ "updated": "2026-12-18T03:55:10+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,12 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "BLnCAMcn2OE",
+     "title": "KevOnStage's Shower Lives in Another Dimension 😭 The \"Courtesy Pee\" Talk Gets WILD | Bald Brothers",
+     "published": "2026-12-18T03:19:23+00:00",
+     "short": false
+    },
+    {
      "id": "gvpPOQoLaTQ",
      "title": "Tony's toys",
      "published": "2026-12-17T23:00:24+00:00",
@@ -471,12 +477,6 @@
      "id": "4M1bnjP0-TA",
      "title": "Book Ni**@ gets it",
      "published": "2026-12-15T20:00:11+00:00",
-     "short": true
-    },
-    {
-     "id": "BK1C1Hm6NEc",
-     "title": "Lucia holds it down",
-     "published": "2026-12-15T17:00:00+00:00",
      "short": true
     }
    ]
@@ -2526,7 +2526,7 @@
     },
     {
      "id": "HWAOLszx9x0",
-     "title": "Does Link Eat Like A 5 Year Old?",
+     "title": "Rhett vs Link Eating Challenge",
      "published": "2026-12-17T11:00:39+00:00",
      "short": false
     },
@@ -3671,6 +3671,36 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "CZyndOsrJ9M",
+     "title": "Trump vetoes an Epstein files bill 🤯 #ACloserLook",
+     "published": "2026-12-18T03:33:17+00:00",
+     "short": true
+    },
+    {
+     "id": "8CRW3uGuFu0",
+     "title": "Hayley Atwell reveals how much confetti is used during each performance of \"Much Ado About Nothing\"",
+     "published": "2026-12-18T03:08:46+00:00",
+     "short": true
+    },
+    {
+     "id": "SZ84_nOhaGw",
+     "title": "Charli XCX reflects on collaborating with John Cale on their song \"House\" for \"Wuthering Heights\" 🎶",
+     "published": "2026-12-18T02:51:47+00:00",
+     "short": true
+    },
+    {
+     "id": "9jaRDQVGmzU",
+     "title": "Jason Momoa puts his subtle acting skills to the test 👀",
+     "published": "2026-12-18T02:31:44+00:00",
+     "short": true
+    },
+    {
+     "id": "KFHty6pjgI0",
+     "title": "Trump's Epstein Veto Overridden by Congress, Lutnick Grilled Over NVIDIA Scandal: A Closer Look",
+     "published": "2026-12-18T02:00:25+00:00",
+     "short": false
+    },
+    {
      "id": "Q43Lbg1Jyvs",
      "title": "Trump roasts world leaders at the G20 Summit #ACloserLook",
      "published": "2026-12-17T21:11:29+00:00",
@@ -3729,36 +3759,6 @@
      "title": "Andrew Garfield discusses how “Artificial” explores the people who have shaped the development of AI",
      "published": "2026-12-17T01:09:55+00:00",
      "short": true
-    },
-    {
-     "id": "IYpjQw0_FRE",
-     "title": "Gary Gulman reminisces about the Hanukkah gifts he received growing up",
-     "published": "2026-12-16T21:41:21+00:00",
-     "short": true
-    },
-    {
-     "id": "MgQrYuLgmQI",
-     "title": "Busy Philipps reflects on the unexpected news she received the same day she was cast in \"Cupertino\"",
-     "published": "2026-12-16T21:21:56+00:00",
-     "short": true
-    },
-    {
-     "id": "eJdDKV1Ce9Q",
-     "title": "Tracy Morgan reveals his favorite movies to watch around Christmas time 🎄",
-     "published": "2026-12-16T20:31:10+00:00",
-     "short": true
-    },
-    {
-     "id": "K8X9R9rkXmQ",
-     "title": "Gary Gulman Shares the Lonely Tree Book Series He Wrote in Second Grade, Talks Grandiloquent Special",
-     "published": "2026-12-16T12:00:20+00:00",
-     "short": false
-    },
-    {
-     "id": "pkGA3XbAVm0",
-     "title": "Tracy Morgan Reveals He's in Love and Shares What He's Not Willing to Do for It",
-     "published": "2026-12-16T11:00:26+00:00",
-     "short": false
     }
    ]
   },
