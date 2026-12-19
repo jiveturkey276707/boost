@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:49:10+00:00",
+ "updated": "2026-12-19T23:52:09+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "JfUCW_uTh7s",
+     "title": "Come on BMW... We can do better than this!",
+     "published": "2026-12-19T19:04:12+00:00",
+     "short": true
+    },
+    {
      "id": "W0VnIjQmscw",
      "title": "The new BMW 3 Series is a sports car killer",
      "published": "2026-12-19T09:04:06+00:00",
@@ -1047,12 +1053,6 @@
      "id": "2YJWlXuLIUo",
      "title": "Lambo fans didn't see this one coming...",
      "published": "2026-12-06T19:04:38+00:00",
-     "short": true
-    },
-    {
-     "id": "TjBjQDteVa0",
-     "title": "Ferrari SF90 XX vs Xiaomi SU7 Ultra!",
-     "published": "2026-12-05T19:04:17+00:00",
      "short": true
     }
    ]
@@ -1350,6 +1350,18 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "il4osmcsbt4",
+     "title": "Fashion’s image architect Law Roach, approves this message 😭We asked @luxurylaw fashion trends he...",
+     "published": "2026-12-19T21:00:31+00:00",
+     "short": true
+    },
+    {
+     "id": "4LuzHT6PzwU",
+     "title": "'Obsession' star Inde Navarrette gave us her Hear Me Out and she had some...interesting choices⁣⁣",
+     "published": "2026-12-19T19:00:17+00:00",
+     "short": true
+    },
+    {
      "id": "Ax6uqx_mkzI",
      "title": "Why 'Resident Evil' is one of the Best Movies of 2026",
      "published": "2026-12-19T17:00:35+00:00",
@@ -1426,18 +1438,6 @@
      "title": "Complex Ranks the 10 Best Movies of 2026",
      "published": "2026-12-16T17:00:20+00:00",
      "short": false
-    },
-    {
-     "id": "6ZgI6zqRH4c",
-     "title": "Naomi Osaka in @robertwun  for the 2026 Met Gala",
-     "published": "2026-12-15T21:00:39+00:00",
-     "short": true
-    },
-    {
-     "id": "FAQRD42MrXM",
-     "title": "The Air Jordan 41 is officially here 👀How are we feeling about the new Jumpman silhouette?",
-     "published": "2026-12-15T19:30:05+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "1IhVEkCTrlg",
+     "title": "Here's My Take on The Bull Market Report",
+     "published": "2026-12-19T19:00:04+00:00",
+     "short": true
+    },
     {
      "id": "y1EuC5udYi8",
      "title": "Audi Is Leaving The US Market?",
@@ -1545,12 +1551,6 @@
      "title": "The Mercedes-Benz 190E Evo II Is a Crazy $400,000 Super Sedan",
      "published": "2026-12-10T19:00:00+00:00",
      "short": true
-    },
-    {
-     "id": "2vkZBtqjTdo",
-     "title": "The Mercedes-Benz 190E Evo II Is a Crazy $400,000 Super Sedan",
-     "published": "2026-12-10T16:55:38+00:00",
-     "short": false
     }
    ]
   },
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "aVg_GZS43us",
+     "title": "I come back to this video when I lose hope...",
+     "published": "2026-12-19T20:00:25+00:00",
+     "short": true
+    },
+    {
      "id": "WD7UOla-a2E",
      "title": "STOP keeping score...",
      "published": "2026-12-19T17:53:51+00:00",
@@ -2504,12 +2510,6 @@
      "id": "rQaJ0BQoecY",
      "title": "How to Use ChatGPT to Spot Social Media Trends",
      "published": "2026-12-11T21:30:27+00:00",
-     "short": true
-    },
-    {
-     "id": "djzgncjYaBE",
-     "title": "Why You’re Afraid to Post on Social Media",
-     "published": "2026-12-11T20:19:18+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "TUJ9CchstrY",
+     "title": "I went to the movies today. There were no original movies being marketed. 😔",
+     "published": "2026-12-19T22:01:55+00:00",
+     "short": true
+    },
+    {
      "id": "O0gslZrff8k",
      "title": "There is no shower door! I WANT A FULL SHOWER DOOR!!",
      "published": "2026-12-19T16:12:00+00:00",
@@ -3560,12 +3566,6 @@
      "id": "2kEgkAi0C8g",
      "title": "Now this is just crazy!! 😂😂😂😂",
      "published": "2026-12-16T21:42:14+00:00",
-     "short": true
-    },
-    {
-     "id": "drHx2m6nXoU",
-     "title": "Apparently I don’t know how to use my microwave.",
-     "published": "2026-12-16T21:40:17+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "q_EJUr7asHo",
+     "title": "Charli XCX recounts recounts working on the SNL Digital Short \"Here I Go\" with Andy Samberg 🤭",
+     "published": "2026-12-19T18:45:19+00:00",
+     "short": true
+    },
+    {
      "id": "CvKH93-Pygg",
      "title": "Chris Evans and Seth test out his Captain America action figure",
      "published": "2026-12-18T22:10:20+00:00",
@@ -3752,12 +3758,6 @@
      "id": "CZyndOsrJ9M",
      "title": "Trump vetoes an Epstein files bill 🤯 #ACloserLook",
      "published": "2026-12-18T03:33:17+00:00",
-     "short": true
-    },
-    {
-     "id": "8CRW3uGuFu0",
-     "title": "Hayley Atwell reveals how much confetti is used during each performance of \"Much Ado About Nothing\"",
-     "published": "2026-12-18T03:08:46+00:00",
      "short": true
     }
    ]
@@ -4392,7 +4392,7 @@
    "videos": [
     {
      "id": "iBIengJoHx0",
-     "title": "Blake Griffin: Failure is Data, Not an Identity",
+     "title": "Blake Griffin on the Lob City Clippers",
      "published": "2026-12-19T16:00:01+00:00",
      "short": false
     },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "3wmxJgIHV10",
+     "title": "Cindy Cohn explains how regulating AI could backfire by handing even more power to tech giants",
+     "published": "2026-12-19T19:02:08+00:00",
+     "short": true
+    },
+    {
      "id": "av2-Acjb6uw",
      "title": "With Free Speech Plus, you can say (almost) anything you want about Trump!",
      "published": "2026-12-19T16:02:14+00:00",
@@ -5348,12 +5354,6 @@
      "id": "pklFzxqZRxk",
      "title": "Nothing says “Christmas” like a dried cow anus advent calendar!",
      "published": "2026-12-14T16:00:12+00:00",
-     "short": true
-    },
-    {
-     "id": "Gc5e6AN8bLM",
-     "title": "Emmy Award-winning actor Stephen Root on why “Grand Theft Auto VI” is such a global phenomenon",
-     "published": "2026-12-13T19:00:29+00:00",
      "short": true
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "T6ZdkDn7RQY",
+     "title": "Abdul El-Sayed Explains Why US Healthcare Costs So Much",
+     "published": "2026-12-19T20:00:25+00:00",
+     "short": true
+    },
+    {
      "id": "GMR7Ki7tY4M",
      "title": "You Don’t Actually Own Your Digital Games!",
      "published": "2026-12-19T00:00:16+00:00",
@@ -5925,12 +5931,6 @@
      "title": "The Overton Window Is Always Shifting",
      "published": "2026-12-13T20:00:23+00:00",
      "short": true
-    },
-    {
-     "id": "9iCmWBSlSOY",
-     "title": "Why the World Doesn't Understand South Africa | Trevor Noah",
-     "published": "2026-12-13T16:00:20+00:00",
-     "short": false
     }
    ]
   },
