@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:41:39+00:00",
+ "updated": "2026-12-19T18:49:10+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -487,7 +487,7 @@
    "videos": [
     {
      "id": "agpI2Q9eT-A",
-     "title": "The Big Ball Burger from GTA VI | With Babish",
+     "title": "Recreating The Big Ball Burger from GTA VI | With Babish",
      "published": "2026-12-19T14:00:12+00:00",
      "short": false
     },
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "flVZhUyyTbA",
+     "title": "Farming the weak",
+     "published": "2026-12-19T16:09:13+00:00",
+     "short": true
+    },
+    {
      "id": "P5EaU3ACVM0",
      "title": "Floofy chicken parade!",
      "published": "2026-12-18T14:03:01+00:00",
@@ -663,12 +669,6 @@
      "id": "FQPYEhEu0Y8",
      "title": "First they came for the bonnets…",
      "published": "2026-12-10T15:23:15+00:00",
-     "short": true
-    },
-    {
-     "id": "MsevKvM5XCU",
-     "title": "Found Mantis!",
-     "published": "2026-12-10T13:36:22+00:00",
      "short": true
     }
    ]
@@ -870,6 +870,12 @@
    "title": "Calm",
    "videos": [
     {
+     "id": "ryZjUP2y_dI",
+     "title": "Tell me I’m not the only one with a tower of unread books 📚",
+     "published": "2026-12-19T18:00:01+00:00",
+     "short": true
+    },
+    {
      "id": "PW3nT-OJzRU",
      "title": "In case your brain is loud today, listen to this.",
      "published": "2026-12-18T18:00:01+00:00",
@@ -951,12 +957,6 @@
      "id": "gphg6rw4dV4",
      "title": "May your day have a little shimmer in it ✨",
      "published": "2026-11-14T20:00:01+00:00",
-     "short": true
-    },
-    {
-     "id": "dJDeQOc6fRI",
-     "title": "Crisp air, cozy plans and one deep breath 🍎",
-     "published": "2026-11-12T18:00:01+00:00",
      "short": true
     }
    ]
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "Ax6uqx_mkzI",
+     "title": "Why 'Resident Evil' is one of the Best Movies of 2026",
+     "published": "2026-12-19T17:00:35+00:00",
+     "short": true
+    },
+    {
      "id": "IK02XvXWkiw",
      "title": "Why 'Obsession' is one of the Best Movies of 2026",
      "published": "2026-12-19T15:00:37+00:00",
@@ -1431,12 +1437,6 @@
      "id": "FAQRD42MrXM",
      "title": "The Air Jordan 41 is officially here 👀How are we feeling about the new Jumpman silhouette?",
      "published": "2026-12-15T19:30:05+00:00",
-     "short": true
-    },
-    {
-     "id": "vRoPdc9q8xw",
-     "title": "One song got Fat Joe a crazy sneaker collection and a retirement plan 😂🔥",
-     "published": "2026-12-15T17:00:27+00:00",
      "short": true
     }
    ]
@@ -1751,6 +1751,12 @@
    "title": "Emma Cruises",
    "videos": [
     {
+     "id": "C-VxylIT59A",
+     "title": "I Loved This Cruise… Until Everything Went Wrong",
+     "published": "2026-12-19T15:41:01+00:00",
+     "short": false
+    },
+    {
      "id": "jO7ehXAyX0U",
      "title": "Let's Chat Cruising! - Emma Cruises",
      "published": "2026-12-18T18:03:48+00:00",
@@ -1833,12 +1839,6 @@
      "title": "Live from a River Cruise Lock! 😂😂",
      "published": "2026-10-09T17:05:45+00:00",
      "short": false
-    },
-    {
-     "id": "bK8wv2pXwbQ",
-     "title": "Low River Levels Have Completely Changed my Cruise! - LIVE",
-     "published": "2026-10-02T17:09:53+00:00",
-     "short": false
     }
    ]
   },
@@ -1846,6 +1846,12 @@
    "id": "UCHWbZM3BIGgZksvXegx_h3w",
    "title": "Enes Yilmazer",
    "videos": [
+    {
+     "id": "Q01n5VyTn2Y",
+     "title": "How the World's Wealthiest Dress!",
+     "published": "2026-12-19T16:30:32+00:00",
+     "short": false
+    },
     {
      "id": "S9KPGxD3qvg",
      "title": "What $20,000,000 Gets You in Bangkok, Thailand! (Full of Supercars and Art)",
@@ -1928,12 +1934,6 @@
      "id": "7thvLesCGT0",
      "title": "Cadillac's Unexpected Race car  #shorts",
      "published": "2026-10-30T15:30:22+00:00",
-     "short": true
-    },
-    {
-     "id": "zL3f64jYd4I",
-     "title": "47,870,000 Modern Mansion With Incredible Views",
-     "published": "2026-10-28T15:30:03+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "WD7UOla-a2E",
+     "title": "STOP keeping score...",
+     "published": "2026-12-19T17:53:51+00:00",
+     "short": true
+    },
+    {
      "id": "kesWzIFAZHY",
      "title": "What to Look for When Hiring",
      "published": "2026-12-18T05:46:51+00:00",
@@ -2505,12 +2511,6 @@
      "title": "Why You’re Afraid to Post on Social Media",
      "published": "2026-12-11T20:19:18+00:00",
      "short": true
-    },
-    {
-     "id": "z3TmPxdbs00",
-     "title": "Why Now Is the Best Time to Start Creating Content",
-     "published": "2026-12-11T16:03:15+00:00",
-     "short": false
     }
    ]
   },
@@ -2518,6 +2518,12 @@
    "id": "UC4PooiX37Pld1T8J5SYT-SQ",
    "title": "Good Mythical Morning",
    "videos": [
+    {
+     "id": "l35_ZwjizH4",
+     "title": "Do that and see what happens!",
+     "published": "2026-12-19T17:00:17+00:00",
+     "short": true
+    },
     {
      "id": "JDFkGPZeWJ8",
      "title": "How Unpopular Are Our Food Opinions?",
@@ -2601,12 +2607,6 @@
      "title": "Another one!",
      "published": "2026-12-09T18:00:08+00:00",
      "short": true
-    },
-    {
-     "id": "FKgr7HDuHlI",
-     "title": "Who Makes The Best Snack Cake? (Little Debbie vs Hostess)",
-     "published": "2026-12-09T11:00:00+00:00",
-     "short": false
     }
    ]
   },
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "O0gslZrff8k",
+     "title": "There is no shower door! I WANT A FULL SHOWER DOOR!!",
+     "published": "2026-12-19T16:12:00+00:00",
+     "short": true
+    },
+    {
      "id": "JOF5sH9EI34",
      "title": "Waffles, Pancakes, and French Toast.",
      "published": "2026-12-19T05:14:56+00:00",
@@ -3560,12 +3566,6 @@
      "id": "drHx2m6nXoU",
      "title": "Apparently I don’t know how to use my microwave.",
      "published": "2026-12-16T21:40:17+00:00",
-     "short": true
-    },
-    {
-     "id": "VpX_z2BXEmo",
-     "title": "Toni Braxton was straight up DISRESPECTFUL on “He Wasn’t Man Enough”.",
-     "published": "2026-12-16T16:24:21+00:00",
      "short": true
     }
    ]
@@ -4055,6 +4055,12 @@
    "title": "Marc Maron",
    "videos": [
     {
+     "id": "tCsV6197Y5c",
+     "title": "Andrew Garfield was TERRIFIED when he got Spider Man... full ep on YouTube",
+     "published": "2026-12-19T17:00:10+00:00",
+     "short": true
+    },
+    {
      "id": "tF64x0Xl9DU",
      "title": "Andrew Garfield Went to EXTREME Lengths for His Roles | WTF with Marc Maron",
      "published": "2026-12-19T02:00:20+00:00",
@@ -4136,12 +4142,6 @@
      "id": "k7bSa4fAO9g",
      "title": "Christianity is a racket. From my special “From Bleak to Dark” (2023). #standupcomedy #christians",
      "published": "2026-12-03T21:14:25+00:00",
-     "short": true
-    },
-    {
-     "id": "JOPN6IztuFE",
-     "title": "Museum fatigue. From “Too Real” (2017). #museum #artmuseum #comedyshorts #standupcomedy",
-     "published": "2026-12-01T21:59:16+00:00",
      "short": true
     }
    ]
@@ -4391,6 +4391,12 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "iBIengJoHx0",
+     "title": "Blake Griffin: Failure is Data, Not an Identity",
+     "published": "2026-12-19T16:00:01+00:00",
+     "short": false
+    },
+    {
      "id": "Ve9tocAmbUk",
      "title": "Seth Meyers on SNL commercial parodies",
      "published": "2026-12-18T16:00:27+00:00",
@@ -4473,12 +4479,6 @@
      "title": "Sebastian Maniscalco on Money 💰",
      "published": "2026-12-08T16:00:26+00:00",
      "short": true
-    },
-    {
-     "id": "EuM4_IbF_tY",
-     "title": "Pete Holmes on Fawning",
-     "published": "2026-12-07T16:00:01+00:00",
-     "short": false
     }
    ]
   },
@@ -4486,6 +4486,12 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "jrximyKy16k",
+     "title": "not Gupta DO #HasanMinhaj",
+     "published": "2026-12-19T16:00:00+00:00",
+     "short": true
+    },
     {
      "id": "XeaeAYKlzCc",
      "title": "RZA remembers the greats of Staten Island hip hop #ThePeteDavidsonShow",
@@ -4569,12 +4575,6 @@
      "title": "the softest thing you've heard today #JacquelineNovak",
      "published": "2026-12-13T17:00:00+00:00",
      "short": true
-    },
-    {
-     "id": "BqnRJyCisd8",
-     "title": "“I’m really in the business of shit” - Joe Pantoliano #ThePeteDavidsonShow",
-     "published": "2026-12-13T14:00:00+00:00",
-     "short": true
     }
    ]
   },
@@ -4582,6 +4582,12 @@
    "id": "UCUFgkRb0ZHc4Rpq15VRCICA",
    "title": "Nike",
    "videos": [
+    {
+     "id": "ZYVrFD6pnhI",
+     "title": "Aaliyah Chavez knows nasty always beats nice.",
+     "published": "2026-12-19T16:08:51+00:00",
+     "short": true
+    },
     {
      "id": "5EnJLeyYi64",
      "title": "All Diana Flores wants for Christmas is EVERYTHING.",
@@ -4665,12 +4671,6 @@
      "title": "Diagonale des Fous. No easy miles. #acg",
      "published": "2026-10-24T18:03:10+00:00",
      "short": true
-    },
-    {
-     "id": "6M27kGgxnkg",
-     "title": "A new chapter begins in Philly with open arms and a simple declaration.",
-     "published": "2026-10-22T23:25:02+00:00",
-     "short": true
     }
    ]
   },
@@ -4678,6 +4678,12 @@
    "id": "UC4eYXhJI4-7wSWc8UNRwD4A",
    "title": "NPR Music",
    "videos": [
+    {
+     "id": "5H1aISaiv3E",
+     "title": "This year, artists found exciting new ways to revisit the classics.",
+     "published": "2026-12-19T16:00:47+00:00",
+     "short": true
+    },
     {
      "id": "DO58uAPK4T8",
      "title": "Listen to why NPR Music’s staff believes these five tracks are the best songs of 2026.⁠",
@@ -4761,12 +4767,6 @@
      "title": "Patti Smith: Tiny Desk Concert",
      "published": "2026-11-25T10:00:27+00:00",
      "short": false
-    },
-    {
-     "id": "xZeIozsa6Z8",
-     "title": "Tiny fans of @graciescorner ask Graceyn their burning questions.⁠",
-     "published": "2026-11-24T20:20:16+00:00",
-     "short": true
     }
    ]
   },
@@ -4979,6 +4979,12 @@
    "title": "StarTalk",
    "videos": [
     {
+     "id": "Kl-ZMbY6Px4",
+     "title": "(Super)natural Science, with Charles Liu",
+     "published": "2026-12-19T16:00:16+00:00",
+     "short": false
+    },
+    {
      "id": "ZZ5lOc1Hz_M",
      "title": "Building the tools to see into the universe! @lovable",
      "published": "2026-12-18T15:29:46+00:00",
@@ -5061,12 +5067,6 @@
      "title": "Your Gut vs. the Milky Way Galaxy",
      "published": "2026-11-25T18:10:32+00:00",
      "short": true
-    },
-    {
-     "id": "KAEAzH3Nqqs",
-     "title": "Neil’s Favorite Fun Facts: StarTalk Live! @ 92NY",
-     "published": "2026-11-24T18:18:27+00:00",
-     "short": false
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "av2-Acjb6uw",
+     "title": "With Free Speech Plus, you can say (almost) anything you want about Trump!",
+     "published": "2026-12-19T16:02:14+00:00",
+     "short": true
+    },
+    {
      "id": "kJiuyUuZqGQ",
      "title": "Americans are fed a steady diet of propaganda about Black people, and Leslie Jones isn’t having it",
      "published": "2026-12-18T19:02:32+00:00",
@@ -5348,12 +5354,6 @@
      "id": "Gc5e6AN8bLM",
      "title": "Emmy Award-winning actor Stephen Root on why “Grand Theft Auto VI” is such a global phenomenon",
      "published": "2026-12-13T19:00:29+00:00",
-     "short": true
-    },
-    {
-     "id": "bnhZ0s9LZ2c",
-     "title": "This war is so won #DailyShow #IranWar #Trump",
-     "published": "2026-12-13T16:00:18+00:00",
      "short": true
     }
    ]
@@ -6035,6 +6035,12 @@
    "title": "Wu-Tang Clan",
    "videos": [
     {
+     "id": "zsa73RbdxCs",
+     "title": "Big legacy, tiny vinyl. Score the Wu-Tang Miniverse vinyl just in time for the holidays.",
+     "published": "2026-12-19T18:01:15+00:00",
+     "short": true
+    },
+    {
      "id": "GuN1DRkV7w4",
      "title": "Tap in today ⚔️ Tune into Wu Wednesdays on @siriusxm Channel 43 @RockTheBellsTV",
      "published": "2026-12-16T19:38:05+00:00",
@@ -6116,12 +6122,6 @@
      "id": "7AeouXsWsV8",
      "title": "Lyrically performing armed robbery since ’93 😤",
      "published": "2026-11-18T22:59:13+00:00",
-     "short": true
-    },
-    {
-     "id": "s4fIxjOtWQI",
-     "title": "Mic check with @rza1235 ⚔️ Tune into Wu Wednesdays on @siriusxm Channel 43 at 3PM EST.",
-     "published": "2026-11-18T20:00:56+00:00",
      "short": true
     }
    ]
