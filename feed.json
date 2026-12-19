@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:44:45+00:00",
+ "updated": "2026-12-19T01:05:40+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -102,6 +102,12 @@
    "title": "Ali Siddiq",
    "videos": [
     {
+     "id": "L6VXZkiqAy8",
+     "title": "3 MILLION views in 5 days on THE DOG!   Thank you!   Thank you!  Thank you!",
+     "published": "2026-12-18T21:41:30+00:00",
+     "short": true
+    },
+    {
      "id": "Uav6FGo2WJU",
      "title": "Fighting My Son | Ali Siddiq Stand Up Comedy",
      "published": "2026-12-17T19:00:13+00:00",
@@ -184,12 +190,6 @@
      "title": "Cutting Grass | Ali Siddiq Stand Up Comedy",
      "published": "2026-11-26T21:30:37+00:00",
      "short": false
-    },
-    {
-     "id": "G8D4qG2BfeM",
-     "title": "I can't believe they actually tried to do this... 🤯 | Ali Siddiq Stand Up Comedy",
-     "published": "2026-11-26T16:00:11+00:00",
-     "short": true
     }
    ]
   },
@@ -2999,6 +2999,12 @@
    "title": "jimgaffigan",
    "videos": [
     {
+     "id": "PnUwlmoZ21s",
+     "title": "The Foods We Eat Always Come Back to Haunt Us | Jim Gaffigan",
+     "published": "2026-12-18T22:13:33+00:00",
+     "short": false
+    },
+    {
      "id": "YO8QKGP1D7M",
      "title": "Not all Christmas traditions are equal. See me on tour. Tickets at JimGaffigan.com",
      "published": "2026-12-16T19:05:06+00:00",
@@ -3081,12 +3087,6 @@
      "title": "We love to humiliate turkeys. See me on tour. Tour dates and tickets at JimGaffigan.com",
      "published": "2026-11-22T20:15:12+00:00",
      "short": true
-    },
-    {
-     "id": "jEtcDkINmnw",
-     "title": "Animals Probably Hate Us | Best of Jim Gaffigan Animal Jokes",
-     "published": "2026-11-19T17:50:21+00:00",
-     "short": false
     }
    ]
   },
@@ -3671,6 +3671,18 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "CvKH93-Pygg",
+     "title": "Chris Evans and Seth test out his Captain America action figure",
+     "published": "2026-12-18T22:10:20+00:00",
+     "short": true
+    },
+    {
+     "id": "BYoeXc5DIJY",
+     "title": "The ceiling is falling apart at Trump's G20 Summit #ACloserLook",
+     "published": "2026-12-18T21:42:01+00:00",
+     "short": true
+    },
+    {
      "id": "PXCw0TUV7kY",
      "title": "Hayley Atwell talks exposing Marvel fans to Shakespeare with \"Much Ado About Nothing\"",
      "published": "2026-12-18T21:08:07+00:00",
@@ -3746,18 +3758,6 @@
      "id": "8CRW3uGuFu0",
      "title": "Hayley Atwell reveals how much confetti is used during each performance of \"Much Ado About Nothing\"",
      "published": "2026-12-18T03:08:46+00:00",
-     "short": true
-    },
-    {
-     "id": "SZ84_nOhaGw",
-     "title": "Charli XCX reflects on collaborating with John Cale on their song \"House\" for \"Wuthering Heights\" 🎶",
-     "published": "2026-12-18T02:51:47+00:00",
-     "short": true
-    },
-    {
-     "id": "9jaRDQVGmzU",
-     "title": "Jason Momoa puts his subtle acting skills to the test 👀",
-     "published": "2026-12-18T02:31:44+00:00",
      "short": true
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "GMR7Ki7tY4M",
+     "title": "You Don’t Actually Own Your Digital Games!",
+     "published": "2026-12-19T00:00:16+00:00",
+     "short": true
+    },
+    {
      "id": "loZWA0RUxA8",
      "title": "Abdul El-Sayed Blames His Dad for His Beard",
      "published": "2026-12-18T20:00:02+00:00",
@@ -5925,12 +5931,6 @@
      "title": "Why the World Doesn't Understand South Africa | Trevor Noah",
      "published": "2026-12-13T16:00:20+00:00",
      "short": false
-    },
-    {
-     "id": "o4b6PNGpxLw",
-     "title": "How Western Media Covered Ebola vs COVID",
-     "published": "2026-12-13T00:00:26+00:00",
-     "short": true
     }
    ]
   },
