@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:20:25+00:00",
+ "updated": "2026-12-20T21:35:52+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -102,6 +102,18 @@
    "title": "Ali Siddiq",
    "videos": [
     {
+     "id": "5rxsZBVQNLE",
+     "title": "A Dog is Not a Real Animal | Ali Siddiq: The Dog | Stand Up Comedy",
+     "published": "2026-12-20T19:00:22+00:00",
+     "short": false
+    },
+    {
+     "id": "3waB5G7I3As",
+     "title": "I know the dog people aren't going to agree with me! | Ali Siddiq: The Dog | Stand Up Comedy",
+     "published": "2026-12-20T19:00:20+00:00",
+     "short": true
+    },
+    {
      "id": "L6VXZkiqAy8",
      "title": "3 MILLION views in 5 days on THE DOG!   Thank you!   Thank you!  Thank you!",
      "published": "2026-12-18T21:41:30+00:00",
@@ -178,18 +190,6 @@
      "title": "They really fired me because of this... 😂 | Ali Siddiq Stand Up Comedy",
      "published": "2026-12-01T19:00:16+00:00",
      "short": true
-    },
-    {
-     "id": "bPXwtbCTT_U",
-     "title": "Drinking Homemade Margaritas with Mexicans | Ali Siddiq Stand Up Comedy",
-     "published": "2026-11-29T19:00:18+00:00",
-     "short": false
-    },
-    {
-     "id": "OQW9PNOAaWA",
-     "title": "Cutting Grass | Ali Siddiq Stand Up Comedy",
-     "published": "2026-11-26T21:30:37+00:00",
-     "short": false
     }
    ]
   },
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "1NFK0eRxxMI",
+     "title": "I’m watching Raising The Cannons and I have ONE THOUGHT!",
+     "published": "2026-12-20T21:12:57+00:00",
+     "short": true
+    },
+    {
+     "id": "8Shj4b-5NVY",
+     "title": "Nala was kinda fine.",
+     "published": "2026-12-20T21:06:14+00:00",
+     "short": true
+    },
+    {
      "id": "JFa9gWsmvs8",
      "title": "My problem with Doomsday.",
      "published": "2026-12-20T04:27:08+00:00",
@@ -3554,18 +3566,6 @@
      "id": "W8MNBvMw-tQ",
      "title": "Only in Atlanta can you get baptized down at the Juicy Crab!",
      "published": "2026-12-17T09:47:38+00:00",
-     "short": true
-    },
-    {
-     "id": "3K2oR8v6O40",
-     "title": "My dog be doing this and it DRIVES ME CRAZY!!",
-     "published": "2026-12-17T02:09:19+00:00",
-     "short": true
-    },
-    {
-     "id": "j0iOPqoznNw",
-     "title": "Kevonstage is big as hell",
-     "published": "2026-12-17T00:26:58+00:00",
      "short": true
     }
    ]
@@ -4151,6 +4151,12 @@
    "title": "Michelle Wolf",
    "videos": [
     {
+     "id": "7_Nu4fM_Bmc",
+     "title": "Some jokes from this week  It’s a little dark but so are the times  I’m slightly winded because",
+     "published": "2026-12-20T18:00:27+00:00",
+     "short": true
+    },
+    {
      "id": "eSEqedVkpco",
      "title": "We’re here to help #comedy #uk #news #wash",
      "published": "2026-12-18T21:08:32+00:00",
@@ -4232,12 +4238,6 @@
      "id": "R6GFf0p3zb8",
      "title": "Nvidia",
      "published": "2026-11-23T22:10:39+00:00",
-     "short": true
-    },
-    {
-     "id": "I0PDU7y3ThQ",
-     "title": "Turns out we did start the fire #comedy #news #china watch my new special For Linda on YouTube",
-     "published": "2026-11-18T18:35:10+00:00",
      "short": true
     }
    ]
@@ -4889,6 +4889,12 @@
      "short": false
     },
     {
+     "id": "Ndl7ljkLMP0",
+     "title": "Can you tell who has the Bad Taste?",
+     "published": "2026-12-20T15:00:37+00:00",
+     "short": true
+    },
+    {
      "id": "EPSxb6oaWrQ",
      "title": "Pass It On: Fridge Raid LIVE",
      "published": "2026-12-18T12:00:27+00:00",
@@ -5261,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "pdp6hAhmd70",
+     "title": "Neil deGrasse Tyson gives his take on the UFO files released by the Pentagon #DailyShow",
+     "published": "2026-12-20T19:00:13+00:00",
+     "short": true
+    },
+    {
      "id": "sEle37n8w0s",
      "title": "Hobbies are a healthy obsession, and no one knows that better than premier hobbyist Nick Offerman",
      "published": "2026-12-20T16:00:32+00:00",
@@ -5343,12 +5355,6 @@
      "title": "The Best F**king News Team Pieces Together Whatever the F**k 2026 Was | The Daily Show",
      "published": "2026-12-14T22:30:13+00:00",
      "short": false
-    },
-    {
-     "id": "NaMYGrDR6fo",
-     "title": "“We have reached a point in our politics where there is no humanity.” Michael Lewis on Project 2025",
-     "published": "2026-12-14T19:02:38+00:00",
-     "short": true
     }
    ]
   },
@@ -5741,6 +5747,12 @@
    "title": "Trek Trendy",
    "videos": [
     {
+     "id": "HaiC9JoWy5I",
+     "title": "I Tried an Ultra Luxury Icebreaker Cruise",
+     "published": "2026-12-20T21:06:02+00:00",
+     "short": false
+    },
+    {
      "id": "irjFHm_9ewg",
      "title": "I Tried the World's Most Expensive Sleeper Train",
      "published": "2026-11-22T20:19:32+00:00",
@@ -5823,12 +5835,6 @@
      "title": "I Tried the World's Most Expensive Underwater Hotel",
      "published": "2026-02-22T20:30:00+00:00",
      "short": false
-    },
-    {
-     "id": "GBR9VZT-32I",
-     "title": "First Class on America’s Best Sleeper Train",
-     "published": "2026-02-01T20:39:33+00:00",
-     "short": false
     }
    ]
   },
@@ -5836,6 +5842,12 @@
    "id": "UC8bTQzxgvKkXDAaWkeuUlkg",
    "title": "Trevor Noah",
    "videos": [
+    {
+     "id": "avdS3_Hs-84",
+     "title": "Abdul El-Sayed's High School Theory of US Politics",
+     "published": "2026-12-20T20:00:37+00:00",
+     "short": true
+    },
     {
      "id": "i0UNqsJXEqY",
      "title": "Why Oscar Pistorius' Story Made No Sense to Trevor Noah",
@@ -5918,12 +5930,6 @@
      "id": "9V2z06pwwXg",
      "title": "The Most Powerful Word in English Language? 🤯",
      "published": "2026-12-15T00:00:38+00:00",
-     "short": true
-    },
-    {
-     "id": "Pc9zfv8NjWQ",
-     "title": "How Big Is a Shooting Star?",
-     "published": "2026-12-14T20:00:34+00:00",
      "short": true
     }
    ]
