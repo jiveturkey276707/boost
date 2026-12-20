@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:12:52+00:00",
+ "updated": "2026-12-20T17:20:25+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "TSr3Qjg5v_8",
+     "title": "Lexus LFA vs Porsche Carrera GT! 😱🔥",
+     "published": "2026-12-20T16:04:12+00:00",
+     "short": true
+    },
+    {
      "id": "JfUCW_uTh7s",
      "title": "Come on BMW... We can do better than this!",
      "published": "2026-12-19T19:04:12+00:00",
@@ -1047,12 +1053,6 @@
      "id": "Mq9KNaztraI",
      "title": "This is just embarrassing for Range Rover 🫣",
      "published": "2026-12-07T19:04:24+00:00",
-     "short": true
-    },
-    {
-     "id": "2YJWlXuLIUo",
-     "title": "Lambo fans didn't see this one coming...",
-     "published": "2026-12-06T19:04:38+00:00",
      "short": true
     }
    ]
@@ -1655,6 +1655,12 @@
    "title": "Dr Joe Dispenza",
    "videos": [
     {
+     "id": "JafRDTLJ8ZM",
+     "title": "At 12 Years Old, She Shares What Years of Meditation Taught Her",
+     "published": "2026-12-20T15:00:15+00:00",
+     "short": false
+    },
+    {
      "id": "mQh2uW00dv8",
      "title": "She Created Space – and Experienced the Unexpected",
      "published": "2026-12-17T15:00:36+00:00",
@@ -1737,12 +1743,6 @@
      "title": "As Joane’s Son Evolved, So Did She",
      "published": "2026-11-22T15:00:11+00:00",
      "short": false
-    },
-    {
-     "id": "9hlI6-69F2w",
-     "title": "Cultivating a Grateful Inner State | Dr Joe Dispenza",
-     "published": "2026-11-22T12:24:39+00:00",
-     "short": true
     }
    ]
   },
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "B64cvwo-vNg",
+     "title": "How to Handle Negative Comments on Your Content",
+     "published": "2026-12-20T15:31:04+00:00",
+     "short": true
+    },
+    {
      "id": "JQTll5d8IC8",
      "title": "if only everybody understood this...",
      "published": "2026-12-20T00:15:36+00:00",
@@ -2504,12 +2510,6 @@
      "id": "p7xXS40x_tk",
      "title": "Can You Start a Side Hustle Without Taking Risks?",
      "published": "2026-12-12T16:34:33+00:00",
-     "short": true
-    },
-    {
-     "id": "iZpJ0ehA4Ks",
-     "title": "The one thing you should do every morning on TikTok",
-     "published": "2026-12-11T23:30:33+00:00",
      "short": true
     }
    ]
@@ -3191,6 +3191,12 @@
    "title": "Jordan TV",
    "videos": [
     {
+     "id": "XyYZolaJ8fY",
+     "title": "Space Jam: Beyond the Jam, Episode 6: The Cultural Phenomenon",
+     "published": "2026-12-20T15:00:04+00:00",
+     "short": false
+    },
+    {
      "id": "31uOTSEgM0E",
      "title": "Space Jam: Beyond the Jam, Episode 5: Actors 'N Stuff",
      "published": "2026-12-13T15:00:07+00:00",
@@ -3273,12 +3279,6 @@
      "title": "New season. New additional fastening technologies. #Jordan #JaysonTatum #Tatum5",
      "published": "2026-10-20T16:01:10+00:00",
      "short": true
-    },
-    {
-     "id": "nek28FegeTU",
-     "title": "Azzi Fudd in Shadow Work",
-     "published": "2026-10-19T14:00:57+00:00",
-     "short": false
     }
    ]
   },
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "p-pisiefn9E",
+     "title": "Tom Holland Declined Robert Downey Jr.'s 2 a.m. FaceTime | Late Night Throwback",
+     "published": "2026-12-20T14:00:02+00:00",
+     "short": false
+    },
+    {
      "id": "q_EJUr7asHo",
      "title": "Charli XCX recounts recounts working on the SNL Digital Short \"Here I Go\" with Andy Samberg 🤭",
      "published": "2026-12-19T18:45:19+00:00",
@@ -3753,12 +3759,6 @@
      "title": "Seth's Daughter Adelaide Meyers Sings Her Favorite Christmas Song",
      "published": "2026-12-18T04:32:12+00:00",
      "short": false
-    },
-    {
-     "id": "CZyndOsrJ9M",
-     "title": "Trump vetoes an Epstein files bill 🤯 #ACloserLook",
-     "published": "2026-12-18T03:33:17+00:00",
-     "short": true
     }
    ]
   },
@@ -3766,6 +3766,12 @@
    "id": "UC-l69It3hxAY3tkBH_utLNQ",
    "title": "Life Uncontained",
    "videos": [
+    {
+     "id": "-Tz4o-uLcQo",
+     "title": "Our Off Grid Cabin Gets A Wood Stove!",
+     "published": "2026-12-20T16:43:45+00:00",
+     "short": false
+    },
     {
      "id": "avYjxX1Hrxw",
      "title": "Prepping For WINTER OFF GRID!",
@@ -3848,12 +3854,6 @@
      "id": "MWxnGZeqZfA",
      "title": "Insulating Our SHIPPING CONTAINER CABIN!",
      "published": "2026-08-23T15:55:23+00:00",
-     "short": false
-    },
-    {
-     "id": "XKF3AGTa0BY",
-     "title": "VENOMOUS SNAKES Surround The Cabin!",
-     "published": "2026-08-08T16:37:54+00:00",
      "short": false
     }
    ]
@@ -4055,6 +4055,12 @@
    "title": "Marc Maron",
    "videos": [
     {
+     "id": "8Y80R8XHSKE",
+     "title": "Andrew Garfield on grief... full ep on YouTube",
+     "published": "2026-12-20T17:00:14+00:00",
+     "short": true
+    },
+    {
      "id": "tCsV6197Y5c",
      "title": "Andrew Garfield was TERRIFIED when he got Spider Man... full ep on YouTube",
      "published": "2026-12-19T17:00:10+00:00",
@@ -4136,12 +4142,6 @@
      "id": "pIteNn0neWQ",
      "title": "Solving the emotional puzzle. @TrashTuesday #motherhood #moms #comedyshorts #podcastclips",
      "published": "2026-12-06T19:57:56+00:00",
-     "short": true
-    },
-    {
-     "id": "k7bSa4fAO9g",
-     "title": "Christianity is a racket. From my special “From Bleak to Dark” (2023). #standupcomedy #christians",
-     "published": "2026-12-03T21:14:25+00:00",
      "short": true
     }
    ]
@@ -4391,6 +4391,12 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "PRqFe0jQk9U",
+     "title": "Blake Griffin on Jimmy Carr",
+     "published": "2026-12-20T16:00:25+00:00",
+     "short": true
+    },
+    {
      "id": "iBIengJoHx0",
      "title": "Blake Griffin on the Lob City Clippers",
      "published": "2026-12-19T16:00:01+00:00",
@@ -4473,12 +4479,6 @@
      "title": "Why Pete Holmes Takes Saffron for Anxiety",
      "published": "2026-12-09T16:00:32+00:00",
      "short": false
-    },
-    {
-     "id": "8Q0PjqbgMCU",
-     "title": "Sebastian Maniscalco on Money 💰",
-     "published": "2026-12-08T16:00:26+00:00",
-     "short": true
     }
    ]
   },
@@ -4486,6 +4486,18 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "-ryhkI6VbSQ",
+     "title": "Sleeping Beauty vs The Shark Wrangler #SebastianManiscalco",
+     "published": "2026-12-20T16:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "z6hGBIXqq2Q",
+     "title": "RZA speaks to Wu-Tang's mystique and their secret album #ThePeteDavidsonShow",
+     "published": "2026-12-20T14:00:00+00:00",
+     "short": true
+    },
     {
      "id": "jrximyKy16k",
      "title": "not Gupta DO #HasanMinhaj",
@@ -4562,18 +4574,6 @@
      "id": "ExxKirlNWvQ",
      "title": "PAINT. ME. A. PICTURE. #RobbyHoffman",
      "published": "2026-12-14T14:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "x8TJKLjC6jY",
-     "title": "T to T is the perfect schedule, Ben Schwartz has my vote #BadDayNetflix",
-     "published": "2026-12-13T19:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "nCqagFoxmq0",
-     "title": "the softest thing you've heard today #JacquelineNovak",
-     "published": "2026-12-13T17:00:00+00:00",
      "short": true
     }
    ]
@@ -4787,6 +4787,12 @@
    "title": "Skote Outdoors",
    "videos": [
     {
+     "id": "1kjJ4Sbb0Vc",
+     "title": "Three Days Trying to Get Our Old Boat Running Before Christmas",
+     "published": "2026-12-20T12:30:17+00:00",
+     "short": false
+    },
+    {
      "id": "h5tNVr1JF0Q",
      "title": "Camp Skote Town Hall Meeting",
      "published": "2026-12-18T00:45:30+00:00",
@@ -4869,12 +4875,6 @@
      "title": "Our Fall Harvest: Firewood, Chickens & Wild Berries",
      "published": "2026-09-13T11:30:02+00:00",
      "short": false
-    },
-    {
-     "id": "RyH8aJfQ6rM",
-     "title": "We Built a Festival in Rural Newfoundland — 2,000 People Showed Up",
-     "published": "2026-09-06T11:30:19+00:00",
-     "short": false
     }
    ]
   },
@@ -4882,6 +4882,12 @@
    "id": "UCfyehHM_eo4g5JUyWmms2LA",
    "title": "Sorted Food",
    "videos": [
+    {
+     "id": "DD6YgS8UbZc",
+     "title": "Can You Eat a Sabotaged Dish Without Getting Caught? | Sorted Food",
+     "published": "2026-12-20T17:00:09+00:00",
+     "short": false
+    },
     {
      "id": "EPSxb6oaWrQ",
      "title": "Pass It On: Fridge Raid LIVE",
@@ -4959,18 +4965,6 @@
      "title": "Testing the best gifts for cooks (cheap to luxury)",
      "published": "2026-12-02T17:00:21+00:00",
      "short": false
-    },
-    {
-     "id": "qIxfO1WlfXc",
-     "title": "Chefs Turn a £265 Advent Calendar Into Dinner",
-     "published": "2026-11-30T17:00:03+00:00",
-     "short": false
-    },
-    {
-     "id": "-8rd-tzHkw4",
-     "title": "Fancy a Festive Wine Tasting?",
-     "published": "2026-11-30T16:27:25+00:00",
-     "short": true
     }
    ]
   },
@@ -5267,6 +5261,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "sEle37n8w0s",
+     "title": "Hobbies are a healthy obsession, and no one knows that better than premier hobbyist Nick Offerman",
+     "published": "2026-12-20T16:00:32+00:00",
+     "short": true
+    },
+    {
      "id": "3wmxJgIHV10",
      "title": "Cindy Cohn explains how regulating AI could backfire by handing even more power to tech giants",
      "published": "2026-12-19T19:02:08+00:00",
@@ -5348,12 +5348,6 @@
      "id": "NaMYGrDR6fo",
      "title": "“We have reached a point in our politics where there is no humanity.” Michael Lewis on Project 2025",
      "published": "2026-12-14T19:02:38+00:00",
-     "short": true
-    },
-    {
-     "id": "pklFzxqZRxk",
-     "title": "Nothing says “Christmas” like a dried cow anus advent calendar!",
-     "published": "2026-12-14T16:00:12+00:00",
      "short": true
     }
    ]
@@ -5568,7 +5562,7 @@
     },
     {
      "id": "_p-RYX4BK5I",
-     "title": "BANNED in USA but not CANADA! 2027 Geely E5",
+     "title": "BANNED in USA but not CANADA! 2027 Geely E5/EX5",
      "published": "2026-12-10T14:00:28+00:00",
      "short": false
     },
@@ -5843,6 +5837,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "i0UNqsJXEqY",
+     "title": "Why Oscar Pistorius' Story Made No Sense to Trevor Noah",
+     "published": "2026-12-20T16:00:30+00:00",
+     "short": false
+    },
+    {
      "id": "KLO1A4mKqP0",
      "title": "When Your Stove Requires Bluetooth Just to Cook Eggs! 🍳📱 #Shorts",
      "published": "2026-12-20T00:00:37+00:00",
@@ -5924,12 +5924,6 @@
      "id": "Pc9zfv8NjWQ",
      "title": "How Big Is a Shooting Star?",
      "published": "2026-12-14T20:00:34+00:00",
-     "short": true
-    },
-    {
-     "id": "ya-vol4YOec",
-     "title": "Low Budget Space Movie Magic",
-     "published": "2026-12-14T00:00:16+00:00",
      "short": true
     }
    ]
