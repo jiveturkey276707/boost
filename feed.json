@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:42:38+00:00",
+ "updated": "2026-12-22T16:44:25+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,18 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "8Sg4k6BHYQU",
+     "title": "KevOnStage Explains Why True Crime Docs Hit Different (And Why He Keeps His Circle TIGHT) 😳🔪",
+     "published": "2026-12-22T14:47:56+00:00",
+     "short": false
+    },
+    {
+     "id": "uLIXQiXHc_E",
+     "title": "Carrie Review, Wild Plot Twists & Getting Older | Bald Brothers",
+     "published": "2026-12-22T11:00:14+00:00",
+     "short": false
+    },
+    {
      "id": "-6lPAimEo7Y",
      "title": "Woody Wouldn't Cooperate 😭 Plus Doomsday Predictions & MobLand Finale Talk",
      "published": "2026-12-19T02:36:42+00:00",
@@ -466,18 +478,6 @@
      "title": "Tony Baker Says Tupac's \"Hit 'Em Up\" Outlaws Are the PEE-STAINED MATTRESS of the Song 😂",
      "published": "2026-12-16T14:45:23+00:00",
      "short": false
-    },
-    {
-     "id": "I91apQdt5_I",
-     "title": "Tupac & Biggie Could've Squashed It...But Chocolate Milk & Capri Sun Ruined Prison Power 😂",
-     "published": "2026-12-16T02:33:39+00:00",
-     "short": false
-    },
-    {
-     "id": "PvTQ--wwj80",
-     "title": "\"Females\"",
-     "published": "2026-12-16T01:00:34+00:00",
-     "short": true
     }
    ]
   },
@@ -582,6 +582,18 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "PxuxgWtE4IY",
+     "title": "Where’s the oxtail? 😂",
+     "published": "2026-12-22T16:05:09+00:00",
+     "short": true
+    },
+    {
+     "id": "vRFvv1OMYuM",
+     "title": "The (sort of) secret to a happy marriage",
+     "published": "2026-12-22T00:38:56+00:00",
+     "short": true
+    },
+    {
      "id": "Mlfm_QeMAkA",
      "title": "Prosthetic chicken legs 😬",
      "published": "2026-12-20T22:45:49+00:00",
@@ -657,18 +669,6 @@
      "id": "Gj7_TAaIeoA",
      "title": "Buy local, but remember: no farm is exempt from global supply chains",
      "published": "2026-12-13T15:20:15+00:00",
-     "short": true
-    },
-    {
-     "id": "iN79douob70",
-     "title": "You can’t spell slaughter without laughter￼",
-     "published": "2026-12-12T20:44:22+00:00",
-     "short": true
-    },
-    {
-     "id": "doPOjRnzzYA",
-     "title": "@mommadrac out here feeding a baby dragon…",
-     "published": "2026-12-11T23:04:21+00:00",
      "short": true
     }
    ]
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "ZHDirQg0Q4M",
+     "title": "Dana White was at the Tyson-Holyfield Bite Fight",
+     "published": "2026-12-22T15:00:18+00:00",
+     "short": true
+    },
+    {
      "id": "QfanpG-PZm0",
      "title": "How Dana White Got a Custom Joe Luis Statue",
      "published": "2026-12-22T00:00:40+00:00",
@@ -1431,12 +1437,6 @@
      "id": "HTshHzfUWnw",
      "title": "Why 'The Odyssey' is one of the Best Movies of 2026",
      "published": "2026-12-18T17:00:30+00:00",
-     "short": true
-    },
-    {
-     "id": "qidXuyVafVs",
-     "title": "Why 'Spider-Man: Brand New Day' is one of the Best Movies of 2026",
-     "published": "2026-12-18T16:00:08+00:00",
      "short": true
     }
    ]
@@ -1752,7 +1752,7 @@
    "videos": [
     {
      "id": "C-VxylIT59A",
-     "title": "I Loved This Cruise… Until Everything Went Wrong",
+     "title": "My Dream Sailing Cruise Turned Into a Nightmare",
      "published": "2026-12-19T15:41:01+00:00",
      "short": false
     },
@@ -1847,6 +1847,12 @@
    "title": "Enes Yilmazer",
    "videos": [
     {
+     "id": "QDT2Cton3PI",
+     "title": "How the Wealthiest People in the World Buy Clothes!",
+     "published": "2026-12-22T16:30:05+00:00",
+     "short": true
+    },
+    {
      "id": "Q01n5VyTn2Y",
      "title": "How the Wealthiest People in the World Buy Clothes!",
      "published": "2026-12-19T16:30:32+00:00",
@@ -1929,12 +1935,6 @@
      "title": "There's a $22,500,000 Ranch Hidden in the Middle of Los Angeles",
      "published": "2026-10-31T15:30:16+00:00",
      "short": false
-    },
-    {
-     "id": "7thvLesCGT0",
-     "title": "Cadillac's Unexpected Race car  #shorts",
-     "published": "2026-10-30T15:30:22+00:00",
-     "short": true
     }
    ]
   },
@@ -2711,6 +2711,12 @@
    "title": "Hasan Minhaj",
    "videos": [
     {
+     "id": "a7uOV51aIck",
+     "title": "Does AI need guardrails or a shutdown?",
+     "published": "2026-12-22T15:22:42+00:00",
+     "short": true
+    },
+    {
      "id": "92osaJwgVUQ",
      "title": "AI isn’t programmed, it’s grown",
      "published": "2026-12-21T15:08:03+00:00",
@@ -2793,12 +2799,6 @@
      "title": "THAT ONE WORD respectable economists aren’t supposed to say.",
      "published": "2026-12-09T15:35:15+00:00",
      "short": true
-    },
-    {
-     "id": "gbK8b6qP3uI",
-     "title": "Paul Krugman Wants to Tax The Rich",
-     "published": "2026-12-09T13:30:08+00:00",
-     "short": false
     }
    ]
   },
@@ -2999,6 +2999,12 @@
    "title": "jimgaffigan",
    "videos": [
     {
+     "id": "zlOA-zWHgXQ",
+     "title": "Best of Jim Gaffigan: Christmas Jokes",
+     "published": "2026-12-22T01:00:21+00:00",
+     "short": false
+    },
+    {
      "id": "JkKVNuZS-z0",
      "title": "What’s the worst cliché gift? Tour dates and tickets at JimGaffigan.com",
      "published": "2026-12-21T19:38:09+00:00",
@@ -3081,12 +3087,6 @@
      "title": "Celebrating 1 year and 5 millions views of ‘Live From Old Forester: The Bourbon Set’ on YouTube.",
      "published": "2026-11-23T18:21:33+00:00",
      "short": true
-    },
-    {
-     "id": "bjBCB8MitKM",
-     "title": "Jim Gaffigan: Best of the Bourbon Set",
-     "published": "2026-11-23T18:05:19+00:00",
-     "short": false
     }
    ]
   },
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "8kOTZIv14OI",
+     "title": "A Closer Look Back: Stephen Miller's Rise From Trump's Creepiest Aide to Chief of Staff",
+     "published": "2026-12-22T14:00:11+00:00",
+     "short": false
+    },
+    {
      "id": "BZGclHKqkZQ",
      "title": "Zendaya shares the joys of being an aunt",
      "published": "2026-12-21T17:54:28+00:00",
@@ -3752,12 +3758,6 @@
      "id": "MMjbgHTffQ0",
      "title": "Charli xcx Reveals Andy Samberg Had a Stripping Wardrobe Malfunction During SNL's \"Here I Go\" Short",
      "published": "2026-12-18T11:00:21+00:00",
-     "short": false
-    },
-    {
-     "id": "5RtDEOrsTms",
-     "title": "GrubHub Customers Placed 600,000 Orders of Chicken Parmesan",
-     "published": "2026-12-18T10:00:16+00:00",
      "short": false
     }
    ]
@@ -4391,6 +4391,18 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "kTT8T9KTvMw",
+     "title": "Pete Holmes on The Geography of Success",
+     "published": "2026-12-22T16:00:17+00:00",
+     "short": true
+    },
+    {
+     "id": "lO6ibZN-8BQ",
+     "title": "Notes for Blake Griffin's Amazon NBA Show",
+     "published": "2026-12-22T16:00:01+00:00",
+     "short": false
+    },
+    {
      "id": "hbt0Qlm-Clo",
      "title": "Ryan Hamilton: Nothing Matters",
      "published": "2026-12-21T16:00:12+00:00",
@@ -4467,18 +4479,6 @@
      "title": "Blake Griffin: The Truth About NBA All-Star Weekend",
      "published": "2026-12-12T16:00:23+00:00",
      "short": false
-    },
-    {
-     "id": "xw5Y1lQEgKg",
-     "title": "Fred Armisen on SNL's \"Best Friends from Growing Up\"",
-     "published": "2026-12-11T16:00:21+00:00",
-     "short": true
-    },
-    {
-     "id": "nusXcjrRWBA",
-     "title": "Blake Griffin: I Wish I Knew",
-     "published": "2026-12-10T16:00:24+00:00",
-     "short": false
     }
    ]
   },
@@ -4486,6 +4486,12 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "MzcxH7rbf7M",
+     "title": "You know it’s getting wild when the frisbee comes out 🔮 #OzPearlman #MagicoftheMind",
+     "published": "2026-12-22T15:00:00+00:00",
+     "short": true
+    },
     {
      "id": "xTxDbMAApPY",
      "title": "This is witchcraft and wizardry 🔮 #OzPearlman #MagicoftheMind",
@@ -4569,12 +4575,6 @@
      "title": "Detective John Higgins is on the case #BadDayNetflix #JohnHiggins #PleaseDontDestroy",
      "published": "2026-12-15T19:00:00+00:00",
      "short": true
-    },
-    {
-     "id": "RsJQi97AoOw",
-     "title": "step it up #DaveChappelle",
-     "published": "2026-12-15T14:00:00+00:00",
-     "short": true
     }
    ]
   },
@@ -4598,6 +4598,12 @@
      "id": "5EnJLeyYi64",
      "title": "All Diana Flores wants for Christmas is EVERYTHING.",
      "published": "2026-12-16T18:04:52+00:00",
+     "short": true
+    },
+    {
+     "id": "owja7NVQHbo",
+     "title": "You don’t get on the nasty list by playing nice.",
+     "published": "2026-12-13T14:00:01+00:00",
      "short": true
     },
     {
@@ -4664,12 +4670,6 @@
      "id": "X04iAN_QhOY",
      "title": "*Just the Caitlin 1 ‘Jinx.’ Face your fears. Then lace them up.",
      "published": "2026-10-30T16:00:35+00:00",
-     "short": true
-    },
-    {
-     "id": "prcBsll0oAM",
-     "title": "How refreshing. A 57-year thirst has been quenched.",
-     "published": "2026-10-29T03:14:15+00:00",
      "short": true
     }
    ]
@@ -5075,6 +5075,12 @@
    "title": "Supercar Blondie",
    "videos": [
     {
+     "id": "hl2rllPWy9c",
+     "title": "This plane can land on a helipad! 🤯",
+     "published": "2026-12-22T14:30:25+00:00",
+     "short": true
+    },
+    {
      "id": "8v_6KZr7WTM",
      "title": "This RC plane's made of wood!? 🤯",
      "published": "2026-12-20T11:00:27+00:00",
@@ -5156,12 +5162,6 @@
      "id": "fZgEzDiR2qE",
      "title": "1950'S Convertibles Were A Work Of Art! 😍",
      "published": "2026-11-25T15:16:34+00:00",
-     "short": true
-    },
-    {
-     "id": "Z1R2y6iqNic",
-     "title": "Imagine Ice Fishing In This! 😍",
-     "published": "2026-11-23T18:00:26+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "jbP-6T50D48",
+     "title": "Besides the humiliation of wearing a giant AirTag, what are the benefits of having an AI friend?",
+     "published": "2026-12-22T16:00:06+00:00",
+     "short": true
+    },
+    {
      "id": "GKFh46cZFV4",
      "title": "Looking for the perfect holiday gift? Get the Trump supporter in your life a Presidential Neck Vag!",
      "published": "2026-12-21T19:00:37+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Grammy-winning artist Tom Morello on creating “a world of unity” when he performs each night",
      "published": "2026-12-16T16:02:07+00:00",
      "short": true
-    },
-    {
-     "id": "zDj2S5p1Zdg",
-     "title": "The Best of Ronny Chieng at the Desk in 2026 | The Daily Show",
-     "published": "2026-12-16T14:00:06+00:00",
-     "short": false
     }
    ]
   },
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "vbkQOhvOVwk",
+     "title": "Why South African Kids Have More Grit Than American Kids 🇿🇦😂",
+     "published": "2026-12-22T00:00:24+00:00",
+     "short": true
+    },
+    {
      "id": "sU3DXTC3QEE",
      "title": "Abdul El-Sayed on the Irony of Political Power",
      "published": "2026-12-21T20:00:08+00:00",
@@ -5924,12 +5930,6 @@
      "id": "L4ztnz3kTJM",
      "title": "Falling Off Stage: How Much Does It Hurt?",
      "published": "2026-12-16T00:00:24+00:00",
-     "short": true
-    },
-    {
-     "id": "mWsBNgHIN-I",
-     "title": "All-You-Can-Eat Sushi With a $4 Penalty",
-     "published": "2026-12-15T20:00:11+00:00",
      "short": true
     }
    ]
