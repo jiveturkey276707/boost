@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:39:46+00:00",
+ "updated": "2026-12-22T06:42:38+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "QfanpG-PZm0",
+     "title": "How Dana White Got a Custom Joe Luis Statue",
+     "published": "2026-12-22T00:00:40+00:00",
+     "short": true
+    },
+    {
      "id": "z3LBXbejl2g",
      "title": "Dana White Almost Bet $10M on the Jake Paul Vs. AJ Fight",
      "published": "2026-12-21T22:00:15+00:00",
@@ -1431,12 +1437,6 @@
      "id": "qidXuyVafVs",
      "title": "Why 'Spider-Man: Brand New Day' is one of the Best Movies of 2026",
      "published": "2026-12-18T16:00:08+00:00",
-     "short": true
-    },
-    {
-     "id": "XL9IHXIc0ck",
-     "title": "Only the best find their way into Maleah Joi Moon’s vocal Mount Rushmore.",
-     "published": "2026-12-17T19:00:04+00:00",
      "short": true
     }
    ]
@@ -3720,7 +3720,7 @@
     },
     {
      "id": "rNm7neHvPVU",
-     "title": "Jason Momoa shares shares how he handled the challenges of working in the desert for “Dune: Part 3”",
+     "title": "Jason Momoa shares how he handled the challenges of working in the desert for “Dune: Part 3”",
      "published": "2026-12-18T20:09:50+00:00",
      "short": true
     },
