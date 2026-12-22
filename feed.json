@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:44:25+00:00",
+ "updated": "2026-12-22T23:04:39+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -102,6 +102,18 @@
    "title": "Ali Siddiq",
    "videos": [
     {
+     "id": "g0I4hKdoBYY",
+     "title": "You a cat person or a dog person? | Ali Siddiq: The Dog | Stand Up Comedy",
+     "published": "2026-12-22T19:00:24+00:00",
+     "short": true
+    },
+    {
+     "id": "XBigmN-ZZL8",
+     "title": "Cat People VS Dog People | Ali Siddiq: The Dog | Stand Up Comedy",
+     "published": "2026-12-22T19:00:19+00:00",
+     "short": false
+    },
+    {
      "id": "5rxsZBVQNLE",
      "title": "A Dog is Not a Real Animal | Ali Siddiq: The Dog | Stand Up Comedy",
      "published": "2026-12-20T19:00:22+00:00",
@@ -177,18 +189,6 @@
      "id": "n_bLjKO6qmM",
      "title": "I will never make this mistake again... 😅 | Ali Siddiq Stand Up Comedy",
      "published": "2026-12-02T19:00:31+00:00",
-     "short": true
-    },
-    {
-     "id": "FzrNMzwUV3I",
-     "title": "Locked in the Trunk | Ali Siddiq Stand Up Comedy",
-     "published": "2026-12-01T19:08:02+00:00",
-     "short": false
-    },
-    {
-     "id": "OEiXMrhuhPk",
-     "title": "They really fired me because of this... 😂 | Ali Siddiq Stand Up Comedy",
-     "published": "2026-12-01T19:00:16+00:00",
      "short": true
     }
    ]
@@ -390,6 +390,24 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "a6NUDnWmREc",
+     "title": "KevOnStage & Tony Baker Review Carrie... Then THAT Period Scene Breaks The Whole Conversation 😭",
+     "published": "2026-12-22T20:23:08+00:00",
+     "short": false
+    },
+    {
+     "id": "qGt6osJgVY8",
+     "title": "Women love true crime stories",
+     "published": "2026-12-22T20:00:22+00:00",
+     "short": true
+    },
+    {
+     "id": "fmOYiQyAwLE",
+     "title": "No orgies for Tony",
+     "published": "2026-12-22T17:00:09+00:00",
+     "short": true
+    },
+    {
      "id": "8Sg4k6BHYQU",
      "title": "KevOnStage Explains Why True Crime Docs Hit Different (And Why He Keeps His Circle TIGHT) 😳🔪",
      "published": "2026-12-22T14:47:56+00:00",
@@ -459,24 +477,6 @@
      "id": "uiOyXHq08A4",
      "title": "MobLand Season 2 Finale Review: Harry, Eddie & Maeve | Bald Brothers",
      "published": "2026-12-17T14:00:14+00:00",
-     "short": false
-    },
-    {
-     "id": "Ow1uPXiWx-o",
-     "title": "KevOnStage & Tony Baker Break Down Why Chappelle's Rick James & Prince Sketches Are PERFECT 🏀😂",
-     "published": "2026-12-17T02:17:07+00:00",
-     "short": false
-    },
-    {
-     "id": "RMKp5lAQtAE",
-     "title": "Avengers Doomsday Box Office Predictions Get WILD... Then Tupac Tapes Talk Gets Real 🍿🎤",
-     "published": "2026-12-16T20:36:19+00:00",
-     "short": false
-    },
-    {
-     "id": "BCUixyjMXD0",
-     "title": "Tony Baker Says Tupac's \"Hit 'Em Up\" Outlaws Are the PEE-STAINED MATTRESS of the Song 😂",
-     "published": "2026-12-16T14:45:23+00:00",
      "short": false
     }
    ]
@@ -678,6 +678,12 @@
    "title": "Bright Sun Films",
    "videos": [
     {
+     "id": "P6_GE3KNrWw",
+     "title": "Abandoned - Orlando Sun Resort",
+     "published": "2026-12-22T22:00:12+00:00",
+     "short": false
+    },
+    {
      "id": "_0Krz1zDjKE",
      "title": "Abandoned - Geauga Lake Theme Park",
      "published": "2026-12-04T22:00:21+00:00",
@@ -759,12 +765,6 @@
      "id": "IUXymsDoHg8",
      "title": "Abandoned - Jungleland Zoo Florida",
      "published": "2026-05-01T21:00:31+00:00",
-     "short": false
-    },
-    {
-     "id": "LmTbKthO84E",
-     "title": "Bankrupt - Sbarro",
-     "published": "2026-04-17T21:00:33+00:00",
      "short": false
     }
    ]
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "AmwZ8AbWdzM",
+     "title": "Which large SUV is best? Range Rover v Audi v BMW v Mercedes!",
+     "published": "2026-12-22T19:04:31+00:00",
+     "short": false
+    },
+    {
      "id": "f3t3uBueyDY",
      "title": "Porsche really do think of everything...",
      "published": "2026-12-21T19:04:28+00:00",
@@ -1048,12 +1054,6 @@
      "title": "Omoda 7 Review: It Went Horribly Wrong...",
      "published": "2026-12-09T11:05:46+00:00",
      "short": false
-    },
-    {
-     "id": "6gGLH10FYd0",
-     "title": "Why can't battery estimates be more reliable?! 🥲",
-     "published": "2026-12-08T19:04:15+00:00",
-     "short": true
     }
    ]
   },
@@ -1350,6 +1350,42 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "lE562ixRV2E",
+     "title": "@tip, Tiny and their son Domani are in attendance at the Mike WiLL Made-It VERZUZ Hit-Boy showdown",
+     "published": "2026-12-22T23:00:17+00:00",
+     "short": true
+    },
+    {
+     "id": "LNH-LfKR38Q",
+     "title": "Alisa & Lamorne Play Good Cop Bad Cop Would @lamorneisfunny and Alisha Boe make decent cops? 🤷",
+     "published": "2026-12-22T20:00:12+00:00",
+     "short": true
+    },
+    {
+     "id": "dPxPzyjQ89I",
+     "title": "Dana White's Plan to Fix Boxing",
+     "published": "2026-12-22T20:00:07+00:00",
+     "short": true
+    },
+    {
+     "id": "3_V_j36YxMc",
+     "title": "Alisha Boe Likes To Dance But… she doesn't let a little thing like rhythm stop her from dancing 🕺",
+     "published": "2026-12-22T19:15:13+00:00",
+     "short": true
+    },
+    {
+     "id": "Jk_43ZRF_QI",
+     "title": "Lamorne Morris and Alisha Boe Take Teamwork to a New Level | Table Talk with Teremana",
+     "published": "2026-12-22T19:00:18+00:00",
+     "short": false
+    },
+    {
+     "id": "LPmjKGN0RNk",
+     "title": "It's getting lit at Verzuz 👀",
+     "published": "2026-12-22T17:00:05+00:00",
+     "short": true
+    },
+    {
      "id": "ZHDirQg0Q4M",
      "title": "Dana White was at the Tyson-Holyfield Bite Fight",
      "published": "2026-12-22T15:00:18+00:00",
@@ -1402,42 +1438,6 @@
      "title": "Fashion’s image architect Law Roach, approves this message 😭We asked @luxurylaw fashion trends he...",
      "published": "2026-12-19T21:00:31+00:00",
      "short": true
-    },
-    {
-     "id": "4LuzHT6PzwU",
-     "title": "'Obsession' star Inde Navarrette gave us her Hear Me Out and she had some...interesting choices⁣⁣",
-     "published": "2026-12-19T19:00:17+00:00",
-     "short": true
-    },
-    {
-     "id": "Ax6uqx_mkzI",
-     "title": "Why 'Resident Evil' is one of the Best Movies of 2026",
-     "published": "2026-12-19T17:00:35+00:00",
-     "short": true
-    },
-    {
-     "id": "IK02XvXWkiw",
-     "title": "Why 'Obsession' is one of the Best Movies of 2026",
-     "published": "2026-12-19T15:00:37+00:00",
-     "short": true
-    },
-    {
-     "id": "kDGwJVUhndM",
-     "title": "\"Obsession\" breakout star @IndeNavarrette sits with Complex's @JilllianSuperstar  to talk about...",
-     "published": "2026-12-18T21:00:17+00:00",
-     "short": true
-    },
-    {
-     "id": "Yg8uKQJvFxg",
-     "title": "NBA YoungBoy’s reaction to being named our Best Rapper Alive for 2025 🏆",
-     "published": "2026-12-18T19:00:15+00:00",
-     "short": true
-    },
-    {
-     "id": "HTshHzfUWnw",
-     "title": "Why 'The Odyssey' is one of the Best Movies of 2026",
-     "published": "2026-12-18T17:00:30+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,24 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "gRpetsfGl9s",
+     "title": "Nissan Brings Back The Skyline!",
+     "published": "2026-12-22T20:00:14+00:00",
+     "short": true
+    },
+    {
+     "id": "jx-rB8U79m4",
+     "title": "The Fiat Topolino Is an Insane, Quirky Microcar",
+     "published": "2026-12-22T19:00:26+00:00",
+     "short": true
+    },
+    {
+     "id": "0aFJEo-WwdU",
+     "title": "The New 2027 Fiat Topolino Is an Insane, Quirky Microcar",
+     "published": "2026-12-22T16:55:27+00:00",
+     "short": false
+    },
     {
      "id": "WH2J-qrZryI",
      "title": "I Finally Tell My Slate Story",
@@ -1532,24 +1550,6 @@
      "id": "svpAJpNOILk",
      "title": "Did The Luce Launch Color Really Matter?",
      "published": "2026-12-14T19:00:11+00:00",
-     "short": true
-    },
-    {
-     "id": "iu1qh-Ga2Fg",
-     "title": "Would You Buy A Chinese Car?",
-     "published": "2026-12-13T19:00:17+00:00",
-     "short": true
-    },
-    {
-     "id": "4V6k1WoXeyY",
-     "title": "Ford Is Actually Listening?",
-     "published": "2026-12-12T19:00:05+00:00",
-     "short": true
-    },
-    {
-     "id": "f6thdQ6oJDE",
-     "title": "Whistlin Diesel Is My Hero",
-     "published": "2026-12-11T22:00:35+00:00",
      "short": true
     }
    ]
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "3UoJgsr5O4Q",
+     "title": "Anti-Indian Racism?",
+     "published": "2026-12-22T18:03:43+00:00",
+     "short": true
+    },
+    {
      "id": "5EP6OgX8Cy8",
      "title": "High Trump Supporter",
      "published": "2026-12-21T18:05:32+00:00",
@@ -2216,12 +2222,6 @@
      "id": "gLK8ih8XCdo",
      "title": "Parenting is hard. From my new Netflix special BUY THE DIP.",
      "published": "2026-12-04T18:15:17+00:00",
-     "short": true
-    },
-    {
-     "id": "CPWg7KRNgmM",
-     "title": "It started early",
-     "published": "2026-12-03T17:11:06+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "GO6hAKFepfc",
+     "title": "\"I wasted time\"",
+     "published": "2026-12-22T17:00:37+00:00",
+     "short": true
+    },
+    {
      "id": "xRXGkDhHa6E",
      "title": "If only more 20-year-olds would understand this...",
      "published": "2026-12-21T17:00:37+00:00",
@@ -2504,12 +2510,6 @@
      "id": "rTzA5N3L7f8",
      "title": "How to Start Live Selling From Your Store",
      "published": "2026-12-14T19:45:01+00:00",
-     "short": true
-    },
-    {
-     "id": "LKdzQiP6baw",
-     "title": "How to Market a Secondhand Clothing Store on Social Media",
-     "published": "2026-12-12T20:45:07+00:00",
      "short": true
     }
    ]
@@ -3287,6 +3287,12 @@
    "title": "Josh Johnson",
    "videos": [
     {
+     "id": "mwHUAbVpez0",
+     "title": "Trump Gets Epstein Files for Christmas",
+     "published": "2026-12-22T19:01:23+00:00",
+     "short": false
+    },
+    {
      "id": "oon6oxwFr0U",
      "title": "Nicky Hilton Lobster Salad reminded me of this Hilton crash out",
      "published": "2026-12-18T14:09:18+00:00",
@@ -3369,12 +3375,6 @@
      "title": "What The Biggest Game Ever Says About America",
      "published": "2026-11-25T02:00:10+00:00",
      "short": false
-    },
-    {
-     "id": "8WzR5sEwJ7U",
-     "title": "Anytime I hear the name Markwayne",
-     "published": "2026-11-21T14:08:48+00:00",
-     "short": true
     }
    ]
   },
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "BgIwiOo679k",
+     "title": "Guarantee you are not ready for what comes out of her mouth. GUARANTEE!!",
+     "published": "2026-12-22T20:48:32+00:00",
+     "short": true
+    },
+    {
+     "id": "qwgRzooFMVs",
+     "title": "One year for no good reason I did a photo shoot with my BlackBerry and Tahir lit me up about it!",
+     "published": "2026-12-22T18:37:16+00:00",
+     "short": true
+    },
+    {
      "id": "FqY6cxPmkYs",
      "title": "This is not a face mask. This is a BRO MASK.",
      "published": "2026-12-21T21:17:51+00:00",
@@ -3554,18 +3566,6 @@
      "id": "taWdwz4n2UE",
      "title": "A Workplace Comedy, Real Comedians Challenge Show, and What’s Good? Are ALL NOW STREAMING 🆓 ON TUBI.",
      "published": "2026-12-18T16:20:47+00:00",
-     "short": true
-    },
-    {
-     "id": "BP4yWn02mdM",
-     "title": "Nobody should be eating alone.",
-     "published": "2026-12-18T15:49:35+00:00",
-     "short": true
-    },
-    {
-     "id": "t54Z5pUffQc",
-     "title": "You can’t just let people say you look like Liberty Biberty",
-     "published": "2026-12-18T15:45:44+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "c-V9gpnOHas",
+     "title": "James Acaster compares the holiday season in the US and UK 🎄",
+     "published": "2026-12-22T17:36:07+00:00",
+     "short": true
+    },
+    {
      "id": "8kOTZIv14OI",
      "title": "A Closer Look Back: Stephen Miller's Rise From Trump's Creepiest Aide to Chief of Staff",
      "published": "2026-12-22T14:00:11+00:00",
@@ -3752,12 +3758,6 @@
      "id": "NR29xEyolZk",
      "title": "Jason Momoa Shows Off His Subtle Acting Skills, Talks Playing a Clone of Himself in Dune: Part Three",
      "published": "2026-12-18T11:00:23+00:00",
-     "short": false
-    },
-    {
-     "id": "MMjbgHTffQ0",
-     "title": "Charli xcx Reveals Andy Samberg Had a Stripping Wardrobe Malfunction During SNL's \"Here I Go\" Short",
-     "published": "2026-12-18T11:00:21+00:00",
      "short": false
     }
    ]
@@ -4151,6 +4151,12 @@
    "title": "Michelle Wolf",
    "videos": [
     {
+     "id": "O9TCB3UECVE",
+     "title": "Maybe by next year he’ll get the letter c down. #comedy #bff #war #letters",
+     "published": "2026-12-22T21:46:34+00:00",
+     "short": true
+    },
+    {
      "id": "F7GNlXtPGGg",
      "title": "For the record I’m saying his face LOOKS punchable and not that it should be touched in any way",
      "published": "2026-12-21T17:06:11+00:00",
@@ -4232,12 +4238,6 @@
      "id": "0y4zQBh8XkQ",
      "title": "Always trying to improve myself #comedy #standup #wellness #health",
      "published": "2026-11-25T19:34:30+00:00",
-     "short": true
-    },
-    {
-     "id": "7Cqo5q0lbmo",
-     "title": "Just drink water. Maybe an herbal tea #comedy #water #soda",
-     "published": "2026-11-24T21:22:20+00:00",
      "short": true
     }
    ]
@@ -4487,6 +4487,12 @@
    "title": "Netflix Is A Joke",
    "videos": [
     {
+     "id": "ShBXOJdeKBE",
+     "title": "Beautiful. No notes. Murray Xmas! #AVeryMurrayChristmas",
+     "published": "2026-12-22T17:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "MzcxH7rbf7M",
      "title": "You know it’s getting wild when the frisbee comes out 🔮 #OzPearlman #MagicoftheMind",
      "published": "2026-12-22T15:00:00+00:00",
@@ -4568,12 +4574,6 @@
      "id": "o2FO4g9LimQ",
      "title": "Sign me up, fam #ChelseaHandler",
      "published": "2026-12-16T14:00:02+00:00",
-     "short": true
-    },
-    {
-     "id": "-5NpRw-9OXU",
-     "title": "Detective John Higgins is on the case #BadDayNetflix #JohnHiggins #PleaseDontDestroy",
-     "published": "2026-12-15T19:00:00+00:00",
      "short": true
     }
    ]
@@ -4979,6 +4979,12 @@
    "title": "StarTalk",
    "videos": [
     {
+     "id": "DJsxaeUPXfM",
+     "title": "Does Time Have More Than One Direction? With Jim Al-Khalili",
+     "published": "2026-12-22T22:31:48+00:00",
+     "short": false
+    },
+    {
      "id": "JHL9eUXbYN8",
      "title": "Cpt Kirk's Questionable Interstellar Relations",
      "published": "2026-12-21T21:43:43+00:00",
@@ -5061,12 +5067,6 @@
      "title": "Why have we never landed a spacecraft on Mercury?",
      "published": "2026-12-01T19:33:31+00:00",
      "short": true
-    },
-    {
-     "id": "R6q-gNcseAE",
-     "title": "Explaining the 2026 Nobel Prize in Physics with Francis Halzen",
-     "published": "2026-12-01T18:03:25+00:00",
-     "short": false
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "GZQXtpM1cpc",
+     "title": "Gen Z is shopping in-store? This warms Michael Kosta’s heart #DailyShow #ChristmasGifts",
+     "published": "2026-12-22T19:00:16+00:00",
+     "short": true
+    },
+    {
      "id": "jbP-6T50D48",
      "title": "Besides the humiliation of wearing a giant AirTag, what are the benefits of having an AI friend?",
      "published": "2026-12-22T16:00:06+00:00",
@@ -5348,12 +5354,6 @@
      "id": "mG_j87kTPM0",
      "title": "First AI actress Tilly Norwood gets her own film, now she’s banging WALL-E?",
      "published": "2026-12-16T20:00:31+00:00",
-     "short": true
-    },
-    {
-     "id": "rRx4V-cJGSY",
-     "title": "Grammy-winning artist Tom Morello on creating “a world of unity” when he performs each night",
-     "published": "2026-12-16T16:02:07+00:00",
      "short": true
     }
    ]
@@ -5459,6 +5459,12 @@
    "title": "The Romesh Ranganathan Show",
    "videos": [
     {
+     "id": "CYv_bahT0IE",
+     "title": "Rom backs Rob Beckett in an MMA situation, Paddy The Baddy thinks otherwise 👀",
+     "published": "2026-12-22T17:00:38+00:00",
+     "short": true
+    },
+    {
      "id": "XL7DAOHo7jg",
      "title": "Paddy Pimblett On Mental Health, Beef With Topuria & Being A Dad",
      "published": "2026-12-21T08:00:32+00:00",
@@ -5540,12 +5546,6 @@
      "id": "9U8-iFoAP7E",
      "title": "Frozen, semi-dry, lassi or sorbet? How do you mango?",
      "published": "2026-12-13T09:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "UubT-Ol9RBg",
-     "title": "Big laughs or big heart? Lee Mack knows which one he's writing 📺",
-     "published": "2026-12-12T08:00:35+00:00",
      "short": true
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "9LkbUeJoxas",
+     "title": "Abdul El-Sayed on Why US Healthcare Is Still Broken",
+     "published": "2026-12-22T21:18:38+00:00",
+     "short": true
+    },
+    {
      "id": "vbkQOhvOVwk",
      "title": "Why South African Kids Have More Grit Than American Kids 🇿🇦😂",
      "published": "2026-12-22T00:00:24+00:00",
@@ -5924,12 +5930,6 @@
      "id": "zX5iGP4Dkdc",
      "title": "Goodbye at the Gate, or Before the Airport?",
      "published": "2026-12-16T20:00:45+00:00",
-     "short": true
-    },
-    {
-     "id": "L4ztnz3kTJM",
-     "title": "Falling Off Stage: How Much Does It Hurt?",
-     "published": "2026-12-16T00:00:24+00:00",
      "short": true
     }
    ]
