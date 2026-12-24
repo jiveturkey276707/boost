@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:19:27+00:00",
+ "updated": "2026-12-24T18:44:01+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,18 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "aD9to7pVTpM",
+     "title": "Top 10 kid-led movies",
+     "published": "2026-12-24T17:00:26+00:00",
+     "short": true
+    },
+    {
+     "id": "67ojlBvjewY",
+     "title": "The Goonies Rewatch & Top 10 Kid-Led Movies | Bald Brothers",
+     "published": "2026-12-24T14:00:19+00:00",
+     "short": false
+    },
+    {
      "id": "AbN-D2M1gFM",
      "title": "KevOnStage Blames EVERYTHING on \"Andropause\" 😂 Tony Baker's Year-Long No Sex Rule Is WILD",
      "published": "2026-12-23T23:42:02+00:00",
@@ -465,18 +477,6 @@
      "id": "gvpPOQoLaTQ",
      "title": "Tony's toys",
      "published": "2026-12-17T23:00:24+00:00",
-     "short": true
-    },
-    {
-     "id": "hr1Lvm3-lnU",
-     "title": "MobLand's Frankie Fell for EVERY Trick & Comment Section Tough Guys Get Exposed 😭",
-     "published": "2026-12-17T21:08:29+00:00",
-     "short": false
-    },
-    {
-     "id": "I5bO3rHvDeo",
-     "title": "Evolving after high school",
-     "published": "2026-12-17T20:00:03+00:00",
      "short": true
     }
    ]
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "S9_JyoycgIM",
+     "title": "Coffee shops aren’t real",
+     "published": "2026-12-24T12:24:36+00:00",
+     "short": true
+    },
+    {
      "id": "3Lsl_dEYFHY",
      "title": "Mother is back :-(",
      "published": "2026-12-23T20:30:14+00:00",
@@ -664,12 +670,6 @@
      "title": "I keep forgetting to tell people about the whole 🍑 business I run 😂",
      "published": "2026-12-14T15:25:02+00:00",
      "short": true
-    },
-    {
-     "id": "ZNxBeowU7xA",
-     "title": "Birth of a Non-Profit",
-     "published": "2026-12-14T11:24:19+00:00",
-     "short": false
     }
    ]
   },
@@ -1350,6 +1350,18 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "VtxJDE9BIlQ",
+     "title": "WHO GON’ RUN THIS TOWN TONIGHTTTT 🎶Rihanna and JAY-Z perform “Run This Town” at Yankee Stadium.",
+     "published": "2026-12-24T17:00:11+00:00",
+     "short": true
+    },
+    {
+     "id": "T5CAucLZyhU",
+     "title": "Dana White Almost Paid Fedor $40M to Fight Brock Lesnar",
+     "published": "2026-12-24T15:00:11+00:00",
+     "short": true
+    },
+    {
      "id": "VyGAhGTNtjw",
      "title": "Not them struggling to pronounce King Bach's name",
      "published": "2026-12-23T21:00:08+00:00",
@@ -1426,18 +1438,6 @@
      "title": "Lamorne Morris and Alisha Boe Take Teamwork to a New Level | Table Talk with Teremana",
      "published": "2026-12-22T19:00:18+00:00",
      "short": false
-    },
-    {
-     "id": "LPmjKGN0RNk",
-     "title": "It's getting lit at Verzuz 👀",
-     "published": "2026-12-22T17:00:05+00:00",
-     "short": true
-    },
-    {
-     "id": "ZHDirQg0Q4M",
-     "title": "Dana White was at the Tyson-Holyfield Bite Fight",
-     "published": "2026-12-22T15:00:18+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "TIEu5ZjXU_4",
+     "title": "The Toyota bB Open Deck Is Peak JDM Weird",
+     "published": "2026-12-24T16:55:10+00:00",
+     "short": false
+    },
     {
      "id": "0eMU8px2A70",
      "title": "The Xterra Is Delayed Again",
@@ -1545,12 +1551,6 @@
      "title": "2027 Lexus TZ: New 3-Row EV For Luxury Families",
      "published": "2026-12-15T17:00:12+00:00",
      "short": true
-    },
-    {
-     "id": "JuBtCGoPduU",
-     "title": "2027 Lexus TZ: New 3-Row EV For Luxury Families",
-     "published": "2026-12-15T15:00:06+00:00",
-     "short": false
     }
    ]
   },
@@ -1655,6 +1655,18 @@
    "title": "Dr Joe Dispenza",
    "videos": [
     {
+     "id": "fWs-DVIKxBM",
+     "title": "When She Surrendered, She Found Connection",
+     "published": "2026-12-24T15:00:01+00:00",
+     "short": false
+    },
+    {
+     "id": "jgxvULW-_1w",
+     "title": "When You Change, So Does the World | Dr Joe Dispenza",
+     "published": "2026-12-24T13:44:43+00:00",
+     "short": true
+    },
+    {
      "id": "JafRDTLJ8ZM",
      "title": "At 12 Years Old, She Shares What Years of Meditation Taught Her",
      "published": "2026-12-20T15:00:15+00:00",
@@ -1730,18 +1742,6 @@
      "id": "E_xWL6Pc_8I",
      "title": "He Regained His Hearing",
      "published": "2026-11-26T15:00:17+00:00",
-     "short": false
-    },
-    {
-     "id": "WVwTmKOkQUs",
-     "title": "A Week That Could Change Your Life — Dr Joe Dispenza's 2027 Retreats",
-     "published": "2026-11-23T18:16:03+00:00",
-     "short": false
-    },
-    {
-     "id": "jWPpr-ydYfI",
-     "title": "As Joane’s Son Evolved, So Did She",
-     "published": "2026-11-22T15:00:11+00:00",
      "short": false
     }
    ]
@@ -1847,6 +1847,12 @@
    "title": "Enes Yilmazer",
    "videos": [
     {
+     "id": "bZ3aFIzUC6k",
+     "title": "What $25,000,000 Gets You in the Hollywood Hills",
+     "published": "2026-12-24T16:30:04+00:00",
+     "short": true
+    },
+    {
      "id": "KeQfCdt3E_0",
      "title": "Touring Bel Air's Newest $88,000,000 Modern Mega Mansion",
      "published": "2026-12-23T16:30:09+00:00",
@@ -1928,12 +1934,6 @@
      "id": "LZz1HM9xUmo",
      "title": "Touring Bel Air's Newest $88,000,000 Modern Mega Mansion",
      "published": "2026-11-16T16:30:37+00:00",
-     "short": false
-    },
-    {
-     "id": "84ne8PrfFMY",
-     "title": "Inside an All-Concrete Home Built Into a Cliffside in Mexico",
-     "published": "2026-11-07T16:30:07+00:00",
      "short": false
     }
    ]
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "HjisgleQZPM",
+     "title": "Santa is Indian.",
+     "published": "2026-12-24T16:03:17+00:00",
+     "short": true
+    },
+    {
      "id": "rLI9JItGfTw",
      "title": "Watch out for toe cancer.",
      "published": "2026-12-23T18:01:09+00:00",
@@ -2216,12 +2222,6 @@
      "id": "NzMBiDhM-eI",
      "title": "👀 SpaceX? #spacex  #tesla",
      "published": "2026-12-07T23:11:25+00:00",
-     "short": true
-    },
-    {
-     "id": "jac3LTttAXA",
-     "title": "One happy family.",
-     "published": "2026-12-07T18:05:22+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,18 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "OOT8qMxf9aY",
+     "title": "He got me",
+     "published": "2026-12-24T17:00:04+00:00",
+     "short": true
+    },
+    {
+     "id": "Y3irTNjtfxs",
+     "title": "I’m Begging You to Build a Personal Brand",
+     "published": "2026-12-24T13:00:06+00:00",
+     "short": false
+    },
+    {
      "id": "VTvoNOVuXD4",
      "title": "Calm down kids",
      "published": "2026-12-23T17:00:16+00:00",
@@ -2498,18 +2510,6 @@
      "id": "PEF9Nol2hhU",
      "title": "This is how I \"lost\" $500 Million",
      "published": "2026-12-16T18:34:44+00:00",
-     "short": true
-    },
-    {
-     "id": "dD2niulhfwI",
-     "title": "How to Promote a New Podcast on Social Media",
-     "published": "2026-12-15T20:45:19+00:00",
-     "short": true
-    },
-    {
-     "id": "glQB4bGrBss",
-     "title": "How to Market a Seasonal Business in the Off-Season",
-     "published": "2026-12-15T17:46:46+00:00",
      "short": true
     }
    ]
@@ -3191,6 +3191,12 @@
    "title": "Jordan TV",
    "videos": [
     {
+     "id": "JxHc0t0EDiA",
+     "title": "Beyond the Jam: The Complete Series",
+     "published": "2026-12-24T15:00:29+00:00",
+     "short": false
+    },
+    {
      "id": "XyYZolaJ8fY",
      "title": "Space Jam: Beyond the Jam, Episode 6: The Cultural Phenomenon",
      "published": "2026-12-20T15:00:04+00:00",
@@ -3273,12 +3279,6 @@
      "title": "The difference between playing the game and running the game? Control. The AJ41 has arrived.",
      "published": "2026-10-25T14:00:26+00:00",
      "short": true
-    },
-    {
-     "id": "8cUAUpkCdSE",
-     "title": "New season. New additional fastening technologies. #Jordan #JaysonTatum #Tatum5",
-     "published": "2026-10-20T16:01:10+00:00",
-     "short": true
     }
    ]
   },
@@ -3286,6 +3286,12 @@
    "id": "UCLuYADJ6hESLHX87JnsGbjA",
    "title": "Josh Johnson",
    "videos": [
+    {
+     "id": "uzNDvwDODfk",
+     "title": "He tried to Veto… again",
+     "published": "2026-12-24T15:33:47+00:00",
+     "short": true
+    },
     {
      "id": "mwHUAbVpez0",
      "title": "Trump Gets Epstein Files for Christmas",
@@ -3369,12 +3375,6 @@
      "title": "Quitting your job when you’re needed most",
      "published": "2026-11-28T16:26:17+00:00",
      "short": true
-    },
-    {
-     "id": "axRDGcFSkRg",
-     "title": "What The Biggest Game Ever Says About America",
-     "published": "2026-11-25T02:00:10+00:00",
-     "short": false
     }
    ]
   },
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "w0iJAGBOapY",
+     "title": "I think some people are using “therapy speak” to behave worse but defend their actions better.",
+     "published": "2026-12-24T15:58:02+00:00",
+     "short": true
+    },
+    {
      "id": "ilJqkFfyVnY",
      "title": "Did you know that the person who wrote & directed House Party ALSO created Shuri?! Reggie Hudlin",
      "published": "2026-12-24T04:12:14+00:00",
@@ -3560,12 +3566,6 @@
      "id": "JFa9gWsmvs8",
      "title": "My problem with Doomsday.",
      "published": "2026-12-20T04:27:08+00:00",
-     "short": true
-    },
-    {
-     "id": "TUJ9CchstrY",
-     "title": "I went to the movies today. There were no original movies being marketed. 😔",
-     "published": "2026-12-19T22:01:55+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "lLNLzWySIdk",
+     "title": "Sabrina Carpenter and Seth compete to unwrap Christmas presents while Day Drinking 🎁",
+     "published": "2026-12-24T17:12:24+00:00",
+     "short": true
+    },
+    {
      "id": "4Z4v4L87rQ0",
      "title": "Seth explains what happened to his fingernail 😅",
      "published": "2026-12-23T18:55:21+00:00",
@@ -3753,12 +3759,6 @@
      "title": "Jason Momoa shares how he handled the challenges of working in the desert for “Dune: Part 3”",
      "published": "2026-12-18T20:09:50+00:00",
      "short": true
-    },
-    {
-     "id": "z0r_MDGBQX4",
-     "title": "Trump Hosts G20 Summit, U.S and China to Extend Trade Deal: Late Night's News of the Week",
-     "published": "2026-12-18T19:20:47+00:00",
-     "short": false
     }
    ]
   },
@@ -4391,6 +4391,18 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "7rMdFvvOpSU",
+     "title": "Jimmy Carr: I Wish I Knew",
+     "published": "2026-12-24T16:00:17+00:00",
+     "short": false
+    },
+    {
+     "id": "rQrm0XD-Ubk",
+     "title": "Are we not sending each other clips and recs?",
+     "published": "2026-12-24T15:45:36+00:00",
+     "short": true
+    },
+    {
      "id": "ae2OAOH_zjI",
      "title": "Getting Hit By a Bus Made Ryan Hamilton Break His Rules",
      "published": "2026-12-23T16:00:27+00:00",
@@ -4467,18 +4479,6 @@
      "title": "Eric Andre: the upside of Anxiety",
      "published": "2026-12-15T16:00:17+00:00",
      "short": true
-    },
-    {
-     "id": "hH72UNAsCVs",
-     "title": "Blake Griffin on the Problem With Sports Media",
-     "published": "2026-12-14T16:00:23+00:00",
-     "short": false
-    },
-    {
-     "id": "3xP3m4AZ8VY",
-     "title": "Andy Richter finally loves himself ❤️",
-     "published": "2026-12-13T16:00:28+00:00",
-     "short": true
     }
    ]
   },
@@ -4486,6 +4486,24 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "WGQ9rapZU0o",
+     "title": "He pulled that name from the depths of her mind 🔮 #OzPearlman #MagicoftheMind",
+     "published": "2026-12-24T16:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "qgOO7fNp_fM",
+     "title": "live laugh chisme #GabrielIglesias #LonestarFluffy",
+     "published": "2026-12-24T15:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "bG5s84Ycz3w",
+     "title": "merry christmas ya friggin bonies #IThinkYouShouldLeave",
+     "published": "2026-12-24T14:00:00+00:00",
+     "short": true
+    },
     {
      "id": "oZmjzBBgtPA",
      "title": "a lot of walking and no magic #TaylorTomlinson",
@@ -4557,24 +4575,6 @@
      "title": "RZA tells Pete what Wu-Tang really means #thePeteDavidsonShow",
      "published": "2026-12-18T14:00:00+00:00",
      "short": true
-    },
-    {
-     "id": "vpVbD0sB_h4",
-     "title": "Get your story straight Jana #JohnEarly",
-     "published": "2026-12-17T18:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "LkyYy9Vj-Pg",
-     "title": "All new season, all new body, same old Bert. #FreeBert",
-     "published": "2026-12-17T16:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "hWOivi6ZJZY",
-     "title": "but for real, back it up #NaomiEkperigin",
-     "published": "2026-12-17T14:00:00+00:00",
-     "short": true
     }
    ]
   },
@@ -4582,6 +4582,12 @@
    "id": "UCUFgkRb0ZHc4Rpq15VRCICA",
    "title": "Nike",
    "videos": [
+    {
+     "id": "h_tSqzIgqiY",
+     "title": "‘Tis the Season for Taking Everything | Nike",
+     "published": "2026-12-24T15:00:31+00:00",
+     "short": false
+    },
     {
      "id": "Ww5IWOMVar4",
      "title": "*Just a little Clark in the Kingdom.",
@@ -4665,12 +4671,6 @@
      "title": "OUTLAST EVERYTHING | NIKE TECH | NSW",
      "published": "2026-11-02T15:00:36+00:00",
      "short": false
-    },
-    {
-     "id": "X04iAN_QhOY",
-     "title": "*Just the Caitlin 1 ‘Jinx.’ Face your fears. Then lace them up.",
-     "published": "2026-10-30T16:00:35+00:00",
-     "short": true
     }
    ]
   },
@@ -5075,6 +5075,12 @@
    "title": "Supercar Blondie",
    "videos": [
     {
+     "id": "BONti_wVVIg",
+     "title": "He used a drone engine to power his bike! 🤯",
+     "published": "2026-12-24T13:00:25+00:00",
+     "short": true
+    },
+    {
      "id": "hl2rllPWy9c",
      "title": "This plane can land on a helipad! 🤯",
      "published": "2026-12-22T14:30:25+00:00",
@@ -5156,12 +5162,6 @@
      "id": "Y2ff9zgFlqQ",
      "title": "How Roads are made! 😍",
      "published": "2026-11-27T13:00:35+00:00",
-     "short": true
-    },
-    {
-     "id": "fZgEzDiR2qE",
-     "title": "1950'S Convertibles Were A Work Of Art! 😍",
-     "published": "2026-11-25T15:16:34+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "nUmS4gXn5sQ",
+     "title": "What happens when online trolls from opposite sides of the political spectrum find love? #DailyShow",
+     "published": "2026-12-24T16:00:28+00:00",
+     "short": true
+    },
+    {
      "id": "4rdHZKc94U4",
      "title": "This holiday season, an unlikely duo learns how to steal… each other’s hearts #DailyShow #Hallmark",
      "published": "2026-12-23T19:00:02+00:00",
@@ -5349,12 +5355,6 @@
      "title": "Comedian Chloe Radcliffe on why she chooses to embrace her birthmark rather than shrink behind it",
      "published": "2026-12-18T16:02:14+00:00",
      "short": true
-    },
-    {
-     "id": "qkhuW9Xx9fc",
-     "title": "The Best of Desi Lydic at the Desk in 2026 | The Daily Show",
-     "published": "2026-12-18T14:00:01+00:00",
-     "short": false
     }
    ]
   },
@@ -5555,6 +5555,12 @@
    "title": "TheStraightPipes",
    "videos": [
     {
+     "id": "U4QCpz2qtUY",
+     "title": "OVERLAND! 2027 Toyota Sequoia TrailHunter Review",
+     "published": "2026-12-24T12:59:26+00:00",
+     "short": false
+    },
+    {
      "id": "ESNymDYiGFg",
      "title": "CHINESE CADILLAC? 2027 Jaecoo ET",
      "published": "2026-12-21T20:52:04+00:00",
@@ -5636,12 +5642,6 @@
      "id": "7zDtwSiT_JY",
      "title": "ROLLS-ROYCE or THIS?? Range Rover SV Bespoke Review",
      "published": "2026-11-06T13:00:06+00:00",
-     "short": false
-    },
-    {
-     "id": "bD0cMXedsVc",
-     "title": "RIP FOXBODY! 1989 IROC-Z Camaro Review",
-     "published": "2026-11-01T14:00:54+00:00",
      "short": false
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "qvWBpOmVIW8",
+     "title": "Christmas Special 2026: Best of What Now? with Trevor Noah",
+     "published": "2026-12-24T16:00:24+00:00",
+     "short": false
+    },
+    {
      "id": "x1qH0ytTm7g",
      "title": "Trevor Noah & Abdul El-Sayed on Why Power Changes People",
      "published": "2026-12-24T05:15:01+00:00",
@@ -5924,12 +5930,6 @@
      "id": "QpCL-q-lReA",
      "title": "Why Abdul El-Sayed Is Swearing In on This Quran",
      "published": "2026-12-18T05:00:39+00:00",
-     "short": true
-    },
-    {
-     "id": "zvIk3YNNNME",
-     "title": "Trevor Noah Learns to Say Mohammed | Abdul El-Sayed",
-     "published": "2026-12-17T20:00:01+00:00",
      "short": true
     }
    ]
