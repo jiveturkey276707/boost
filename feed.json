@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T10:29:11+00:00",
+ "updated": "2026-12-25T18:42:56+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -870,6 +870,12 @@
    "title": "Calm",
    "videos": [
     {
+     "id": "YHmfFuRM4rQ",
+     "title": "If you're tired, tangled in lights, and still showing up, I see you ❤️",
+     "published": "2026-12-25T18:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "erFZtWq1wiw",
      "title": "Thank you Rose Nisker, our Mindfulness Lead, for lending your voice to this one ❤️",
      "published": "2026-12-23T18:00:02+00:00",
@@ -951,12 +957,6 @@
      "id": "YlarTSeTjZ4",
      "title": "Forest bath, anyone? 🌲",
      "published": "2026-11-22T18:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "iVC_HB5r5Uo",
-     "title": "The fog has rolled in and my to-do list has rolled out.",
-     "published": "2026-11-19T18:00:01+00:00",
      "short": true
     }
    ]
@@ -1463,6 +1463,12 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "B7GHMlluc-U",
+     "title": "Doug's Dream Cars, Reviewing Concept Cars? What is Peak Car?! THIS CAR POD! EP143",
+     "published": "2026-12-25T14:55:16+00:00",
+     "short": false
+    },
+    {
      "id": "7rNos-0YNdQ",
      "title": "What Is Going On At Stellantis?",
      "published": "2026-12-25T08:00:39+00:00",
@@ -1545,12 +1551,6 @@
      "title": "The GMA T.50 Is an $8 Million Dream Car",
      "published": "2026-12-17T19:00:09+00:00",
      "short": true
-    },
-    {
-     "id": "HnrU5S1NXT4",
-     "title": "The GMA T.50 Is an $8 Million Dream Car",
-     "published": "2026-12-17T16:55:30+00:00",
-     "short": false
     }
    ]
   },
@@ -2040,7 +2040,7 @@
    "videos": [
     {
      "id": "Sa-iPlccu2U",
-     "title": "The Danger of Trusting the Wrong People - Best Motivational Speech Video | Eric Thomas",
+     "title": "You're Losing Control and Don't Even Know It | Eric Thomas Powerful Motivational Video",
      "published": "2026-12-21T08:00:08+00:00",
      "short": false
     },
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "0AUOMCDdsmc",
+     "title": "Thanks, mom and dad.",
+     "published": "2026-12-25T16:03:33+00:00",
+     "short": true
+    },
+    {
      "id": "HjisgleQZPM",
      "title": "Santa is Indian.",
      "published": "2026-12-24T16:03:17+00:00",
@@ -2216,12 +2222,6 @@
      "id": "iU4sErfWr2c",
      "title": "There’s a GTA gender gap.",
      "published": "2026-12-08T19:41:29+00:00",
-     "short": true
-    },
-    {
-     "id": "NzMBiDhM-eI",
-     "title": "👀 SpaceX? #spacex  #tesla",
-     "published": "2026-12-07T23:11:25+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "vzZYcp8loPU",
+     "title": "how to build self confidence",
+     "published": "2026-12-25T17:00:09+00:00",
+     "short": true
+    },
+    {
      "id": "OOT8qMxf9aY",
      "title": "He got me",
      "published": "2026-12-24T17:00:04+00:00",
@@ -2505,12 +2511,6 @@
      "title": "How often do you actually post content?",
      "published": "2026-12-16T23:00:02+00:00",
      "short": true
-    },
-    {
-     "id": "PEF9Nol2hhU",
-     "title": "This is how I \"lost\" $500 Million",
-     "published": "2026-12-16T18:34:44+00:00",
-     "short": true
     }
    ]
   },
@@ -2518,6 +2518,12 @@
    "id": "UC4PooiX37Pld1T8J5SYT-SQ",
    "title": "Good Mythical Morning",
    "videos": [
+    {
+     "id": "Bmm1pTcK0DI",
+     "title": "Tell The Truth Or Eat The Nasty Food with Seth Green (Throwback)",
+     "published": "2026-12-25T11:00:02+00:00",
+     "short": false
+    },
     {
      "id": "TQgmQqVMsjw",
      "title": "Rhett's chin reveal?!?",
@@ -2601,12 +2607,6 @@
      "title": "International Christmas Foods Taste Test",
      "published": "2026-12-14T11:00:02+00:00",
      "short": false
-    },
-    {
-     "id": "lVzm8omAeZw",
-     "title": "California is the best, and we are not sorry",
-     "published": "2026-12-12T17:00:08+00:00",
-     "short": true
     }
    ]
   },
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "nCs6RYqX48U",
+     "title": "Woke up to kids sleep all over my house.  This was my gift! Merry Christmas yall. 🎄🎁",
+     "published": "2026-12-25T16:13:12+00:00",
+     "short": true
+    },
+    {
+     "id": "hMrbkQMMkeU",
+     "title": "My niece put popcorn directly on top of her pizza.  Little kids stomachs can do anything! 😂😂😂",
+     "published": "2026-12-25T15:40:03+00:00",
+     "short": true
+    },
+    {
      "id": "afexlfiWutk",
      "title": "24k Magic performed by The Cousins™️ plus me on BGVs.",
      "published": "2026-12-25T08:14:02+00:00",
@@ -3554,18 +3566,6 @@
      "id": "0eyXgq5I9-0",
      "title": "This is just ridiculous.",
      "published": "2026-12-21T16:36:48+00:00",
-     "short": true
-    },
-    {
-     "id": "0ohVh3N6AUk",
-     "title": "I’m going home.",
-     "published": "2026-12-21T00:42:07+00:00",
-     "short": true
-    },
-    {
-     "id": "nndu7WOFHFY",
-     "title": "What’s the greatest white show of all time?",
-     "published": "2026-12-20T23:43:02+00:00",
      "short": true
     }
    ]
@@ -3990,7 +3990,7 @@
     },
     {
      "id": "Cz_7yRrfbe4",
-     "title": "Mashpi Lodge | Luxury Cloud Forest Hotel in Ecuador (Full Tour in 4K)",
+     "title": "Mashpi Lodge | Luxury Hotel in Ecuador's Cloud Forest (Full Tour in 4K)",
      "published": "2026-11-14T09:00:08+00:00",
      "short": false
     },
@@ -4487,6 +4487,24 @@
    "title": "Netflix Is A Joke",
    "videos": [
     {
+     "id": "BZSYDVfr_KQ",
+     "title": "Santa is SUCH a good guy #GerryDee",
+     "published": "2026-12-25T16:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "gK-Vb2ZXTRk",
+     "title": "Be careful what you wish for, Jennifer #GabrielIglesias #LonestarFluffy",
+     "published": "2026-12-25T15:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "f1qocf6QU3g",
+     "title": "Poppy Davidson was writing one sentence movie reviews way before your letterboxd account",
+     "published": "2026-12-25T14:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "WGQ9rapZU0o",
      "title": "He pulled that name from the depths of her mind 🔮 #OzPearlman #MagicoftheMind",
      "published": "2026-12-24T16:00:00+00:00",
@@ -4556,24 +4574,6 @@
      "id": "jrximyKy16k",
      "title": "not Gupta DO #HasanMinhaj",
      "published": "2026-12-19T16:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "XeaeAYKlzCc",
-     "title": "RZA remembers the greats of Staten Island hip hop #ThePeteDavidsonShow",
-     "published": "2026-12-19T14:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "G5gbDNt-vfE",
-     "title": "maybe next year #JerrySeinfeld",
-     "published": "2026-12-18T16:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "dlZpmpV9oD4",
-     "title": "RZA tells Pete what Wu-Tang really means #thePeteDavidsonShow",
-     "published": "2026-12-18T14:00:00+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "p2Vjk1QGl5c",
+     "title": "Desi and Jordan get caught in the crossfire of the “War on Christmas”",
+     "published": "2026-12-25T16:00:39+00:00",
+     "short": true
+    },
+    {
      "id": "OCDDgAyPlJs",
      "title": "Jon Stewart just wants AI to shut the f**k up #DailyShow #JonStewart #AI",
      "published": "2026-12-24T19:00:33+00:00",
@@ -5348,12 +5354,6 @@
      "id": "av2-Acjb6uw",
      "title": "With Free Speech Plus, you can say (almost) anything you want about Trump!",
      "published": "2026-12-19T16:02:14+00:00",
-     "short": true
-    },
-    {
-     "id": "kJiuyUuZqGQ",
-     "title": "Americans are fed a steady diet of propaganda about Black people, and Leslie Jones isn’t having it",
-     "published": "2026-12-18T19:02:32+00:00",
      "short": true
     }
    ]
@@ -6035,6 +6035,12 @@
    "title": "Wu-Tang Clan",
    "videos": [
     {
+     "id": "E4n9K_hMiPs",
+     "title": "Happy Holidays from Wu to you 👐",
+     "published": "2026-12-25T18:19:19+00:00",
+     "short": true
+    },
+    {
      "id": "aS9ClKGeib4",
      "title": "You ready?",
      "published": "2026-12-23T18:43:19+00:00",
@@ -6116,12 +6122,6 @@
      "id": "h1Did2RCur0",
      "title": "Legendario Act I is 20% off for pre-order, plus 20% off eligible merch and up to 50% off Final Sale.",
      "published": "2026-11-25T22:35:22+00:00",
-     "short": true
-    },
-    {
-     "id": "PJQNosPvY0o",
-     "title": "Who better to learn from than @rza1235 and DJ Ace ⚔️ Tune in on @siriusxm Channel 43.",
-     "published": "2026-11-25T20:27:46+00:00",
      "short": true
     }
    ]
