@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:44:01+00:00",
+ "updated": "2026-12-25T01:19:53+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -102,6 +102,12 @@
    "title": "Ali Siddiq",
    "videos": [
     {
+     "id": "TrUPIideCb8",
+     "title": "Uncle Was on Fire | Ali Siddiq Stand Up Comedy",
+     "published": "2026-12-24T19:00:11+00:00",
+     "short": false
+    },
+    {
      "id": "g0I4hKdoBYY",
      "title": "You a cat person or a dog person? | Ali Siddiq: The Dog | Stand Up Comedy",
      "published": "2026-12-22T19:00:24+00:00",
@@ -184,12 +190,6 @@
      "title": "I Tried Fighting a Professional Boxer | Ali Siddiq Stand Up Comedy",
      "published": "2026-12-03T19:00:04+00:00",
      "short": false
-    },
-    {
-     "id": "n_bLjKO6qmM",
-     "title": "I will never make this mistake again... 😅 | Ali Siddiq Stand Up Comedy",
-     "published": "2026-12-02T19:00:31+00:00",
-     "short": true
     }
    ]
   },
@@ -390,6 +390,24 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "Eij45ZinvGA",
+     "title": "McDonald's money",
+     "published": "2026-12-25T01:00:20+00:00",
+     "short": true
+    },
+    {
+     "id": "QHW0VFPI_7Y",
+     "title": "\"Oh, I got your ratio!\"",
+     "published": "2026-12-24T23:00:30+00:00",
+     "short": true
+    },
+    {
+     "id": "sy01j-sPXxU",
+     "title": "Black mom and sloth",
+     "published": "2026-12-24T20:00:27+00:00",
+     "short": true
+    },
+    {
      "id": "aD9to7pVTpM",
      "title": "Top 10 kid-led movies",
      "published": "2026-12-24T17:00:26+00:00",
@@ -460,24 +478,6 @@
      "title": "Why Eddie Is TRASH But Skyler White Deserves Grace 👀 MobLand & Breaking Bad Talk | Bald Brothers",
      "published": "2026-12-18T20:33:51+00:00",
      "short": false
-    },
-    {
-     "id": "tiXqdgArB88",
-     "title": "MobLand's Frankie is Tweety Bird With a Heart for Crime 🐤🔫 Bald Brothers Break Down the Finale",
-     "published": "2026-12-18T14:53:18+00:00",
-     "short": false
-    },
-    {
-     "id": "BLnCAMcn2OE",
-     "title": "KevOnStage's Shower Lives in Another Dimension 😭 The \"Courtesy Pee\" Talk Gets WILD | Bald Brothers",
-     "published": "2026-12-18T03:19:23+00:00",
-     "short": false
-    },
-    {
-     "id": "gvpPOQoLaTQ",
-     "title": "Tony's toys",
-     "published": "2026-12-17T23:00:24+00:00",
-     "short": true
     }
    ]
   },
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "KF0uGnS-mVE",
+     "title": "Porsche 911 Turbo S vs Lamborghini Huracan Performante! 🔥😱",
+     "published": "2026-12-24T19:04:35+00:00",
+     "short": true
+    },
+    {
      "id": "TiGmnlR_KN8",
      "title": "Does BMW need a supercar?",
      "published": "2026-12-23T19:04:32+00:00",
@@ -1048,12 +1054,6 @@
      "title": "EXCLUSIVE: Aston Martin Valen REVS! 🔥",
      "published": "2026-12-09T19:04:15+00:00",
      "short": true
-    },
-    {
-     "id": "_TXyPUzoNyA",
-     "title": "Omoda 7 Review: It Went Horribly Wrong...",
-     "published": "2026-12-09T11:05:46+00:00",
-     "short": false
     }
    ]
   },
@@ -1350,6 +1350,24 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "JGW1jbRMl_Q",
+     "title": "YVL IS OUTSIDE! Ken Carson is HERE",
+     "published": "2026-12-24T23:00:05+00:00",
+     "short": true
+    },
+    {
+     "id": "z72jattta8Y",
+     "title": "Wait Donnell speaks fluent Korean?",
+     "published": "2026-12-24T21:00:33+00:00",
+     "short": true
+    },
+    {
+     "id": "dDSaes1dL-o",
+     "title": "Dana White on His $35 Million Casino Run",
+     "published": "2026-12-24T19:00:10+00:00",
+     "short": true
+    },
+    {
      "id": "VtxJDE9BIlQ",
      "title": "WHO GON’ RUN THIS TOWN TONIGHTTTT 🎶Rihanna and JAY-Z perform “Run This Town” at Yankee Stadium.",
      "published": "2026-12-24T17:00:11+00:00",
@@ -1420,24 +1438,6 @@
      "title": "Alisa & Lamorne Play Good Cop Bad Cop Would @lamorneisfunny and Alisha Boe make decent cops? 🤷",
      "published": "2026-12-22T20:00:12+00:00",
      "short": true
-    },
-    {
-     "id": "dPxPzyjQ89I",
-     "title": "Dana White's Plan to Fix Boxing",
-     "published": "2026-12-22T20:00:07+00:00",
-     "short": true
-    },
-    {
-     "id": "3_V_j36YxMc",
-     "title": "Alisha Boe Likes To Dance But… she doesn't let a little thing like rhythm stop her from dancing 🕺",
-     "published": "2026-12-22T19:15:13+00:00",
-     "short": true
-    },
-    {
-     "id": "Jk_43ZRF_QI",
-     "title": "Lamorne Morris and Alisha Boe Take Teamwork to a New Level | Table Talk with Teremana",
-     "published": "2026-12-22T19:00:18+00:00",
-     "short": false
     }
    ]
   },
@@ -1462,6 +1462,18 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "3maHCW6_5xA",
+     "title": "I Still Love My Sequoia, Recall and All",
+     "published": "2026-12-24T23:00:04+00:00",
+     "short": true
+    },
+    {
+     "id": "meVJkXipHRU",
+     "title": "The bB Open Deck Is The King Of Quirk",
+     "published": "2026-12-24T19:00:36+00:00",
+     "short": true
+    },
     {
      "id": "TIEu5ZjXU_4",
      "title": "The Toyota bB Open Deck Is Peak JDM Weird",
@@ -1538,18 +1550,6 @@
      "id": "ewpg_osXQZ8",
      "title": "Rivian is Coming After Tesla's FSD",
      "published": "2026-12-16T19:00:09+00:00",
-     "short": true
-    },
-    {
-     "id": "gapNcZfa4m0",
-     "title": "This Is My FAVORITE Instagram Page",
-     "published": "2026-12-16T00:00:17+00:00",
-     "short": true
-    },
-    {
-     "id": "eYttIVTc5Qs",
-     "title": "2027 Lexus TZ: New 3-Row EV For Luxury Families",
-     "published": "2026-12-15T17:00:12+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "8No8PukOcAw",
+     "title": "Your wife loves Christmas & teams up with Tab who also loves Christmas to make a magical Christmas.",
+     "published": "2026-12-25T00:33:54+00:00",
+     "short": true
+    },
+    {
+     "id": "VSiVqcViID8",
+     "title": "Joe Russo said stop complaining about Doomsday it’s for the kids anyway!!",
+     "published": "2026-12-24T20:15:47+00:00",
+     "short": true
+    },
+    {
      "id": "w0iJAGBOapY",
      "title": "I think some people are using “therapy speak” to behave worse but defend their actions better.",
      "published": "2026-12-24T15:58:02+00:00",
@@ -3554,18 +3566,6 @@
      "id": "1NFK0eRxxMI",
      "title": "I’m watching Raising The Cannons and I have ONE THOUGHT!",
      "published": "2026-12-20T21:12:57+00:00",
-     "short": true
-    },
-    {
-     "id": "8Shj4b-5NVY",
-     "title": "Nala was kinda fine.",
-     "published": "2026-12-20T21:06:14+00:00",
-     "short": true
-    },
-    {
-     "id": "JFa9gWsmvs8",
-     "title": "My problem with Doomsday.",
-     "published": "2026-12-20T04:27:08+00:00",
      "short": true
     }
    ]
@@ -3863,6 +3863,12 @@
    "title": "Lofi Girl",
    "videos": [
     {
+     "id": "s-bqihYILE8",
+     "title": "we wish you the best holiday season and merry christmas",
+     "published": "2026-12-24T19:30:16+00:00",
+     "short": true
+    },
+    {
      "id": "z1WFT2uFNQ8",
      "title": "should have changed the “cat” to “magnificient orange cat” as well",
      "published": "2026-12-23T22:00:22+00:00",
@@ -3944,12 +3950,6 @@
      "id": "8PpNbDUlix0",
      "title": "share your perfect book + location combo 👇#booktube #reading #readingbook",
      "published": "2026-11-26T21:24:03+00:00",
-     "short": true
-    },
-    {
-     "id": "KkgJ34oNdeA",
-     "title": "ouch?? #ouch #turnyourphone #studygram",
-     "published": "2026-11-24T17:07:09+00:00",
      "short": true
     }
    ]
@@ -4679,6 +4679,12 @@
    "title": "NPR Music",
    "videos": [
     {
+     "id": "73VFCEcNE0g",
+     "title": "We're discussing Nat King Cole’s holiday classic, “The Christmas Song.\"",
+     "published": "2026-12-24T20:00:42+00:00",
+     "short": true
+    },
+    {
      "id": "e65SiUeGsFw",
      "title": "In 2026 artists tackled a myriad of political topics head-on.",
      "published": "2026-12-21T21:00:43+00:00",
@@ -4760,12 +4766,6 @@
      "id": "5E-yIjq2U-8",
      "title": "Interpol: Tiny Desk Concert",
      "published": "2026-12-03T10:00:33+00:00",
-     "short": false
-    },
-    {
-     "id": "a2SZXL1at0I",
-     "title": "Kim Gordon: Tiny Desk Concert",
-     "published": "2026-12-01T10:00:02+00:00",
      "short": false
     }
    ]
@@ -4979,6 +4979,12 @@
    "title": "StarTalk",
    "videos": [
     {
+     "id": "qWJty_ttlPE",
+     "title": "Why the Moon Needs Its Own Time Standard",
+     "published": "2026-12-24T23:00:15+00:00",
+     "short": true
+    },
+    {
      "id": "DJsxaeUPXfM",
      "title": "Jim Al-Khalili On Time",
      "published": "2026-12-22T22:31:48+00:00",
@@ -5060,12 +5066,6 @@
      "id": "7GBPufUpqfY",
      "title": "Imagine getting a push notification before a star explodes 💀",
      "published": "2026-12-02T16:00:06+00:00",
-     "short": true
-    },
-    {
-     "id": "m69knyJKQbE",
-     "title": "Why have we never landed a spacecraft on Mercury?",
-     "published": "2026-12-01T19:33:31+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "OCDDgAyPlJs",
+     "title": "Jon Stewart just wants AI to shut the f**k up #DailyShow #JonStewart #AI",
+     "published": "2026-12-24T19:00:33+00:00",
+     "short": true
+    },
+    {
      "id": "nUmS4gXn5sQ",
      "title": "What happens when online trolls from opposite sides of the political spectrum find love? #DailyShow",
      "published": "2026-12-24T16:00:28+00:00",
@@ -5348,12 +5354,6 @@
      "id": "kJiuyUuZqGQ",
      "title": "Americans are fed a steady diet of propaganda about Black people, and Leslie Jones isn’t having it",
      "published": "2026-12-18T19:02:32+00:00",
-     "short": true
-    },
-    {
-     "id": "txaTLLWIZLg",
-     "title": "Comedian Chloe Radcliffe on why she chooses to embrace her birthmark rather than shrink behind it",
-     "published": "2026-12-18T16:02:14+00:00",
      "short": true
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "XBAh5PToJsA",
+     "title": "The \"Double Check\" Logic",
+     "published": "2026-12-25T00:00:20+00:00",
+     "short": true
+    },
+    {
      "id": "qvWBpOmVIW8",
      "title": "Christmas Special 2026: Best of What Now? with Trevor Noah",
      "published": "2026-12-24T16:00:24+00:00",
@@ -5924,12 +5930,6 @@
      "id": "loZWA0RUxA8",
      "title": "Abdul El-Sayed Blames His Dad for His Beard",
      "published": "2026-12-18T20:00:02+00:00",
-     "short": true
-    },
-    {
-     "id": "QpCL-q-lReA",
-     "title": "Why Abdul El-Sayed Is Swearing In on This Quran",
-     "published": "2026-12-18T05:00:39+00:00",
      "short": true
     }
    ]
