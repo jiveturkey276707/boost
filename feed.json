@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:11:03+00:00",
+ "updated": "2026-12-26T09:56:00+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "ALmHKCC5P-w",
+     "title": "Porsche 911 GT3 RS v Corvette Z06: DRAG RACE",
+     "published": "2026-12-26T09:04:34+00:00",
+     "short": false
+    },
+    {
      "id": "KF0uGnS-mVE",
      "title": "Porsche 911 Turbo S vs Lamborghini Huracan Performante! 🔥😱",
      "published": "2026-12-24T19:04:35+00:00",
@@ -1047,12 +1053,6 @@
      "id": "E-6wbHgT61Y",
      "title": "1,000hp Ferrari vs 1,000hp BMW! 😱",
      "published": "2026-12-10T13:34:04+00:00",
-     "short": true
-    },
-    {
-     "id": "LbYMsqbAyJo",
-     "title": "EXCLUSIVE: Aston Martin Valen REVS! 🔥",
-     "published": "2026-12-09T19:04:15+00:00",
      "short": true
     }
    ]
@@ -3959,6 +3959,12 @@
    "title": "Luxury Travel Expert",
    "videos": [
     {
+     "id": "FwFBKc2Yqno",
+     "title": "Hidden Gem in the Dolomites | Alpin Garden Luxury Maison & Spa (Full Tour in 4K)",
+     "published": "2026-12-26T09:00:21+00:00",
+     "short": false
+    },
+    {
      "id": "TCG04xHmG00",
      "title": "Fairy Tale Luxury Hotel in Switzerland | Grand Hotel des Bains Kempinski St Moritz (4K Tour)",
      "published": "2026-12-19T09:00:26+00:00",
@@ -4040,12 +4046,6 @@
      "id": "bXyKqQLfct4",
      "title": "Regent Hong Kong | Phenomenal Penthouse Suite (Full Hotel Tour in 4K)",
      "published": "2026-09-19T08:00:19+00:00",
-     "short": false
-    },
-    {
-     "id": "xgEZ_TrQTQs",
-     "title": "Inside Canada’s Most Luxurious Wilderness Hotel | Sonora Resort (Full Tour in 4K)",
-     "published": "2026-09-12T08:00:33+00:00",
      "short": false
     }
    ]
