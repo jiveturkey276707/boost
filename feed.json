@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:39:48+00:00",
+ "updated": "2026-12-26T21:48:03+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "DpfxLCIxPIE",
+     "title": "Bogging with Bog Witches",
+     "published": "2026-12-26T18:42:37+00:00",
+     "short": true
+    },
+    {
      "id": "4hv3dz2W-pk",
      "title": "I remember when Gish galloping was a conservative podcaster thing 😂",
      "published": "2026-12-26T15:52:36+00:00",
@@ -663,12 +669,6 @@
      "id": "lUdrCP902Vg",
      "title": "Dudes ruin everything",
      "published": "2026-12-15T15:46:51+00:00",
-     "short": true
-    },
-    {
-     "id": "mdzBxaBlBQk",
-     "title": "Where the Native American food?",
-     "published": "2026-12-14T22:55:49+00:00",
      "short": true
     }
    ]
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "RyWwhBfSHWY",
+     "title": "The Toyota Land Cruisers Idle Up function is perfect for colder days!",
+     "published": "2026-12-26T19:04:18+00:00",
+     "short": true
+    },
+    {
      "id": "ALmHKCC5P-w",
      "title": "Porsche 911 GT3 RS v Corvette Z06: DRAG RACE",
      "published": "2026-12-26T09:04:34+00:00",
@@ -1047,12 +1053,6 @@
      "id": "2Kg_N1inoZ4",
      "title": "The Jeep's on its way back to America 🇺🇸🤣",
      "published": "2026-12-11T18:04:27+00:00",
-     "short": true
-    },
-    {
-     "id": "E-6wbHgT61Y",
-     "title": "1,000hp Ferrari vs 1,000hp BMW! 😱",
-     "published": "2026-12-10T13:34:04+00:00",
      "short": true
     }
    ]
@@ -1463,6 +1463,12 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "u9C8iY_ZpkE",
+     "title": "What Is The Best State For Car Enthusiasts?",
+     "published": "2026-12-26T19:00:07+00:00",
+     "short": true
+    },
+    {
      "id": "B7GHMlluc-U",
      "title": "Doug's Dream Cars, Reviewing Concept Cars? What is Peak Car?! THIS CAR POD! EP143",
      "published": "2026-12-25T14:55:16+00:00",
@@ -1545,12 +1551,6 @@
      "title": "The Nissan Skyline Returns! Maserati Strikes Back! Is the Slate Truck Doomed? THIS CAR POD! EP142",
      "published": "2026-12-18T14:55:25+00:00",
      "short": false
-    },
-    {
-     "id": "pEm3Cgt5mk0",
-     "title": "The GMA T.50 Is an $8 Million Dream Car",
-     "published": "2026-12-17T19:00:09+00:00",
-     "short": true
     }
    ]
   },
@@ -2999,6 +2999,12 @@
    "title": "jimgaffigan",
    "videos": [
     {
+     "id": "kAGzZQYcy24",
+     "title": "Holiday eating is devastating for the belt industry. Live show tickets at JimGaffigan.com",
+     "published": "2026-12-26T18:14:20+00:00",
+     "short": true
+    },
+    {
      "id": "zlOA-zWHgXQ",
      "title": "Best of Jim Gaffigan: Christmas Jokes",
      "published": "2026-12-22T01:00:21+00:00",
@@ -3080,12 +3086,6 @@
      "id": "vv14dLeMjk4",
      "title": "Fathertime Bourbon: The Beloved. Now shipping. Order at Fathertime-Bourbon.com",
      "published": "2026-11-24T15:04:21+00:00",
-     "short": true
-    },
-    {
-     "id": "6bR2aOosKsk",
-     "title": "Celebrating 1 year and 5 millions views of ‘Live From Old Forester: The Bourbon Set’ on YouTube.",
-     "published": "2026-11-23T18:21:33+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "WX-OxQ7qixI",
+     "title": "I HATE THE DURSLEY FAMILY EVEN MORE CUZ THE TV SHOW GAVE THEM MORE TIME.",
+     "published": "2026-12-26T21:29:22+00:00",
+     "short": true
+    },
+    {
+     "id": "D5fHDceUyp8",
+     "title": "This is NOT what I want to wake up to. 😔",
+     "published": "2026-12-26T21:26:51+00:00",
+     "short": true
+    },
+    {
      "id": "wHkRL5TxHgA",
      "title": "I really wanted that Talkboy.",
      "published": "2026-12-25T22:00:11+00:00",
@@ -3554,18 +3566,6 @@
      "id": "qwgRzooFMVs",
      "title": "One year for no good reason I did a photo shoot with my BlackBerry and Tahir lit me up about it!",
      "published": "2026-12-22T18:37:16+00:00",
-     "short": true
-    },
-    {
-     "id": "FqY6cxPmkYs",
-     "title": "This is not a face mask. This is a BRO MASK.",
-     "published": "2026-12-21T21:17:51+00:00",
-     "short": true
-    },
-    {
-     "id": "UYyis_LebU0",
-     "title": "This woman straight up lies to this judge about driving this car with NO SHAME!!",
-     "published": "2026-12-21T19:55:35+00:00",
      "short": true
     }
    ]
@@ -4151,6 +4151,12 @@
    "title": "Michelle Wolf",
    "videos": [
     {
+     "id": "BRRplcU4DFs",
+     "title": "Shout out to Mariah Carey for being the star of a show she’s not even on #comedy #dad #pokemon",
+     "published": "2026-12-26T21:23:39+00:00",
+     "short": true
+    },
+    {
      "id": "O9TCB3UECVE",
      "title": "Maybe by next year he’ll get the letter c down. #comedy #bff #war #letters",
      "published": "2026-12-22T21:46:34+00:00",
@@ -4232,12 +4238,6 @@
      "id": "gYZ-i3x0ZNQ",
      "title": "What a time to be alive #comedy #thanksgiving #lead #food",
      "published": "2026-11-27T18:12:55+00:00",
-     "short": true
-    },
-    {
-     "id": "0y4zQBh8XkQ",
-     "title": "Always trying to improve myself #comedy #standup #wellness #health",
-     "published": "2026-11-25T19:34:30+00:00",
      "short": true
     }
    ]
@@ -4979,6 +4979,12 @@
    "title": "StarTalk",
    "videos": [
     {
+     "id": "V0coCjPB_Fg",
+     "title": "What If Time Existed Before the Big Bang?",
+     "published": "2026-12-26T18:30:16+00:00",
+     "short": true
+    },
+    {
      "id": "qWJty_ttlPE",
      "title": "Why the Moon Needs Its Own Time Standard",
      "published": "2026-12-24T23:00:15+00:00",
@@ -5061,12 +5067,6 @@
      "title": "The Dawn of Synthetic Cells, with Kate Adamala",
      "published": "2026-12-06T19:43:53+00:00",
      "short": false
-    },
-    {
-     "id": "7GBPufUpqfY",
-     "title": "Imagine getting a push notification before a star explodes 💀",
-     "published": "2026-12-02T16:00:06+00:00",
-     "short": true
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "CQ27lSnL8oE",
+     "title": "Trumpers say one thing, their hats say another #dailyshow",
+     "published": "2026-12-26T19:02:20+00:00",
+     "short": true
+    },
+    {
      "id": "AQ7QziwLYDk",
      "title": "Lou Diamond Phillips explains how guardrails are already in place for AI performances #dailyshow",
      "published": "2026-12-26T16:02:02+00:00",
@@ -5349,12 +5355,6 @@
      "title": "30 F**king Years of Christmas on TDS: Michael Kosta & Troy Iwata Raise a Glass | The Daily Show",
      "published": "2026-12-21T14:00:30+00:00",
      "short": false
-    },
-    {
-     "id": "pdp6hAhmd70",
-     "title": "Neil deGrasse Tyson gives his take on the UFO files released by the Pentagon #DailyShow",
-     "published": "2026-12-20T19:00:13+00:00",
-     "short": true
     }
    ]
   },
