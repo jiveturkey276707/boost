@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:56:00+00:00",
+ "updated": "2026-12-26T17:39:48+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -198,6 +198,12 @@
    "title": "Alton Brown",
    "videos": [
     {
+     "id": "Uah1vIqZ_xY",
+     "title": "Alton Brown Cooks Food | Season 1 Finale",
+     "published": "2026-12-26T14:00:19+00:00",
+     "short": false
+    },
+    {
      "id": "UlepHCNZ5A4",
      "title": "Alton Brown Cooks Food | Holiday Episode: Yeast Navidad",
      "published": "2026-12-19T14:00:35+00:00",
@@ -279,12 +285,6 @@
      "id": "i-MDV0VkHEg",
      "title": "Alton Brown Cooks Food | Episode 37: Testing",
      "published": "2026-08-15T13:00:01+00:00",
-     "short": false
-    },
-    {
-     "id": "hGPAWaLyuYM",
-     "title": "Alton Brown Cooks Food | Episode 36: Hey Puddin’! (Moo Part 3)",
-     "published": "2026-08-08T13:00:02+00:00",
      "short": false
     }
    ]
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "4hv3dz2W-pk",
+     "title": "I remember when Gish galloping was a conservative podcaster thing 😂",
+     "published": "2026-12-26T15:52:36+00:00",
+     "short": true
+    },
+    {
      "id": "S9_JyoycgIM",
      "title": "Coffee shops aren’t real",
      "published": "2026-12-24T12:24:36+00:00",
@@ -663,12 +669,6 @@
      "id": "mdzBxaBlBQk",
      "title": "Where the Native American food?",
      "published": "2026-12-14T22:55:49+00:00",
-     "short": true
-    },
-    {
-     "id": "exVjRUEKhYQ",
-     "title": "I keep forgetting to tell people about the whole 🍑 business I run 😂",
-     "published": "2026-12-14T15:25:02+00:00",
      "short": true
     }
    ]
@@ -1559,6 +1559,12 @@
    "title": "DownieLive",
    "videos": [
     {
+     "id": "sYnHZ_JGwc8",
+     "title": "Taking the TRAIN from Bangkok to Bali - FULL SERIES",
+     "published": "2026-12-26T14:30:31+00:00",
+     "short": false
+    },
+    {
      "id": "cksjbQ4MyG4",
      "title": "2 weeks on the Orient Silk Road Express",
      "published": "2026-12-05T13:29:03+00:00",
@@ -1641,12 +1647,6 @@
      "title": "We tried the viral train restaurant in Bangkok",
      "published": "2026-07-30T15:35:04+00:00",
      "short": true
-    },
-    {
-     "id": "eSPiglO0yag",
-     "title": "Ep 2 - Taking the TRAIN from Bangkok to Bali",
-     "published": "2026-07-25T14:45:06+00:00",
-     "short": false
     }
    ]
   },
@@ -1847,6 +1847,12 @@
    "title": "Enes Yilmazer",
    "videos": [
     {
+     "id": "klWJqNAZrwI",
+     "title": "Touring a $12,000,000 Modern Mansion in the Middle of Nowhere",
+     "published": "2026-12-26T16:30:20+00:00",
+     "short": false
+    },
+    {
      "id": "bZ3aFIzUC6k",
      "title": "What $25,000,000 Gets You in the Hollywood Hills",
      "published": "2026-12-24T16:30:04+00:00",
@@ -1928,12 +1934,6 @@
      "id": "B_Lnv-NDhd4",
      "title": "Is This the Future of Housing?",
      "published": "2026-11-21T16:30:13+00:00",
-     "short": false
-    },
-    {
-     "id": "LZz1HM9xUmo",
-     "title": "Touring Bel Air's Newest $88,000,000 Modern Mega Mansion",
-     "published": "2026-11-16T16:30:37+00:00",
      "short": false
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "g3_tSxRAh_w",
+     "title": "I wish more business owners understood this...",
+     "published": "2026-12-26T17:00:20+00:00",
+     "short": true
+    },
+    {
      "id": "vzZYcp8loPU",
      "title": "how to build self confidence",
      "published": "2026-12-25T17:00:09+00:00",
@@ -2505,12 +2511,6 @@
      "title": "How to Grow Your Business SO Fast it Feels Like EASY MODE",
      "published": "2026-12-17T15:13:43+00:00",
      "short": false
-    },
-    {
-     "id": "b8rP-sldZ3Q",
-     "title": "How often do you actually post content?",
-     "published": "2026-12-16T23:00:02+00:00",
-     "short": true
     }
    ]
   },
@@ -3287,6 +3287,12 @@
    "title": "Josh Johnson",
    "videos": [
     {
+     "id": "OE8sHCw-VvE",
+     "title": "The Epstein Transparency Act",
+     "published": "2026-12-26T13:36:36+00:00",
+     "short": true
+    },
+    {
      "id": "uzNDvwDODfk",
      "title": "He tried to Veto… again",
      "published": "2026-12-24T15:33:47+00:00",
@@ -3368,12 +3374,6 @@
      "id": "-wD3un9Yleg",
      "title": "Why do grocery stores do this?",
      "published": "2026-11-28T23:50:02+00:00",
-     "short": true
-    },
-    {
-     "id": "TlM1IfvJkXA",
-     "title": "Quitting your job when you’re needed most",
-     "published": "2026-11-28T16:26:17+00:00",
      "short": true
     }
    ]
@@ -4487,6 +4487,18 @@
    "title": "Netflix Is A Joke",
    "videos": [
     {
+     "id": "nEVbgn-hI3M",
+     "title": "I’m listening… #StavrosHalkias",
+     "published": "2026-12-26T16:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "MwIKZsSPDG0",
+     "title": "\"We coulda OWNED the Giants!!” - Pete Davidson’s grandpa",
+     "published": "2026-12-26T14:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "BZSYDVfr_KQ",
      "title": "Santa is SUCH a good guy #GerryDee",
      "published": "2026-12-25T16:00:00+00:00",
@@ -4562,18 +4574,6 @@
      "id": "-ryhkI6VbSQ",
      "title": "Sleeping Beauty vs The Shark Wrangler #SebastianManiscalco",
      "published": "2026-12-20T16:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "z6hGBIXqq2Q",
-     "title": "RZA speaks to Wu-Tang's mystique and their secret album #ThePeteDavidsonShow",
-     "published": "2026-12-20T14:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "jrximyKy16k",
-     "title": "not Gupta DO #HasanMinhaj",
-     "published": "2026-12-19T16:00:00+00:00",
      "short": true
     }
    ]
@@ -5075,6 +5075,12 @@
    "title": "Supercar Blondie",
    "videos": [
     {
+     "id": "4l9VvaQC_90",
+     "title": "This bike has a BRAIN?! 🧠🤯",
+     "published": "2026-12-26T13:00:24+00:00",
+     "short": true
+    },
+    {
      "id": "BONti_wVVIg",
      "title": "He used a drone engine to power his bike! 🤯",
      "published": "2026-12-24T13:00:25+00:00",
@@ -5156,12 +5162,6 @@
      "id": "-v63fQpzdM0",
      "title": "This Boat Costs 300K/ Week To Rent! 🫣",
      "published": "2026-11-28T13:00:11+00:00",
-     "short": true
-    },
-    {
-     "id": "Y2ff9zgFlqQ",
-     "title": "How Roads are made! 😍",
-     "published": "2026-11-27T13:00:35+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,18 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "AQ7QziwLYDk",
+     "title": "Lou Diamond Phillips explains how guardrails are already in place for AI performances #dailyshow",
+     "published": "2026-12-26T16:02:02+00:00",
+     "short": true
+    },
+    {
+     "id": "Q1_J4FkRUaU",
+     "title": "The Best of Jon Stewart in 2026 | The Daily Show",
+     "published": "2026-12-26T14:00:24+00:00",
+     "short": false
+    },
+    {
      "id": "y6z91wHWVuA",
      "title": "Melania read some traditional Slovenian Christmas erotic fan fiction for the children #DailyShow",
      "published": "2026-12-25T19:00:10+00:00",
@@ -5342,18 +5354,6 @@
      "id": "pdp6hAhmd70",
      "title": "Neil deGrasse Tyson gives his take on the UFO files released by the Pentagon #DailyShow",
      "published": "2026-12-20T19:00:13+00:00",
-     "short": true
-    },
-    {
-     "id": "sEle37n8w0s",
-     "title": "Hobbies are a healthy obsession, and no one knows that better than premier hobbyist Nick Offerman",
-     "published": "2026-12-20T16:00:32+00:00",
-     "short": true
-    },
-    {
-     "id": "3wmxJgIHV10",
-     "title": "Cindy Cohn explains how regulating AI could backfire by handing even more power to tech giants",
-     "published": "2026-12-19T19:02:08+00:00",
      "short": true
     }
    ]
