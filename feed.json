@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:42:56+00:00",
+ "updated": "2026-12-26T01:11:03+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "wHkRL5TxHgA",
+     "title": "I really wanted that Talkboy.",
+     "published": "2026-12-25T22:00:11+00:00",
+     "short": true
+    },
+    {
      "id": "nCs6RYqX48U",
      "title": "Woke up to kids sleep all over my house.  This was my gift! Merry Christmas yall. 🎄🎁",
      "published": "2026-12-25T16:13:12+00:00",
@@ -3560,12 +3566,6 @@
      "id": "UYyis_LebU0",
      "title": "This woman straight up lies to this judge about driving this car with NO SHAME!!",
      "published": "2026-12-21T19:55:35+00:00",
-     "short": true
-    },
-    {
-     "id": "0eyXgq5I9-0",
-     "title": "This is just ridiculous.",
-     "published": "2026-12-21T16:36:48+00:00",
      "short": true
     }
    ]
@@ -3972,7 +3972,7 @@
     },
     {
      "id": "Jcuc9iO1k8w",
-     "title": "Iberia A350 Business Class | Ecuador to Spain | Full Flight Experience",
+     "title": "Iberia A350 Business Class | Ecuador to Spain | Full Flight Experience in 4K",
      "published": "2026-12-05T09:00:27+00:00",
      "short": false
     },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "y6z91wHWVuA",
+     "title": "Melania read some traditional Slovenian Christmas erotic fan fiction for the children #DailyShow",
+     "published": "2026-12-25T19:00:10+00:00",
+     "short": true
+    },
+    {
      "id": "p2Vjk1QGl5c",
      "title": "Desi and Jordan get caught in the crossfire of the “War on Christmas”",
      "published": "2026-12-25T16:00:39+00:00",
@@ -5348,12 +5354,6 @@
      "id": "3wmxJgIHV10",
      "title": "Cindy Cohn explains how regulating AI could backfire by handing even more power to tech giants",
      "published": "2026-12-19T19:02:08+00:00",
-     "short": true
-    },
-    {
-     "id": "av2-Acjb6uw",
-     "title": "With Free Speech Plus, you can say (almost) anything you want about Trump!",
-     "published": "2026-12-19T16:02:14+00:00",
      "short": true
     }
    ]
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "Ght5rcmwkTo",
+     "title": "When \"Napkin\" Means Something VERY Different! 😳🌮",
+     "published": "2026-12-26T00:00:38+00:00",
+     "short": true
+    },
+    {
      "id": "XBAh5PToJsA",
      "title": "The \"Double Check\" Logic",
      "published": "2026-12-25T00:00:20+00:00",
@@ -5924,12 +5930,6 @@
      "id": "GMR7Ki7tY4M",
      "title": "You Don’t Actually Own Your Digital Games!",
      "published": "2026-12-19T00:00:16+00:00",
-     "short": true
-    },
-    {
-     "id": "loZWA0RUxA8",
-     "title": "Abdul El-Sayed Blames His Dad for His Beard",
-     "published": "2026-12-18T20:00:02+00:00",
      "short": true
     }
    ]
