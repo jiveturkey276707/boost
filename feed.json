@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:13:56+00:00",
+ "updated": "2026-12-27T19:45:07+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -102,6 +102,18 @@
    "title": "Ali Siddiq",
    "videos": [
     {
+     "id": "PgbOHa5kClg",
+     "title": "The Robe Life | Ali Siddiq: The Dog | Stand Up Comedy",
+     "published": "2026-12-27T19:00:23+00:00",
+     "short": false
+    },
+    {
+     "id": "kNIVFmbFXWg",
+     "title": "I am all about that robe life! | Ali Siddiq Stand Up Comedy",
+     "published": "2026-12-27T19:00:18+00:00",
+     "short": true
+    },
+    {
      "id": "TrUPIideCb8",
      "title": "Uncle Was on Fire | Ali Siddiq Stand Up Comedy",
      "published": "2026-12-24T19:00:11+00:00",
@@ -177,18 +189,6 @@
      "id": "Z_LykrXVKAM",
      "title": "My Arrest Story | Ali Siddiq Stand Up Comedy",
      "published": "2026-12-06T19:00:02+00:00",
-     "short": false
-    },
-    {
-     "id": "OJCyPDti6Gk",
-     "title": "My mama regretted asking me this... 😂 | Ali Siddiq Stand Up Comedy",
-     "published": "2026-12-04T19:00:11+00:00",
-     "short": true
-    },
-    {
-     "id": "Ddhnw5pFRYk",
-     "title": "I Tried Fighting a Professional Boxer | Ali Siddiq Stand Up Comedy",
-     "published": "2026-12-03T19:00:04+00:00",
      "short": false
     }
    ]
@@ -390,6 +390,12 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "cfT933ZZOdk",
+     "title": "KevOnStage’s Kid Roasts Their Hotel Room As “Three Feet” 😂 Tour Life Got These Kids DONE",
+     "published": "2026-12-27T18:45:27+00:00",
+     "short": false
+    },
+    {
      "id": "NMMTTXHoi7w",
      "title": "KevOnStage & Tony Baker Explain Why Chunk Bringing Sloth Home Was NOT It 😭 The Goonies Rewatch",
      "published": "2026-12-27T04:17:17+00:00",
@@ -472,12 +478,6 @@
      "title": "No orgies for Tony",
      "published": "2026-12-22T17:00:09+00:00",
      "short": true
-    },
-    {
-     "id": "8Sg4k6BHYQU",
-     "title": "KevOnStage Explains Why True Crime Docs Hit Different (And Why He Keeps His Circle TIGHT) 😳🔪",
-     "published": "2026-12-22T14:47:56+00:00",
-     "short": false
     }
    ]
   },
@@ -870,6 +870,12 @@
    "title": "Calm",
    "videos": [
     {
+     "id": "wcle84j8AC4",
+     "title": "Where’s your favorite place to pootle?",
+     "published": "2026-12-27T18:00:01+00:00",
+     "short": true
+    },
+    {
      "id": "YHmfFuRM4rQ",
      "title": "If you're tired, tangled in lights, and still showing up, I see you ❤️",
      "published": "2026-12-25T18:00:00+00:00",
@@ -952,12 +958,6 @@
      "title": "Save this for the bathroom escape at the family dinner.",
      "published": "2026-11-26T17:00:01+00:00",
      "short": true
-    },
-    {
-     "id": "YlarTSeTjZ4",
-     "title": "Forest bath, anyone? 🌲",
-     "published": "2026-11-22T18:00:00+00:00",
-     "short": true
     }
    ]
   },
@@ -965,6 +965,12 @@
    "id": "UCUhFaUpnq31m6TNX2VKVSVA",
    "title": "carwow",
    "videos": [
+    {
+     "id": "1Z8nqbaS6DA",
+     "title": "Lamborghini Huracan vs Ferrari 458 Speciale! 🔥😱",
+     "published": "2026-12-27T19:04:28+00:00",
+     "short": true
+    },
     {
      "id": "RyWwhBfSHWY",
      "title": "The Toyota Land Cruisers Idle Up function is perfect for colder days!",
@@ -1048,12 +1054,6 @@
      "title": "Every Corvette vs 1,270hp Hybrid C8!",
      "published": "2026-12-12T11:04:04+00:00",
      "short": false
-    },
-    {
-     "id": "2Kg_N1inoZ4",
-     "title": "The Jeep's on its way back to America 🇺🇸🤣",
-     "published": "2026-12-11T18:04:27+00:00",
-     "short": true
     }
    ]
   },
@@ -1061,6 +1061,12 @@
    "id": "UCnFhQlaQIqs6vw_mmG0bRww",
    "title": "Cecilia Blomdahl",
    "videos": [
+    {
+     "id": "9noAnLPT6uI",
+     "title": "24 Hours in the Darkest Place in the World (Polar Night)",
+     "published": "2026-12-27T15:00:39+00:00",
+     "short": false
+    },
     {
      "id": "a0vqLorg8R0",
      "title": "Living in total darkness on Svalbard",
@@ -1144,12 +1150,6 @@
      "title": "Polar Night Begins︱3 Months of Darkness on Svalbard",
      "published": "2026-11-01T15:00:08+00:00",
      "short": false
-    },
-    {
-     "id": "w2nQDZEQXlE",
-     "title": "Strange things have been happening in this old building…",
-     "published": "2026-10-31T16:32:27+00:00",
-     "short": true
     }
    ]
   },
@@ -1463,6 +1463,12 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "r_ZaRD8xWno",
+     "title": "Have We Reached \"Peak\" Car Already?",
+     "published": "2026-12-27T19:00:30+00:00",
+     "short": true
+    },
+    {
      "id": "u9C8iY_ZpkE",
      "title": "What Is The Best State For Car Enthusiasts?",
      "published": "2026-12-26T19:00:07+00:00",
@@ -1545,12 +1551,6 @@
      "title": "Audi Is Leaving The US Market?",
      "published": "2026-12-18T19:00:27+00:00",
      "short": true
-    },
-    {
-     "id": "ic0xXUeyf5I",
-     "title": "The Nissan Skyline Returns! Maserati Strikes Back! Is the Slate Truck Doomed? THIS CAR POD! EP142",
-     "published": "2026-12-18T14:55:25+00:00",
-     "short": false
     }
    ]
   },
@@ -1655,6 +1655,12 @@
    "title": "Dr Joe Dispenza",
    "videos": [
     {
+     "id": "CZP-BHASJDg",
+     "title": "When the Unknown Speaks in the Language of Love",
+     "published": "2026-12-27T15:00:34+00:00",
+     "short": false
+    },
+    {
      "id": "fWs-DVIKxBM",
      "title": "When She Surrendered, She Found Connection",
      "published": "2026-12-24T15:00:01+00:00",
@@ -1736,12 +1742,6 @@
      "id": "fjrL1rHk_Io",
      "title": "A New Reason to Believe",
      "published": "2026-11-29T15:00:31+00:00",
-     "short": false
-    },
-    {
-     "id": "E_xWL6Pc_8I",
-     "title": "He Regained His Hearing",
-     "published": "2026-11-26T15:00:17+00:00",
      "short": false
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "EbvI03zgC0o",
+     "title": "Shoutout to all the young entrepreneurs out there",
+     "published": "2026-12-27T17:00:38+00:00",
+     "short": true
+    },
+    {
      "id": "g3_tSxRAh_w",
      "title": "I wish more business owners understood this...",
      "published": "2026-12-26T17:00:20+00:00",
@@ -2505,12 +2511,6 @@
      "title": "What to Do When Your Content Gets Low Views",
      "published": "2026-12-17T18:15:49+00:00",
      "short": true
-    },
-    {
-     "id": "O_PHcRgBa28",
-     "title": "How to Grow Your Business SO Fast it Feels Like EASY MODE",
-     "published": "2026-12-17T15:13:43+00:00",
-     "short": false
     }
    ]
   },
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "Iys0Bg9Jl4g",
+     "title": "At Christmas dinner I ran a pumpkin pie experiment.  Now that my fam is gone I can share the results",
+     "published": "2026-12-27T18:41:21+00:00",
+     "short": true
+    },
+    {
+     "id": "f25I2tiDwrE",
+     "title": "Sometimes I be wanting to smoke me a lil cigarette. 🚬",
+     "published": "2026-12-27T17:59:18+00:00",
+     "short": true
+    },
+    {
      "id": "_-r7wPbt7hY",
      "title": "Dude asked to borrow $8 from a woman he was trying to holler at.",
      "published": "2026-12-27T04:20:10+00:00",
@@ -3554,18 +3566,6 @@
      "id": "QAoqDBDNCbY",
      "title": "Zay’s 2nd scout for his short film.  He’s a little intimidated but HE GOT IT! I believe in him!!",
      "published": "2026-12-24T04:09:40+00:00",
-     "short": true
-    },
-    {
-     "id": "zLWA3dY-K2U",
-     "title": "I’m kinda embarrassed behind this. 😔😔😔",
-     "published": "2026-12-24T00:40:03+00:00",
-     "short": true
-    },
-    {
-     "id": "o8yFQK9F_UU",
-     "title": "I found a wing on the ground in Atlanta.",
-     "published": "2026-12-23T02:06:21+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "MihWuOk26NE",
+     "title": "James Acaster Roasts Marvel, Claims Seth Stole Jokes and Shares His Idea to Rig American Elections",
+     "published": "2026-12-27T14:00:11+00:00",
+     "short": false
+    },
+    {
      "id": "lLNLzWySIdk",
      "title": "Sabrina Carpenter and Seth compete to unwrap Christmas presents while Day Drinking 🎁",
      "published": "2026-12-24T17:12:24+00:00",
@@ -3752,12 +3758,6 @@
      "id": "L7zAOMuSdFs",
      "title": "Charli XCX opens up about her career journey and how she got to where she is today",
      "published": "2026-12-18T20:38:17+00:00",
-     "short": true
-    },
-    {
-     "id": "rNm7neHvPVU",
-     "title": "Jason Momoa shares how he handled the challenges of working in the desert for “Dune: Part 3”",
-     "published": "2026-12-18T20:09:50+00:00",
      "short": true
     }
    ]
@@ -4487,6 +4487,18 @@
    "title": "Netflix Is A Joke",
    "videos": [
     {
+     "id": "iZzv9r4ryKA",
+     "title": "just a quick outfit change Lord #KattWilliams",
+     "published": "2026-12-27T16:00:00+00:00",
+     "short": true
+    },
+    {
+     "id": "L7hiDhiyUPE",
+     "title": "And now entering the ring: Fluffyyyyyy!! #GabrielIglesias #LonestarFluffy",
+     "published": "2026-12-27T15:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "nEVbgn-hI3M",
      "title": "I’m listening… #StavrosHalkias",
      "published": "2026-12-26T16:00:00+00:00",
@@ -4562,18 +4574,6 @@
      "id": "xTxDbMAApPY",
      "title": "This is witchcraft and wizardry 🔮 #OzPearlman #MagicoftheMind",
      "published": "2026-12-21T18:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "UGjxP_XCJCU",
-     "title": "\"Scary ghost stories and tales of the glories of Christmases long, long ago\" #FortuneFeimster",
-     "published": "2026-12-21T15:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "-ryhkI6VbSQ",
-     "title": "Sleeping Beauty vs The Shark Wrangler #SebastianManiscalco",
-     "published": "2026-12-20T16:00:00+00:00",
      "short": true
     }
    ]
@@ -4883,6 +4883,12 @@
    "title": "Sorted Food",
    "videos": [
     {
+     "id": "EmDJj6Z5W_A",
+     "title": "Chef Challenges Marathon",
+     "published": "2026-12-27T17:00:38+00:00",
+     "short": false
+    },
+    {
      "id": "a6xjsaYmL7U",
      "title": "Can 2 Chefs Make Amazing Dishes From Christmas Scraps? | Sorted Food",
      "published": "2026-12-23T17:00:30+00:00",
@@ -4965,12 +4971,6 @@
      "title": "Which Supermarket Christmas Foods Does a Chef Buy? | Sorted Food",
      "published": "2026-12-09T17:00:16+00:00",
      "short": false
-    },
-    {
-     "id": "mFmy4MOkNRo",
-     "title": "Chef Tests Ninja Products Against Their Own Ads",
-     "published": "2026-12-07T17:00:36+00:00",
-     "short": false
     }
    ]
   },
@@ -4978,6 +4978,12 @@
    "id": "UCqoAEDirJPjEUFcF2FklnBA",
    "title": "StarTalk",
    "videos": [
+    {
+     "id": "yoq16L9gRig",
+     "title": "Are New Galaxies Still Forming Today?",
+     "published": "2026-12-27T14:00:07+00:00",
+     "short": true
+    },
     {
      "id": "V0coCjPB_Fg",
      "title": "What If Time Existed Before the Big Bang?",
@@ -5060,12 +5066,6 @@
      "id": "ejuC3R4LAsE",
      "title": "The Metric System Won, America Just Hasn’t Admitted It",
      "published": "2026-12-08T23:04:10+00:00",
-     "short": false
-    },
-    {
-     "id": "gC9FTicGS3k",
-     "title": "The Dawn of Synthetic Cells, with Kate Adamala",
-     "published": "2026-12-06T19:43:53+00:00",
      "short": false
     }
    ]
@@ -5267,6 +5267,18 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "RvXKTxto4Zw",
+     "title": "Ken Jeong seized the chance to meet Director Park Chan-wook, even if it meant embarrassing Ronny",
+     "published": "2026-12-27T19:01:04+00:00",
+     "short": true
+    },
+    {
+     "id": "UK-GDHIR_Ls",
+     "title": "Howard Lutnick’s vision for jobs in the AI era involves “screwing in little screws to make iPhones”",
+     "published": "2026-12-27T16:01:10+00:00",
+     "short": true
+    },
+    {
      "id": "CQ27lSnL8oE",
      "title": "Trumpers say one thing, their hats say another #dailyshow",
      "published": "2026-12-26T19:02:20+00:00",
@@ -5343,18 +5355,6 @@
      "title": "Looking for the perfect holiday gift? Get the Trump supporter in your life a Presidential Neck Vag!",
      "published": "2026-12-21T19:00:37+00:00",
      "short": true
-    },
-    {
-     "id": "z6os7G7KbLY",
-     "title": "Aziz Abu Sarah on the experience that shifted his outlook on Israeli-Palestinian relations",
-     "published": "2026-12-21T16:00:27+00:00",
-     "short": true
-    },
-    {
-     "id": "--tsgoM5tng",
-     "title": "30 F**king Years of Christmas on TDS: Michael Kosta & Troy Iwata Raise a Glass | The Daily Show",
-     "published": "2026-12-21T14:00:30+00:00",
-     "short": false
     }
    ]
   },
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "tb590rJxa28",
+     "title": "The Unexpected Benefits of Having a White Friend",
+     "published": "2026-12-27T16:00:28+00:00",
+     "short": false
+    },
+    {
      "id": "fn5DaRNibcY",
      "title": "Why Hijacking a Small Plane Wouldn't Work ✈️ 😂",
      "published": "2026-12-27T00:00:09+00:00",
@@ -5924,12 +5930,6 @@
      "id": "KLO1A4mKqP0",
      "title": "When Your Stove Requires Bluetooth Just to Cook Eggs! 🍳📱 #Shorts",
      "published": "2026-12-20T00:00:37+00:00",
-     "short": true
-    },
-    {
-     "id": "T6ZdkDn7RQY",
-     "title": "Abdul El-Sayed Explains Why US Healthcare Costs So Much",
-     "published": "2026-12-19T20:00:25+00:00",
      "short": true
     }
    ]
