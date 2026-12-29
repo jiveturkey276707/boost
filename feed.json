@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:15:09+00:00",
+ "updated": "2026-12-29T23:36:06+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -102,6 +102,12 @@
    "title": "Ali Siddiq",
    "videos": [
     {
+     "id": "zARwRUeW1sA",
+     "title": "Family Convinced Me to Get a Dog | Ali Siddiq: The Dog | Stand Up Comedy",
+     "published": "2026-12-29T19:00:38+00:00",
+     "short": false
+    },
+    {
      "id": "PgbOHa5kClg",
      "title": "The Robe Life | Ali Siddiq: The Dog | Stand Up Comedy",
      "published": "2026-12-27T19:00:23+00:00",
@@ -184,12 +190,6 @@
      "title": "My new special THE DOG premieres this Sunday, Dec 13, at 6pm EST. Please check it out!",
      "published": "2026-12-07T19:00:20+00:00",
      "short": true
-    },
-    {
-     "id": "Z_LykrXVKAM",
-     "title": "My Arrest Story | Ali Siddiq Stand Up Comedy",
-     "published": "2026-12-06T19:00:02+00:00",
-     "short": false
     }
    ]
   },
@@ -390,6 +390,30 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "2XMqI_S-Auk",
+     "title": "Nas acting in \"Belly\"",
+     "published": "2026-12-29T23:00:14+00:00",
+     "short": true
+    },
+    {
+     "id": "gw_EXNxHcuI",
+     "title": "Never watched \"Belly\"",
+     "published": "2026-12-29T20:10:35+00:00",
+     "short": true
+    },
+    {
+     "id": "1xs-lIMsgik",
+     "title": "Ranking the BEST Hype Williams Music Videos Ever 🎥 Fisheye, Busta & Janet Era Hits | Bald Brothers",
+     "published": "2026-12-29T20:09:55+00:00",
+     "short": false
+    },
+    {
+     "id": "u_ftLUsC8a4",
+     "title": "Black parents never apologize",
+     "published": "2026-12-29T17:14:57+00:00",
+     "short": true
+    },
+    {
      "id": "eARsdFn_iIM",
      "title": "Belly’s “Africa” Scene Is Just Times Square 😭 Bald Brothers Debate If It’s a Top 10 Black Movie",
      "published": "2026-12-29T15:43:56+00:00",
@@ -453,30 +477,6 @@
      "id": "67ojlBvjewY",
      "title": "The Goonies Rewatch & Top 10 Kid-Led Movies | Bald Brothers",
      "published": "2026-12-24T14:00:19+00:00",
-     "short": false
-    },
-    {
-     "id": "AbN-D2M1gFM",
-     "title": "KevOnStage Blames EVERYTHING on \"Andropause\" 😂 Tony Baker's Year-Long No Sex Rule Is WILD",
-     "published": "2026-12-23T23:42:02+00:00",
-     "short": false
-    },
-    {
-     "id": "ClMQeKZy-BA",
-     "title": "KevOnStage Has a HARD Cutoff Once He's Tired 😴 \"Good Time Is Over\" | Bald Brothers",
-     "published": "2026-12-23T15:55:16+00:00",
-     "short": false
-    },
-    {
-     "id": "hserobhQPV0",
-     "title": "Carrie’s Mom Gets Recruited to KILL?? 😳 Bald Brothers Break Down the Craziest Prom Night Twist",
-     "published": "2026-12-23T03:22:27+00:00",
-     "short": false
-    },
-    {
-     "id": "a6NUDnWmREc",
-     "title": "KevOnStage & Tony Baker Review Carrie... Then THAT Period Scene Breaks The Whole Conversation 😭",
-     "published": "2026-12-22T20:23:08+00:00",
      "short": false
     }
    ]
@@ -582,6 +582,12 @@
    "title": "Farming While Beige",
    "videos": [
     {
+     "id": "Bu4VsmQcad4",
+     "title": "What’s $10K to someone with money?",
+     "published": "2026-12-29T18:50:51+00:00",
+     "short": true
+    },
+    {
      "id": "agLTAhY-udg",
      "title": "I wrote my book so you won’t end up being me.",
      "published": "2026-12-29T12:22:50+00:00",
@@ -664,12 +670,6 @@
      "title": "Packing Pet Treats and Soap",
      "published": "2026-12-17T17:38:46+00:00",
      "short": false
-    },
-    {
-     "id": "2EtJe2irFTg",
-     "title": "My first video that ever went truly viral…",
-     "published": "2026-12-17T13:27:12+00:00",
-     "short": true
     }
    ]
   },
@@ -870,6 +870,12 @@
    "title": "Calm",
    "videos": [
     {
+     "id": "W8kLIwcuGO8",
+     "title": "The people have spoken, and the people want to hear water.",
+     "published": "2026-12-29T18:00:01+00:00",
+     "short": true
+    },
+    {
      "id": "wcle84j8AC4",
      "title": "Where’s your favorite place to pootle?",
      "published": "2026-12-27T18:00:01+00:00",
@@ -952,12 +958,6 @@
      "title": "Send this to someone who needs to space out.",
      "published": "2026-11-28T18:00:01+00:00",
      "short": true
-    },
-    {
-     "id": "CD8LUdjI9Pc",
-     "title": "Save this for the bathroom escape at the family dinner.",
-     "published": "2026-11-26T17:00:01+00:00",
-     "short": true
     }
    ]
   },
@@ -965,6 +965,12 @@
    "id": "UCUhFaUpnq31m6TNX2VKVSVA",
    "title": "carwow",
    "videos": [
+    {
+     "id": "-KQNWiG1cE4",
+     "title": "Porsche 911 GT3 RS vs Chevrolet Corvette Z06! 🔥😱",
+     "published": "2026-12-29T19:04:16+00:00",
+     "short": true
+    },
     {
      "id": "tsd5gkCykVM",
      "title": "Porsche 911 Turbo S vs Ferrari 296 GTB! 🔥😱",
@@ -1047,12 +1053,6 @@
      "id": "Y2cKexGDUUc",
      "title": "RIP physical buttons in cars 😭",
      "published": "2026-12-13T16:04:17+00:00",
-     "short": true
-    },
-    {
-     "id": "Lq9bmtarRMc",
-     "title": "AWD Bugatti Chiron SS vs RWD Koenigsegg Jesko Absolut 🔥",
-     "published": "2026-12-12T21:04:28+00:00",
      "short": true
     }
    ]
@@ -1350,6 +1350,30 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "BCU9-X7vNj4",
+     "title": "Tyrese catching a whole vibe 😎Watch Tank VERZUZ Tyrese LIVE NOW on @applemusic, @complex @verzuztv 🔗",
+     "published": "2026-12-29T23:00:30+00:00",
+     "short": true
+    },
+    {
+     "id": "_hg12FSi23A",
+     "title": "The Kalogeras Sisters are in the building 🔥👀 @sundaykalogeras @demitrakalogeras @eliana.kalogeras",
+     "published": "2026-12-29T21:00:39+00:00",
+     "short": true
+    },
+    {
+     "id": "bDMwLDqKVpY",
+     "title": "Just like her Dad! COMPLEXCON. LOS ANGELES",
+     "published": "2026-12-29T19:00:28+00:00",
+     "short": true
+    },
+    {
+     "id": "hFutgb9XhWw",
+     "title": "Law Roach on His Styling Rate, Dune Press Tour Addressing Backlash, Kanye West & 2027 Met Gala Theme",
+     "published": "2026-12-29T17:30:19+00:00",
+     "short": false
+    },
+    {
      "id": "u9BINWDJv0U",
      "title": "One more sleep",
      "published": "2026-12-29T17:00:36+00:00",
@@ -1414,30 +1438,6 @@
      "title": "Verzuz ALL DAY 2026",
      "published": "2026-12-25T08:39:21+00:00",
      "short": false
-    },
-    {
-     "id": "JGW1jbRMl_Q",
-     "title": "YVL IS OUTSIDE! Ken Carson is HERE",
-     "published": "2026-12-24T23:00:05+00:00",
-     "short": true
-    },
-    {
-     "id": "z72jattta8Y",
-     "title": "Wait Donnell speaks fluent Korean?",
-     "published": "2026-12-24T21:00:33+00:00",
-     "short": true
-    },
-    {
-     "id": "dDSaes1dL-o",
-     "title": "Dana White on His $35 Million Casino Run",
-     "published": "2026-12-24T19:00:10+00:00",
-     "short": true
-    },
-    {
-     "id": "VtxJDE9BIlQ",
-     "title": "WHO GON’ RUN THIS TOWN TONIGHTTTT 🎶Rihanna and JAY-Z perform “Run This Town” at Yankee Stadium.",
-     "published": "2026-12-24T17:00:11+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "MoiPFNwZXbY",
+     "title": "The 2026 Ford Mustang Dark Horse SC Is Peak Muscle Car",
+     "published": "2026-12-29T19:00:05+00:00",
+     "short": true
+    },
     {
      "id": "HIZSIdelPTY",
      "title": "The 2026 Ford Mustang Dark Horse SC Is Peak Muscle Car",
@@ -1544,12 +1550,6 @@
      "id": "WH2J-qrZryI",
      "title": "I Finally Tell My Slate Story",
      "published": "2026-12-21T20:30:11+00:00",
-     "short": true
-    },
-    {
-     "id": "o6VnJyotDxQ",
-     "title": "What If Volvo Built This?",
-     "published": "2026-12-21T01:00:03+00:00",
      "short": true
     }
    ]
@@ -1655,6 +1655,12 @@
    "title": "Dr Joe Dispenza",
    "videos": [
     {
+     "id": "CPB8LchAgZ4",
+     "title": "Breaking Free From Your Past — Dr Joe Dispenza",
+     "published": "2026-12-29T18:26:27+00:00",
+     "short": false
+    },
+    {
      "id": "CZP-BHASJDg",
      "title": "When the Unknown Speaks in the Language of Love",
      "published": "2026-12-27T15:00:34+00:00",
@@ -1736,12 +1742,6 @@
      "id": "Vl7aksF25V8",
      "title": "Celebrating The Year of You – Dr Joe Dispenza",
      "published": "2026-12-02T16:59:57+00:00",
-     "short": false
-    },
-    {
-     "id": "fjrL1rHk_Io",
-     "title": "A New Reason to Believe",
-     "published": "2026-11-29T15:00:31+00:00",
      "short": false
     }
    ]
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "j9ujOazWWbQ",
+     "title": "Wendy's forever.",
+     "published": "2026-12-29T18:05:05+00:00",
+     "short": true
+    },
+    {
      "id": "irVmLUgEdIk",
      "title": "Very concise.",
      "published": "2026-12-28T18:07:44+00:00",
@@ -2216,12 +2222,6 @@
      "id": "dhG7BeQiUw8",
      "title": "Important first date question.",
      "published": "2026-12-10T21:28:10+00:00",
-     "short": true
-    },
-    {
-     "id": "UBaLofluPI0",
-     "title": "Philosophy 101",
-     "published": "2026-12-09T05:02:26+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,12 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "_S6Jk0U8dos",
+     "title": "What if i told you this was the last monday morning of your life?",
+     "published": "2026-12-29T17:00:20+00:00",
+     "short": true
+    },
+    {
      "id": "17IZbDAGGk8",
      "title": "How to win in 2027",
      "published": "2026-12-28T17:00:18+00:00",
@@ -2504,12 +2510,6 @@
      "id": "WD7UOla-a2E",
      "title": "STOP keeping score...",
      "published": "2026-12-19T17:53:51+00:00",
-     "short": true
-    },
-    {
-     "id": "kesWzIFAZHY",
-     "title": "What to Look for When Hiring",
-     "published": "2026-12-18T05:46:51+00:00",
      "short": true
     }
    ]
@@ -2999,6 +2999,12 @@
    "title": "jimgaffigan",
    "videos": [
     {
+     "id": "Gl_rkvlCvTE",
+     "title": "Eating Healthy Sounds Great Until You're Hungry | Jim Gaffigan",
+     "published": "2026-12-29T22:09:44+00:00",
+     "short": false
+    },
+    {
      "id": "kAGzZQYcy24",
      "title": "Holiday eating is devastating for the belt industry. Live show tickets at JimGaffigan.com",
      "published": "2026-12-26T18:14:20+00:00",
@@ -3080,12 +3086,6 @@
      "id": "oYBmzHF1NKo",
      "title": "Happy Thanksgiving! Tour dates and tickets for my new tour at JimGaffigan.com #thanksgiving #comedy",
      "published": "2026-11-25T14:14:06+00:00",
-     "short": true
-    },
-    {
-     "id": "vv14dLeMjk4",
-     "title": "Fathertime Bourbon: The Beloved. Now shipping. Order at Fathertime-Bourbon.com",
-     "published": "2026-11-24T15:04:21+00:00",
      "short": true
     }
    ]
@@ -3287,6 +3287,12 @@
    "title": "Josh Johnson",
    "videos": [
     {
+     "id": "Cg3ax5nfCuM",
+     "title": "The Year in Florida Man",
+     "published": "2026-12-29T17:35:34+00:00",
+     "short": false
+    },
+    {
      "id": "OE8sHCw-VvE",
      "title": "The Epstein Transparency Act",
      "published": "2026-12-26T13:36:36+00:00",
@@ -3368,12 +3374,6 @@
      "id": "W6F5qcY435Q",
      "title": "White Dudes At Weddings",
      "published": "2026-11-30T16:58:10+00:00",
-     "short": true
-    },
-    {
-     "id": "-wD3un9Yleg",
-     "title": "Why do grocery stores do this?",
-     "published": "2026-11-28T23:50:02+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,30 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "fQiYdBLQ0z0",
+     "title": "God doesn’t want you to have a 9-5.",
+     "published": "2026-12-29T18:42:05+00:00",
+     "short": true
+    },
+    {
+     "id": "KVZ6_zhXtoI",
+     "title": "This message is for all singers. Don’t give up.  @steviemackey",
+     "published": "2026-12-29T17:52:24+00:00",
+     "short": true
+    },
+    {
+     "id": "d8ZNRa3eOgk",
+     "title": "They in the gym talking bout Chris Brown more talented than Prince!",
+     "published": "2026-12-29T17:50:07+00:00",
+     "short": true
+    },
+    {
+     "id": "uMMduK1Dnqc",
+     "title": "Mernin",
+     "published": "2026-12-29T17:45:04+00:00",
+     "short": true
+    },
+    {
      "id": "0tQeI7iGMZg",
      "title": "This drink right here?! OMG!!!",
      "published": "2026-12-29T04:41:20+00:00",
@@ -3542,30 +3566,6 @@
      "id": "55y5DAl-ADk",
      "title": "God blesses certain people with parking spots.",
      "published": "2026-12-27T01:46:04+00:00",
-     "short": true
-    },
-    {
-     "id": "WX-OxQ7qixI",
-     "title": "I HATE THE DURSLEY FAMILY EVEN MORE CUZ THE TV SHOW GAVE THEM MORE TIME.",
-     "published": "2026-12-26T21:29:22+00:00",
-     "short": true
-    },
-    {
-     "id": "D5fHDceUyp8",
-     "title": "This is NOT what I want to wake up to. 😔",
-     "published": "2026-12-26T21:26:51+00:00",
-     "short": true
-    },
-    {
-     "id": "wHkRL5TxHgA",
-     "title": "I really wanted that Talkboy.",
-     "published": "2026-12-25T22:00:11+00:00",
-     "short": true
-    },
-    {
-     "id": "nCs6RYqX48U",
-     "title": "Woke up to kids sleep all over my house.  This was my gift! Merry Christmas yall. 🎄🎁",
-     "published": "2026-12-25T16:13:12+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "ssdepzptFHA",
+     "title": "Melissa McCarthy reveals her love for wigs 😂",
+     "published": "2026-12-29T19:17:07+00:00",
+     "short": true
+    },
+    {
      "id": "WJ-Cu6Ufi0s",
      "title": "A Closer Look Back: Trump's Embarrassing Vanity Projects, from the Arch to the Kennedy Center",
      "published": "2026-12-29T14:00:39+00:00",
@@ -3752,12 +3758,6 @@
      "id": "BYoeXc5DIJY",
      "title": "The ceiling is falling apart at Trump's G20 Summit #ACloserLook",
      "published": "2026-12-18T21:42:01+00:00",
-     "short": true
-    },
-    {
-     "id": "PXCw0TUV7kY",
-     "title": "Hayley Atwell talks exposing Marvel fans to Shakespeare with \"Much Ado About Nothing\"",
-     "published": "2026-12-18T21:08:07+00:00",
      "short": true
     }
    ]
@@ -3984,7 +3984,7 @@
     },
     {
      "id": "NmW8K3jeJD4",
-     "title": "Galapagos Islands | The Origin of Species | Expedition Cruise in 4K",
+     "title": "Galapagos Islands 4K | The Origin of Species | Luxury Expedition Cruise",
      "published": "2026-11-28T09:00:14+00:00",
      "short": false
     },
@@ -4151,6 +4151,12 @@
    "title": "Michelle Wolf",
    "videos": [
     {
+     "id": "Z5-99vcdQI4",
+     "title": "Just kept using it #comedy #ai #warning #oops",
+     "published": "2026-12-29T21:03:33+00:00",
+     "short": true
+    },
+    {
      "id": "zeUZtmsVW8Q",
      "title": "You could be my hero baby #comedy #cuba #news",
      "published": "2026-12-28T22:10:50+00:00",
@@ -4232,12 +4238,6 @@
      "id": "CuxolW3Cy7A",
      "title": "It’s almost like they don’t want things to change #comedy #news #turkey #change",
      "published": "2026-12-02T19:24:58+00:00",
-     "short": true
-    },
-    {
-     "id": "JVFpmJXe4lQ",
-     "title": "Sorry Kevin #comedy #roast #kevinhart #short",
-     "published": "2026-12-01T20:59:20+00:00",
      "short": true
     }
    ]
@@ -4487,6 +4487,12 @@
    "title": "Netflix Is A Joke",
    "videos": [
     {
+     "id": "PzXUJbcbOY0",
+     "title": "Iliza Shlesinger and Justin Willman want to know what counts a bird, really? #ThePuzzleRoom",
+     "published": "2026-12-29T18:00:00+00:00",
+     "short": true
+    },
+    {
      "id": "6Pt0J3li-yA",
      "title": "Wait, it is? #GabrielIglesias #LonestarFluffy",
      "published": "2026-12-29T15:00:00+00:00",
@@ -4568,12 +4574,6 @@
      "id": "bG5s84Ycz3w",
      "title": "merry christmas ya friggin bonies #IThinkYouShouldLeave",
      "published": "2026-12-24T14:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "oZmjzBBgtPA",
-     "title": "a lot of walking and no magic #TaylorTomlinson",
-     "published": "2026-12-23T16:00:00+00:00",
      "short": true
     }
    ]
@@ -4979,6 +4979,12 @@
    "title": "StarTalk",
    "videos": [
     {
+     "id": "fGlSAaUZa_E",
+     "title": "Is the Universe Truly Infinite?",
+     "published": "2026-12-29T20:04:43+00:00",
+     "short": false
+    },
+    {
      "id": "ev520c49AVk",
      "title": "How to Experience StarTalk a Week Into the Future",
      "published": "2026-12-28T15:00:04+00:00",
@@ -5060,12 +5066,6 @@
      "id": "zBNrl4y71cc",
      "title": "The wait is over… the official StarTalk Store is HERE! 🚀",
      "published": "2026-12-10T21:30:50+00:00",
-     "short": true
-    },
-    {
-     "id": "V0SyIdCTIkI",
-     "title": "Chuck creates an asteroid impact?! ☄️ What will you create with Lovable?",
-     "published": "2026-12-10T21:29:42+00:00",
      "short": true
     }
    ]
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "wjcrLXNAJd8",
+     "title": "December 7, 2026",
+     "published": "2026-12-29T19:01:17+00:00",
+     "short": true
+    },
+    {
      "id": "HELWE7cMjqk",
      "title": "Is hitman-turned-politician John Alite simpatico with Trump? Josh Johnson finds out #dailyshow",
      "published": "2026-12-29T16:00:18+00:00",
@@ -5348,12 +5354,6 @@
      "id": "4rdHZKc94U4",
      "title": "This holiday season, an unlikely duo learns how to steal… each other’s hearts #DailyShow #Hallmark",
      "published": "2026-12-23T19:00:02+00:00",
-     "short": true
-    },
-    {
-     "id": "I0smKJWaq7I",
-     "title": "White people always tell you they have Black friends, and then it turns out to be Jack Harlow",
-     "published": "2026-12-23T16:00:36+00:00",
      "short": true
     }
    ]
@@ -6035,6 +6035,12 @@
    "title": "Wu-Tang Clan",
    "videos": [
     {
+     "id": "Oobr47PqSq4",
+     "title": "What’s meant to be, will be.",
+     "published": "2026-12-29T19:34:08+00:00",
+     "short": true
+    },
+    {
      "id": "ts3L34aeRtg",
      "title": "Wu-Tang Clan - It's Yourz (Official HD Video)",
      "published": "2026-12-28T08:00:21+00:00",
@@ -6116,12 +6122,6 @@
      "id": "A7kY463QfnY",
      "title": "1 2, 1 2 👐 Re-listen on the @siriusxm app with @rza1235",
      "published": "2026-12-02T21:42:51+00:00",
-     "short": true
-    },
-    {
-     "id": "EapcM8G0WXo",
-     "title": "Think before you move this World Martial Arts Day 🥋",
-     "published": "2026-11-27T22:25:12+00:00",
      "short": true
     }
    ]
