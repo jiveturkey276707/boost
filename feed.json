@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:10:43+00:00",
+ "updated": "2026-12-31T23:36:00+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -390,6 +390,30 @@
    "title": "Bald Brothers",
    "videos": [
     {
+     "id": "cmJbTAeJDFo",
+     "title": "To me my X-men",
+     "published": "2026-12-31T23:00:32+00:00",
+     "short": true
+    },
+    {
+     "id": "xScpUiAFZ4A",
+     "title": "Avengers: Doomsday Box Office is INSANE... But Beast's Dead Face Got Them Shook 💀",
+     "published": "2026-12-31T20:52:34+00:00",
+     "short": false
+    },
+    {
+     "id": "9u2oVGiJxD8",
+     "title": "NBA ring culture6",
+     "published": "2026-12-31T20:00:28+00:00",
+     "short": true
+    },
+    {
+     "id": "QtdfurLzJZc",
+     "title": "Doctor Doom Got Powers for NO Reason?? KevOnStage & Tony Roast \"My X-Men\" Line 😭",
+     "published": "2026-12-31T17:30:41+00:00",
+     "short": false
+    },
+    {
      "id": "-ZxUNOfLMzQ",
      "title": "Holiday sex or nah?",
      "published": "2026-12-31T17:00:01+00:00",
@@ -454,30 +478,6 @@
      "title": "KevOnStage’s Kid Roasts Their Hotel Room As “Three Feet” 😂 Tour Life Got These Kids DONE",
      "published": "2026-12-27T18:45:27+00:00",
      "short": false
-    },
-    {
-     "id": "NMMTTXHoi7w",
-     "title": "KevOnStage & Tony Baker Explain Why Chunk Bringing Sloth Home Was NOT It 😭 The Goonies Rewatch",
-     "published": "2026-12-27T04:17:17+00:00",
-     "short": false
-    },
-    {
-     "id": "lxYrLxR4r_0",
-     "title": "Pennywise Got a Kids' Menu?! 🤡🍗 KevOnStage Breaks Down IT & Welcome to Derry",
-     "published": "2026-12-27T02:54:07+00:00",
-     "short": false
-    },
-    {
-     "id": "hJb92jU8tlk",
-     "title": "Black Parents Adopting Sloth from The Goonies Would Be CHAOS 😂 + The \"I Got Your Ratio\" Threat",
-     "published": "2026-12-27T01:03:16+00:00",
-     "short": false
-    },
-    {
-     "id": "Eij45ZinvGA",
-     "title": "McDonald's money",
-     "published": "2026-12-25T01:00:20+00:00",
-     "short": true
     }
    ]
   },
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "fno9WNBCNog",
+     "title": "How quickly can a 44-tonne lorry stop from 50 mph?!",
+     "published": "2026-12-31T19:04:08+00:00",
+     "short": true
+    },
+    {
      "id": "Fo3KQRUjLL4",
      "title": "I bought the Carwow CEO a new car!",
      "published": "2026-12-31T11:04:08+00:00",
@@ -1048,12 +1054,6 @@
      "title": "New BYD Ti 7: Why Land Rover is in trouble…",
      "published": "2026-12-17T18:12:21+00:00",
      "short": false
-    },
-    {
-     "id": "-Bhm690j2tk",
-     "title": "920hp Lamborghini Temerario vs 1,604hp Denza Z!",
-     "published": "2026-12-16T19:04:13+00:00",
-     "short": true
     }
    ]
   },
@@ -1350,6 +1350,12 @@
    "title": "Complex",
    "videos": [
     {
+     "id": "DGOr-8lH5OY",
+     "title": "Why 'Octane' is one of the Best Albums of 2026",
+     "published": "2026-12-31T20:00:15+00:00",
+     "short": true
+    },
+    {
      "id": "fz67P-EKzYw",
      "title": "Why 'S.K.A.T.E.' is one of the Best Albums of 2026",
      "published": "2026-12-31T17:00:25+00:00",
@@ -1432,12 +1438,6 @@
      "title": "Swatch x AP announced that their viral collab is actually a pocketwatch and the campers react...",
      "published": "2026-12-28T21:00:24+00:00",
      "short": true
-    },
-    {
-     "id": "8Tn7RIw6Qg4",
-     "title": "Having a whole Space Jam Jordan 11 themed day is crazy 😂😂",
-     "published": "2026-12-28T19:00:04+00:00",
-     "short": true
     }
    ]
   },
@@ -1462,6 +1462,12 @@
    "id": "UCsqjHFMB_JYTaEnf_vmTNqg",
    "title": "Doug DeMuro",
    "videos": [
+    {
+     "id": "TGCu7VrNSps",
+     "title": "Here are the Doug Awards for 2026!",
+     "published": "2026-12-31T19:30:26+00:00",
+     "short": true
+    },
     {
      "id": "nagDE42SGlk",
      "title": "The 2026 Doug Awards Are HERE!",
@@ -1544,12 +1550,6 @@
      "id": "gRpetsfGl9s",
      "title": "Nissan Brings Back The Skyline!",
      "published": "2026-12-22T20:00:14+00:00",
-     "short": true
-    },
-    {
-     "id": "jx-rB8U79m4",
-     "title": "The Fiat Topolino Is an Insane, Quirky Microcar",
-     "published": "2026-12-22T19:00:26+00:00",
      "short": true
     }
    ]
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "M60wgkP466A",
+     "title": "Keep your shoulders broad, Amey!",
+     "published": "2026-12-31T18:07:54+00:00",
+     "short": true
+    },
+    {
      "id": "nji7WW2ngy4",
      "title": "You’ll never wedding the same.",
      "published": "2026-12-30T18:06:18+00:00",
@@ -2216,12 +2222,6 @@
      "id": "j6NK57wUn5o",
      "title": "PARENTS AND EMOTIONS",
      "published": "2026-12-14T17:00:25+00:00",
-     "short": true
-    },
-    {
-     "id": "U6MT01pABfw",
-     "title": "INDIAN FOOD",
-     "published": "2026-12-11T19:22:19+00:00",
      "short": true
     }
    ]
@@ -2423,6 +2423,24 @@
    "title": "GaryVee",
    "videos": [
     {
+     "id": "TdoWxBnwSr8",
+     "title": "A guy on a skateboard gave Ocean Spray an ad it couldn’t buy",
+     "published": "2026-12-31T23:00:08+00:00",
+     "short": true
+    },
+    {
+     "id": "hooB_FXD-eI",
+     "title": "Why so many businesses have AAA in their name",
+     "published": "2026-12-31T21:00:30+00:00",
+     "short": true
+    },
+    {
+     "id": "C4PRz8yGzso",
+     "title": "She barely stops on each handbag. That’s how she sells them live.",
+     "published": "2026-12-31T19:00:38+00:00",
+     "short": true
+    },
+    {
      "id": "ThE6H8jW9iw",
      "title": "Do you still wanna be working and grinding when you're 60 and 70?",
      "published": "2026-12-31T17:00:39+00:00",
@@ -2493,24 +2511,6 @@
      "title": "I’m Begging You to Build a Personal Brand",
      "published": "2026-12-24T13:00:06+00:00",
      "short": false
-    },
-    {
-     "id": "VTvoNOVuXD4",
-     "title": "Calm down kids",
-     "published": "2026-12-23T17:00:16+00:00",
-     "short": true
-    },
-    {
-     "id": "AyqKQGmtr4s",
-     "title": "Overrated Underrated - Holiday Edition",
-     "published": "2026-12-23T11:45:30+00:00",
-     "short": true
-    },
-    {
-     "id": "GO6hAKFepfc",
-     "title": "\"I wasted time\"",
-     "published": "2026-12-22T17:00:37+00:00",
-     "short": true
     }
    ]
   },
@@ -2999,6 +2999,12 @@
    "title": "jimgaffigan",
    "videos": [
     {
+     "id": "mIDdMaxYy4s",
+     "title": "Family Vacations Are Just Expensive Ways to Suffer | Jim Gaffigan",
+     "published": "2026-12-31T18:55:00+00:00",
+     "short": false
+    },
+    {
      "id": "Gl_rkvlCvTE",
      "title": "Eating Healthy Sounds Great Until You're Hungry | Jim Gaffigan",
      "published": "2026-12-29T22:09:44+00:00",
@@ -3080,12 +3086,6 @@
      "id": "Xbal-_apiAI",
      "title": "Married into a family the size of a small town. Tour dates and tickets at JimGaffigan.com",
      "published": "2026-11-27T19:16:02+00:00",
-     "short": true
-    },
-    {
-     "id": "oYBmzHF1NKo",
-     "title": "Happy Thanksgiving! Tour dates and tickets for my new tour at JimGaffigan.com #thanksgiving #comedy",
-     "published": "2026-11-25T14:14:06+00:00",
      "short": true
     }
    ]
@@ -3479,6 +3479,18 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "XGm3lM0mp4k",
+     "title": "This might be my favorite video from 2026.",
+     "published": "2026-12-31T19:07:29+00:00",
+     "short": true
+    },
+    {
+     "id": "PGuJlgMYTIQ",
+     "title": "Before the year ends I just want to remind low budget 🐱 Amanda that she lives in a mews house.",
+     "published": "2026-12-31T17:33:37+00:00",
+     "short": true
+    },
+    {
      "id": "cESRbRG3970",
      "title": "This song been stuck in my head ALL WEEK!",
      "published": "2026-12-31T07:31:15+00:00",
@@ -3554,18 +3566,6 @@
      "id": "RQcCdhanxpI",
      "title": "I would be dead if it weren’t for the dollar menus. $1 McChicken saved my LIFE!",
      "published": "2026-12-28T17:43:56+00:00",
-     "short": true
-    },
-    {
-     "id": "TemD0hHsMwg",
-     "title": "A popular creator and a profitable creator are two different things.",
-     "published": "2026-12-28T17:30:09+00:00",
-     "short": true
-    },
-    {
-     "id": "C-LWbHimT6o",
-     "title": "Name a gospel song that isn’t a gospel song.",
-     "published": "2026-12-28T15:47:53+00:00",
      "short": true
     }
    ]
@@ -3671,6 +3671,12 @@
    "title": "Late Night with Seth Meyers",
    "videos": [
     {
+     "id": "w8eFmygRbsY",
+     "title": "Amy Poehler suggests a couple of New Year’s resolutions for Seth 🤭",
+     "published": "2026-12-31T17:07:32+00:00",
+     "short": true
+    },
+    {
      "id": "_VEjV5w9PU0",
      "title": "Audience Q&A! Seth looks back on a memorable moment from his time at SNL",
      "published": "2026-12-30T17:50:04+00:00",
@@ -3753,12 +3759,6 @@
      "title": "The Gilded Age Cast on Late Night with Seth Meyers",
      "published": "2026-12-21T14:00:22+00:00",
      "short": false
-    },
-    {
-     "id": "p-pisiefn9E",
-     "title": "Tom Holland Declined Robert Downey Jr.'s 2 a.m. FaceTime | Late Night Throwback",
-     "published": "2026-12-20T14:00:02+00:00",
-     "short": false
     }
    ]
   },
@@ -3766,6 +3766,12 @@
    "id": "UC-l69It3hxAY3tkBH_utLNQ",
    "title": "Life Uncontained",
    "videos": [
+    {
+     "id": "v66TKPnGEhA",
+     "title": "Finished Floors & First Fire!",
+     "published": "2026-12-31T20:04:16+00:00",
+     "short": false
+    },
     {
      "id": "-Tz4o-uLcQo",
      "title": "Our Off Grid Cabin Gets A Wood Stove!",
@@ -3848,12 +3854,6 @@
      "id": "t5bIWvKqD2I",
      "title": "We Have an INFESTATION!",
      "published": "2026-08-29T16:27:17+00:00",
-     "short": false
-    },
-    {
-     "id": "MWxnGZeqZfA",
-     "title": "Insulating Our SHIPPING CONTAINER CABIN!",
-     "published": "2026-08-23T15:55:23+00:00",
      "short": false
     }
    ]
@@ -4391,6 +4391,12 @@
    "title": "Neal Brennan",
    "videos": [
     {
+     "id": "kTwUMGTV53U",
+     "title": "Sam Morril on Drinking",
+     "published": "2026-12-31T20:00:20+00:00",
+     "short": false
+    },
+    {
      "id": "HM7RRWK557o",
      "title": "Jimmy Carr Breaks Down What Makes a Joke Work",
      "published": "2026-12-28T20:00:37+00:00",
@@ -4473,12 +4479,6 @@
      "title": "Blake Griffin's 2012 Team USA & Kobe Story",
      "published": "2026-12-16T16:00:28+00:00",
      "short": false
-    },
-    {
-     "id": "j1O9SXAVs0I",
-     "title": "Blake Griffin: NBA Coaches Have It Worse Than Players",
-     "published": "2026-12-15T16:00:17+00:00",
-     "short": false
     }
    ]
   },
@@ -4486,6 +4486,12 @@
    "id": "UCObk_g1hQBy0RKKriVX_zOQ",
    "title": "Netflix Is A Joke",
    "videos": [
+    {
+     "id": "EQmNRpFTLCc",
+     "title": "Happy New Year? #TiffanyHaddish",
+     "published": "2026-12-31T17:00:00+00:00",
+     "short": true
+    },
     {
      "id": "5HigP-L-DKQ",
      "title": "Don’t do it, Fluffy Jr. #GabrielIglesias #LonestarFluffy",
@@ -4568,12 +4574,6 @@
      "id": "MwIKZsSPDG0",
      "title": "\"We coulda OWNED the Giants!!” - Pete Davidson’s grandpa",
      "published": "2026-12-26T14:00:00+00:00",
-     "short": true
-    },
-    {
-     "id": "BZSYDVfr_KQ",
-     "title": "Santa is SUCH a good guy #GerryDee",
-     "published": "2026-12-25T16:00:00+00:00",
      "short": true
     }
    ]
@@ -4979,6 +4979,12 @@
    "title": "StarTalk",
    "videos": [
     {
+     "id": "581E2g9C65c",
+     "title": "Einstein Would Complicate Your New Year's Countdown",
+     "published": "2026-12-31T21:30:24+00:00",
+     "short": true
+    },
+    {
      "id": "fGlSAaUZa_E",
      "title": "Is the Universe Truly Infinite?",
      "published": "2026-12-29T20:04:43+00:00",
@@ -5061,12 +5067,6 @@
      "title": "It’s Not a Matter Of If, But When...",
      "published": "2026-12-10T23:55:40+00:00",
      "short": false
-    },
-    {
-     "id": "zBNrl4y71cc",
-     "title": "The wait is over… the official StarTalk Store is HERE! 🚀",
-     "published": "2026-12-10T21:30:50+00:00",
-     "short": true
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "MJnXlv6iCGw",
+     "title": "Tracy Letts on improv: “It’s a little mystical... It scares the hell out of me, but I love it.”",
+     "published": "2026-12-31T20:00:34+00:00",
+     "short": true
+    },
+    {
      "id": "XayI6TTt3AY",
      "title": "Lewis Black is having trouble understanding the allure of alcohol-free drinks #DailyShow #DryJanuary",
      "published": "2026-12-31T16:00:18+00:00",
@@ -5349,12 +5355,6 @@
      "title": "The Best of Jon Stewart in 2026 | The Daily Show",
      "published": "2026-12-26T14:00:24+00:00",
      "short": false
-    },
-    {
-     "id": "y6z91wHWVuA",
-     "title": "Melania read some traditional Slovenian Christmas erotic fan fiction for the children #DailyShow",
-     "published": "2026-12-25T19:00:10+00:00",
-     "short": true
     }
    ]
   },
@@ -5406,7 +5406,7 @@
     },
     {
      "id": "12IVOM1pccw",
-     "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
+     "title": "Did Jesus Really Rise From The Dead? I Have Physical Proof | Dr Jeremiah Johnston",
      "published": "2026-12-14T08:00:28+00:00",
      "short": false
     },
@@ -5843,6 +5843,12 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "0xXrrFLAbq4",
+     "title": "The one word John Cena refuses to use anymore.",
+     "published": "2026-12-31T23:23:32+00:00",
+     "short": true
+    },
+    {
      "id": "6FMycsIvFgU",
      "title": "When you get \"randomly selected\" at TSA every time 😅",
      "published": "2026-12-31T00:00:37+00:00",
@@ -5924,12 +5930,6 @@
      "id": "9LkbUeJoxas",
      "title": "Abdul El-Sayed on Why US Healthcare Is Still Broken",
      "published": "2026-12-22T21:18:38+00:00",
-     "short": true
-    },
-    {
-     "id": "vbkQOhvOVwk",
-     "title": "Why South African Kids Have More Grit Than American Kids 🇿🇦😂",
-     "published": "2026-12-22T00:00:24+00:00",
      "short": true
     }
    ]
@@ -6035,6 +6035,12 @@
    "title": "Wu-Tang Clan",
    "videos": [
     {
+     "id": "iAASWjkB8LE",
+     "title": "2026 was wild, and it’s all thanks to you 👐",
+     "published": "2026-12-31T18:30:07+00:00",
+     "short": true
+    },
+    {
      "id": "Oobr47PqSq4",
      "title": "What’s meant to be, will be.",
      "published": "2026-12-29T19:34:08+00:00",
@@ -6117,12 +6123,6 @@
      "title": "Wu-Tang Clan Holiday Gear — Shop Before Christmas ❄️",
      "published": "2026-12-03T19:53:50+00:00",
      "short": false
-    },
-    {
-     "id": "A7kY463QfnY",
-     "title": "1 2, 1 2 👐 Re-listen on the @siriusxm app with @rza1235",
-     "published": "2026-12-02T21:42:51+00:00",
-     "short": true
     }
    ]
   },
