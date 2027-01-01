@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:23:19+00:00",
+ "updated": "2027-01-01T23:35:38+00:00",
  "channels": {
   "abrahamhicks": {
    "id": "UCnBfVA-8WFwOXACivW1rPyA",
@@ -966,6 +966,12 @@
    "title": "carwow",
    "videos": [
     {
+     "id": "xIgeodOhgec",
+     "title": "How is this possible?! 😮",
+     "published": "2027-01-01T19:04:19+00:00",
+     "short": true
+    },
+    {
      "id": "fno9WNBCNog",
      "title": "How quickly can a 44-tonne lorry stop from 50 mph?!",
      "published": "2026-12-31T19:04:08+00:00",
@@ -1047,12 +1053,6 @@
      "id": "W0VnIjQmscw",
      "title": "The new BMW 3 Series is a sports car killer",
      "published": "2026-12-19T09:04:06+00:00",
-     "short": false
-    },
-    {
-     "id": "vX8BUxl7VsI",
-     "title": "New BYD Ti 7: Why Land Rover is in trouble…",
-     "published": "2026-12-17T18:12:21+00:00",
      "short": false
     }
    ]
@@ -1463,6 +1463,18 @@
    "title": "Doug DeMuro",
    "videos": [
     {
+     "id": "lMVfxrbMZvI",
+     "title": "Is Claiming Weight Savings A Sales Gimmick?",
+     "published": "2027-01-01T19:00:03+00:00",
+     "short": true
+    },
+    {
+     "id": "rJD1WsbJT04",
+     "title": "2026 Automotive Highs and Lows, 2027 Predictions and More!",
+     "published": "2027-01-01T17:55:07+00:00",
+     "short": false
+    },
+    {
      "id": "TGCu7VrNSps",
      "title": "Here are the Doug Awards for 2026!",
      "published": "2026-12-31T19:30:26+00:00",
@@ -1539,18 +1551,6 @@
      "title": "The Toyota bB Open Deck Is Peak JDM Weird",
      "published": "2026-12-24T16:55:10+00:00",
      "short": false
-    },
-    {
-     "id": "0eMU8px2A70",
-     "title": "The Xterra Is Delayed Again",
-     "published": "2026-12-23T19:00:04+00:00",
-     "short": true
-    },
-    {
-     "id": "gRpetsfGl9s",
-     "title": "Nissan Brings Back The Skyline!",
-     "published": "2026-12-22T20:00:14+00:00",
-     "short": true
     }
    ]
   },
@@ -2135,6 +2135,12 @@
    "title": "Nimesh Patel",
    "videos": [
     {
+     "id": "lZXjdiwU-hM",
+     "title": "If I get pulled over though that's my cousin.",
+     "published": "2027-01-01T18:07:38+00:00",
+     "short": true
+    },
+    {
      "id": "M60wgkP466A",
      "title": "Keep your shoulders broad, Amey!",
      "published": "2026-12-31T18:07:54+00:00",
@@ -2216,12 +2222,6 @@
      "id": "rDFENXLvkdQ",
      "title": "Happy tripping.",
      "published": "2026-12-15T18:00:12+00:00",
-     "short": true
-    },
-    {
-     "id": "j6NK57wUn5o",
-     "title": "PARENTS AND EMOTIONS",
-     "published": "2026-12-14T17:00:25+00:00",
      "short": true
     }
    ]
@@ -3005,6 +3005,12 @@
      "short": false
     },
     {
+     "id": "GDgIkK5TNTQ",
+     "title": "Happy #NationalBaconDay to all who celebrate. #jimgaffigan #comedyshorts #comedian #standupcomedy",
+     "published": "2026-12-30T21:36:19+00:00",
+     "short": true
+    },
+    {
      "id": "Gl_rkvlCvTE",
      "title": "Eating Healthy Sounds Great Until You're Hungry | Jim Gaffigan",
      "published": "2026-12-29T22:09:44+00:00",
@@ -3081,12 +3087,6 @@
      "title": "Why Are Our Holiday Traditions So Weird? | Jim Gaffigan",
      "published": "2026-11-27T19:32:01+00:00",
      "short": false
-    },
-    {
-     "id": "Xbal-_apiAI",
-     "title": "Married into a family the size of a small town. Tour dates and tickets at JimGaffigan.com",
-     "published": "2026-11-27T19:16:02+00:00",
-     "short": true
     }
    ]
   },
@@ -3479,6 +3479,12 @@
    "title": "KevOnStage",
    "videos": [
     {
+     "id": "wgxVRRVYF9Q",
+     "title": "It’s the beginning of a new year.  Thank you Ray J.",
+     "published": "2027-01-01T21:17:12+00:00",
+     "short": true
+    },
+    {
      "id": "ZSU-pySGRFA",
      "title": "Kids just be eating anything.",
      "published": "2027-01-01T02:22:36+00:00",
@@ -3560,12 +3566,6 @@
      "id": "uMMduK1Dnqc",
      "title": "Mernin",
      "published": "2026-12-29T17:45:04+00:00",
-     "short": true
-    },
-    {
-     "id": "0tQeI7iGMZg",
-     "title": "This drink right here?! OMG!!!",
-     "published": "2026-12-29T04:41:20+00:00",
      "short": true
     }
    ]
@@ -3863,6 +3863,12 @@
    "title": "Lofi Girl",
    "videos": [
     {
+     "id": "ziWHL_1_v4o",
+     "title": "happy new year! may your 2027 be a great year 🧡",
+     "published": "2027-01-01T19:00:30+00:00",
+     "short": true
+    },
+    {
      "id": "2FYVPsCEWuk",
      "title": "this is not a hobby, this is my life",
      "published": "2026-12-30T17:09:24+00:00",
@@ -3945,12 +3951,6 @@
      "title": "to the person who canceled, thank you very much 🫶 #chillnight",
      "published": "2026-12-03T22:23:47+00:00",
      "short": true
-    },
-    {
-     "id": "suoo5_h3KWU",
-     "title": "christmas lofi 🎄 8 hours of cozy holiday music",
-     "published": "2026-12-01T17:00:07+00:00",
-     "short": false
     }
    ]
   },
@@ -5267,6 +5267,12 @@
    "title": "The Daily Show",
    "videos": [
     {
+     "id": "suVmi9MBN5E",
+     "title": "Klepper breaks down the epic ways Minnesotans resisted ICE’s offensive in their state #DailyShow",
+     "published": "2027-01-01T19:00:04+00:00",
+     "short": true
+    },
+    {
      "id": "APA64FHzFQI",
      "title": "Heather Cox Richardson argues that government accountability must be part of Democrats’ agenda",
      "published": "2027-01-01T16:00:21+00:00",
@@ -5348,12 +5354,6 @@
      "id": "CQ27lSnL8oE",
      "title": "Trumpers say one thing, their hats say another #dailyshow",
      "published": "2026-12-26T19:02:20+00:00",
-     "short": true
-    },
-    {
-     "id": "AQ7QziwLYDk",
-     "title": "Lou Diamond Phillips explains how guardrails are already in place for AI performances #dailyshow",
-     "published": "2026-12-26T16:02:02+00:00",
      "short": true
     }
    ]
@@ -5651,6 +5651,12 @@
    "title": "Tony Baker",
    "videos": [
     {
+     "id": "0u4IC2UQFtE",
+     "title": "Adulthood is TRASH!!!!",
+     "published": "2027-01-01T21:48:32+00:00",
+     "short": true
+    },
+    {
      "id": "X4dcNUvry28",
      "title": "Tony Is Playing UFC 5",
      "published": "2026-12-29T11:38:32+00:00",
@@ -5732,12 +5738,6 @@
      "id": "iJH2La1kBt4",
      "title": "Tony Is Playing COD",
      "published": "2026-12-08T10:44:42+00:00",
-     "short": false
-    },
-    {
-     "id": "mg-rN0Zv83g",
-     "title": "Tony Is Playing COD",
-     "published": "2026-12-06T11:26:23+00:00",
      "short": false
     }
    ]
@@ -5843,6 +5843,18 @@
    "title": "Trevor Noah",
    "videos": [
     {
+     "id": "ha4iRHR-btg",
+     "title": "“You Guys Are Screwed… I’m in America, Baby!” 😂",
+     "published": "2027-01-01T20:00:35+00:00",
+     "short": true
+    },
+    {
+     "id": "27Ae7XcGA-U",
+     "title": "Suddenly Everyone’s an Olympic Gymnastics Expert 😂",
+     "published": "2027-01-01T20:00:27+00:00",
+     "short": true
+    },
+    {
      "id": "jEpC37XnAlM",
      "title": "Once You Hear Russian Like This, You Can’t Unhear It 😂",
      "published": "2027-01-01T05:00:02+00:00",
@@ -5918,18 +5930,6 @@
      "id": "x1qH0ytTm7g",
      "title": "Trevor Noah & Abdul El-Sayed on Why Power Changes People",
      "published": "2026-12-24T05:15:01+00:00",
-     "short": true
-    },
-    {
-     "id": "s9znHwpqAHk",
-     "title": "Hearing Julius Malema Say \"Underscore\" Was Unbelievable! 😂",
-     "published": "2026-12-24T00:00:18+00:00",
-     "short": true
-    },
-    {
-     "id": "Q3TrDDNjO3Y",
-     "title": "Blocked from entering the US because of his name? #shorts",
-     "published": "2026-12-23T00:00:20+00:00",
      "short": true
     }
    ]
